@@ -4,7 +4,7 @@
   추가적인 공간없이 배열을 pivot을 기준으로 두조각으로 분할.   
   ~~의외로 quick sort가 아니라 이런걸 물어보면 모른다고 하는 경우가 많다.~~  
 
-  ```      
+  ```python      
   function partition(list, left, right, pivotIndex)
      pivotValue := list[pivotIndex]
      swap list[pivotIndex] and list[right]  // Move pivot to end
