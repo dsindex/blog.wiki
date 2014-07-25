@@ -4,7 +4,7 @@
 2. [multiple interpreters](http://modpython.org/live/mod_python-3.3.1/doc-html/pyapi-interps.html)
 3. sample in httpd.conf
 
-```
+```c++
 PythonInterpreter init_interpreter  
 PythonImport some_handler::init init_interpreter  
 PythonPath "sys.path + ['/data1/webroot/']"  
