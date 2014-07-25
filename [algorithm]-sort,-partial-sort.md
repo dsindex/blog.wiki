@@ -1,4 +1,4 @@
-### [quick sort](http://en.wikipedia.org/wiki/Quicksort)
+### 1. [quick sort](http://en.wikipedia.org/wiki/Quicksort)
 
 - quick sort의 핵심은 ``inner partition``이다.  
   추가적인 공간없이 배열을 pivot을 기준으로 두조각으로 분할.   
@@ -30,7 +30,7 @@
   space complexity  
   log(n)  
 
-### [heap sort](http://en.wikipedia.org/wiki/Heapsort)
+### 2. [heap sort](http://en.wikipedia.org/wiki/Heapsort)
 
 - heap sort의 핵심은 ``heapify``, ``shiftDown``(or ``shiftUp``) [animation](http://en.wikipedia.org/wiki/Heapsort#mediaviewer/File:Heapsort-example.gif)을 보면 금방 이해할 수 있다.   
 - [min-max heap에 대한 그림 설명](http://blog.nextcube.pe.kr/191)   
@@ -47,7 +47,7 @@
   가장 마지막 원소가 largest value가 된다. 즉, 배열은 heap 영역과 sorted 영역으로 구분된다.   
 - 기본적으로 recursive 방식이 아니다.  
 
-### [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
+### 3. [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
 
 - 특정 어플리케이션에서 자주 사용되는 top-k selection algorithm  
   
@@ -68,7 +68,7 @@
 - 결과를 저장하는 자료구조를 heap으로 할 경우 memory move 연산 없이 가능하기 때문에   
   n * log(k) 시간으로 처리 가능하다.   
     
-### partial heap sort를 사용해서도 top-k selection을 구현할 수 있다.
+### 4. partial heap sort를 사용해서도 top-k selection을 구현할 수 있다.
 
 - partial heap sort는 heap sort 알고리즘을 그대로 활용하면서 k건만 정렬되면 거기서 정지시키는 방식이다.  
 - 결과물은 정렬되어 있다(ordered selection)  
@@ -78,7 +78,7 @@
     : 그 다음부터는 shiftDown을 k번 수행하면 되기 때문에   
       전체 수행 시간이 n + k*log(n)  
 
-### [quick select](http://en.wikipedia.org/wiki/Quickselect)를 사용해서 top-k selection을 구현할 수있다. 
+### 5. [quick select](http://en.wikipedia.org/wiki/Quickselect)를 사용해서 top-k selection을 구현할 수있다. 
 
 - top-k selection 알고리즘은 quick select를 활용해서도 구현가능하다.  
 - quick select  
@@ -94,7 +94,7 @@
      
   여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
 
-### [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
+### 6. [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
 - sorting을 배울때 가장 처음 배우는 알고리즘.  
   n^2의 time complexity
