@@ -20,15 +20,21 @@
   left -> right-1 까지 이동하면서, list[storeIndex]에 pivotValue보다 더 작은 값을 저장하고 마지막에 pivotValue를 list[storeIndex] 위치에 저장하면 끝.  
  
 - 이미 데이터가 정렬된 경우 최악의 성능을 보인다  
+
   > n^2  
+
 - best case일 때   
-  > n*log(n)  
+
+  > n*log(n)    
+  
   best case는 데이터가 선택된 pivot에 의해서 정확히 2등분 되는 경우이다.(현실적으로 그런 경우는 거의 불가능하다)  
   증명은 [이 문서](http://glocalit.skhu.ac.kr/~mckim1/Lecture/DS/dna/class08/class08_05.html)를 참고  
 
 - 기본적으로 recursive 방식이므로 stack의 depth와 크기가 매우 커질 가능성이 있다.  
   space complexity  
+
   > log(n)  
+
 
 ### 2. [heap sort](http://en.wikipedia.org/wiki/Heapsort)
 
@@ -36,7 +42,9 @@
 - [min-max heap에 대한 그림 설명](http://blog.nextcube.pe.kr/191)   
 - [shiftDown과 shiftUp의 time complexity에 대해서](http://stackoverflow.com/questions/13025163/why-siftdown-is-better-than-siftup-in-heapify)    
 - worst/average time complexity  
+
   > n*log(n)  
+
 - 어째서 n*log(n)인가? [1][1], [2][2], [3][3]
   [1]: http://cs.stackexchange.com/a/4579  
   [2]: http://www.quora.com/How-does-Heapsort-take-O-nlogn-time  
@@ -64,14 +72,17 @@
   time complexity  
   > n * log(k) * (memory move time)  
 - 결과를 저장하는 자료구조를 heap으로 할 경우 memory move 연산 없이 가능하기 때문에   
-  > n * log(k)   
+
+  > n * log(k)     
     
 ### 4. partial heap sort
 
 - partial heap sort는 heap sort 알고리즘을 그대로 활용하면서 k건만 정렬되면 거기서 정지시키는 방식이다.  
 - 결과물은 정렬되어 있다(ordered selection)  
 - time complexity  
+
   > n + k*log(n)  
+
     : 처음 linear 시간에  heap을 구성 : n  
     : 그 다음부터는 shiftDown을 k번 수행하면 되기 때문에   
       전체 수행 시간이 n + k*log(n)  
@@ -83,11 +94,15 @@
   quick sort에서 사용되는 inner partion의 응용  
   k-th element를 선택하는 알고리즘이다.   
   time complexity
+
   > n  
+
 - 이러한 quick select 알고리즘을 들여다 보면,  k-th elment를 선택하고 나면,  
   그것을 기준으로 오른쪽 배열이 바로 top-k list라는 것을 알 수 있을 것이다.    
   time complexity  
+
   > n + k*log(k)  
+
   결과물은 정렬되어 있지 않기(unordered selection) 때문에 정렬을 위해 추가적으로 k*log(k)만큼의 시간이 더 필요하다.  
      
   여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
@@ -95,5 +110,6 @@
 ### 6. [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
 - sorting을 배울때 가장 처음 배우는 알고리즘.  
-  time complexity  
-  > n^2
+  time complexity 
+ 
+  > n^2  
