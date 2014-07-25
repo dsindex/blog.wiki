@@ -4,8 +4,8 @@
   추가적인 공간없이 배열을 pivot을 기준으로 두조각으로 분할.   
   ~~의외로 quick sort가 아니라 이런걸 물어보면 모른다고 하는 경우가 많다.~~  
 
-   ```     
- function partition(list, left, right, pivotIndex)
+  ```      
+  function partition(list, left, right, pivotIndex)
      pivotValue := list[pivotIndex]
      swap list[pivotIndex] and list[right]  // Move pivot to end
      storeIndex := left
@@ -20,15 +20,15 @@
   left -> right-1 까지 이동하면서, list[storeIndex]에 pivotValue보다 더 작은 값을 저장하고 마지막에 pivotValue를 list[storeIndex] 위치에 저장하면 끝.  
  
 - 이미 데이터가 정렬된 경우 최악의 성능을 보인다  
-  n^2  
+  > n^2  
 - best case일 때   
-  n*log(n)  
+  > n*log(n)  
   best case는 데이터가 선택된 pivot에 의해서 정확히 2등분 되는 경우이다.(현실적으로 그런 경우는 거의 불가능하다)  
   증명은 [이 문서](http://glocalit.skhu.ac.kr/~mckim1/Lecture/DS/dna/class08/class08_05.html)를 참고  
 
 - 기본적으로 recursive 방식이므로 stack의 depth와 크기가 매우 커질 가능성이 있다.  
   space complexity  
-  log(n)  
+  > log(n)  
 
 ### 2. [heap sort](http://en.wikipedia.org/wiki/Heapsort)
 
@@ -36,7 +36,7 @@
 - [min-max heap에 대한 그림 설명](http://blog.nextcube.pe.kr/191)   
 - [shiftDown과 shiftUp의 time complexity에 대해서](http://stackoverflow.com/questions/13025163/why-siftdown-is-better-than-siftup-in-heapify)    
 - worst/average time complexity  
-  n*log(n)  
+  > n*log(n)  
 - 어째서 n*log(n)인가? [1][1], [2][2], [3][3]
   [1]: http://cs.stackexchange.com/a/4579  
   [2]: http://www.quora.com/How-does-Heapsort-take-O-nlogn-time  
@@ -50,7 +50,7 @@
 
 - 특정 어플리케이션에서 자주 사용되는 top-k selection algorithm  
   
-      **A streaming, single-pass partial sort is also possible using heaps or other priority queue data structures. First, insert the first k elements of the input into the structure. Then make one pass over the remaining elements, add each to the structure in turn, and remove the largest element. Each insertion operation also takes O(log k) time, resulting in O(n log k) time overall; this algorithm is practical for small values of k and in online settings.**
+      > A streaming, single-pass partial sort is also possible using heaps or other priority queue data structures. First, insert the first k elements of the input into the structure. Then make one pass over the remaining elements, add each to the structure in turn, and remove the largest element. Each insertion operation also takes O(log k) time, resulting in O(n log k) time overall; this algorithm is practical for small values of k and in online settings.
     
 - 결과를 저장하는 배열(bucket)이 있는 경우 대략 아래와 같이 구현할 수 있다.     
   예를 들어서 길이가 아주 긴 배열이 있을 때, 이중에서 최대값을 갖는 element 10개만 뽑고 싶은 경우가 있다. 이때, 사이즈가 10인 bucket을 하나 두고 배열을 한번 스캔하면서 원하는 결과를 얻을 수 있다.   
@@ -62,16 +62,16 @@
      : 이때, bucket에 대한 memory move 연산을 수행  
   bucket의 사이즈는 일반적으로 매우 작기 때문에 매우 빠르게 상위 k건을 구할 수 있다.   
   time complexity  
-  n * log(k) * (memory move time)  
+  > n * log(k) * (memory move time)  
 - 결과를 저장하는 자료구조를 heap으로 할 경우 memory move 연산 없이 가능하기 때문에   
-  n * log(k) 시간으로 처리 가능하다.   
+  > n * log(k)   
     
 ### 4. partial heap sort
 
 - partial heap sort는 heap sort 알고리즘을 그대로 활용하면서 k건만 정렬되면 거기서 정지시키는 방식이다.  
 - 결과물은 정렬되어 있다(ordered selection)  
 - time complexity  
-  n + k*log(n)  
+  > n + k*log(n)  
     : 처음 linear 시간에  heap을 구성 : n  
     : 그 다음부터는 shiftDown을 k번 수행하면 되기 때문에   
       전체 수행 시간이 n + k*log(n)  
@@ -82,11 +82,12 @@
 - quick select  
   quick sort에서 사용되는 inner partion의 응용  
   k-th element를 선택하는 알고리즘이다.   
-  time complexity : n  
+  time complexity
+  > n  
 - 이러한 quick select 알고리즘을 들여다 보면,  k-th elment를 선택하고 나면,  
   그것을 기준으로 오른쪽 배열이 바로 top-k list라는 것을 알 수 있을 것이다.    
   time complexity  
-  n + k*log(k)  
+  > n + k*log(k)  
   결과물은 정렬되어 있지 않기(unordered selection) 때문에 정렬을 위해 추가적으로 k*log(k)만큼의 시간이 더 필요하다.  
      
   여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
@@ -94,4 +95,5 @@
 ### 6. [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
 - sorting을 배울때 가장 처음 배우는 알고리즘.  
-  n^2의 time complexity
+  time complexity  
+  > n^2
