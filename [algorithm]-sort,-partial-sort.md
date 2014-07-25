@@ -50,9 +50,9 @@
 ### [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
 
 - 특정 어플리케이션에서 자주 사용되는 top-k selection algorithm  
-  ```
-      A streaming, single-pass partial sort is also possible using heaps or other priority queue data structures. First, insert the first k elements of the input into the structure. Then make one pass over the remaining elements, add each to the structure in turn, and remove the largest element. Each insertion operation also takes O(log k) time, resulting in O(n log k) time overall; this algorithm is practical for small values of k and in online settings.
-  ```  
+  
+      **A streaming, single-pass partial sort is also possible using heaps or other priority queue data structures. First, insert the first k elements of the input into the structure. Then make one pass over the remaining elements, add each to the structure in turn, and remove the largest element. Each insertion operation also takes O(log k) time, resulting in O(n log k) time overall; this algorithm is practical for small values of k and in online settings.**
+    
 - 결과를 저장하는 배열(bucket)이 있는 경우 대략 아래와 같이 구현할 수 있다.     
   예를 들어서 길이가 아주 긴 배열이 있을 때, 이중에서 최대값을 갖는 element 10개만 뽑고 싶은 경우가 있다.   
   이때, 사이즈가 10인 bucket을 하나 두고 배열을 한번 스캔하면서 원하는 결과를 얻을 수 있다.   
@@ -92,12 +92,9 @@
   결과물은 정렬되어 있지 않기(unordered selection) 때문에 정렬을 위해 추가적으로 k*log(k)만큼의   
   시간이 더 필요하다.  
      
-     
-여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
+  여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
 
-6. bubble sort
+### [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
-    http://en.wikipedia.org/wiki/Bubble_sort
-
-   - sorting을 배울때 가장 처음 배우는 알고리즘. n^2의 time complexity
-
+- sorting을 배울때 가장 처음 배우는 알고리즘.  
+  n^2의 time complexity
