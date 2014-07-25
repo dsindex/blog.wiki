@@ -14,7 +14,7 @@ http://marknelson.us/2002/03/01/next-permutation/
   모든 자리수의 숫자가 5 이하라도 '22344', '323443'은 자릿수 합이 같다.   
   따라서, 모든 자릿수가 distinct하다는 조건이 추가되어야 한다.   
 
-```
+```python
 '''
 i should not be composed with zero : 103 (x)
 i's decimal points should be equal to dp : 123, 321, ...
@@ -42,7 +42,7 @@ def sum_digit(i, dp) :
 
 #### code
 
-```
+```python
 #!/usr/bin/env python
 #-*- coding: utf8 -*-
 
