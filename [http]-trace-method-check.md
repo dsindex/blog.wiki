@@ -1,8 +1,8 @@
 아래와 같은 방법으로 어떤 port에 대해서 http trace method가 활성화 되었는지 확인 가능하다. 
 
 > $ telnet ip port   
-  OPTIONS / HTTP/1.1    <- 입력 
-  HOST:ip               <- 입력
+  OPTIONS / HTTP/1.1    <- 입력   
+  HOST:ip               <- 입력  
   (enter)  
   HTTP/1.1 200 OK  
   Allow: POST, TRACE, OPTIONS  
