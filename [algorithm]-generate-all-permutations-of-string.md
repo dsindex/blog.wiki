@@ -40,7 +40,7 @@ def sum_digit(i, dp) :
   구현 방법을 숫자를 string으로 바꾸는 방법이 아니라 array를 사용해야한다.   
   이건 digit array를 사용하도록 수정하면 된다. 일단 귀찮음이 .....   
 
-#### code
+#### 테스트 코드
 
 ```python
 #!/usr/bin/env python
