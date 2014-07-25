@@ -9,6 +9,11 @@
   Content-Length: 0  
   Server: ~~  
 
+#### 참고
 
+  - 특정 포트가 열려있는지 확인
+  
+    > netstat -antlp  
 
+    `lsof`로는 확인이 안되는 경우도 있음
    
