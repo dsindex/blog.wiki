@@ -66,7 +66,7 @@
 - 결과를 저장하는 자료구조를 heap으로 할 경우 memory move 연산 없이 가능하기 때문에   
   n * log(k) 시간으로 처리 가능하다.   
     
-### 4. partial heap sort를 사용해서도 top-k selection을 구현할 수 있다.
+### 4. partial heap sort
 
 - partial heap sort는 heap sort 알고리즘을 그대로 활용하면서 k건만 정렬되면 거기서 정지시키는 방식이다.  
 - 결과물은 정렬되어 있다(ordered selection)  
@@ -76,7 +76,7 @@
     : 그 다음부터는 shiftDown을 k번 수행하면 되기 때문에   
       전체 수행 시간이 n + k*log(n)  
 
-### 5. [quick select](http://en.wikipedia.org/wiki/Quickselect)를 사용해서 top-k selection을 구현할 수있다. 
+### 5. [quick select](http://en.wikipedia.org/wiki/Quickselect) 
 
 - top-k selection 알고리즘은 quick select를 활용해서도 구현가능하다.  
 - quick select  
