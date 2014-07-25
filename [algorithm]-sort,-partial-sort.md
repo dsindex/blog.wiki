@@ -43,8 +43,7 @@
   [3]: http://en.wikipedia.org/wiki/Stirling's_approximation       
 - quick sort는 space complexity가 log(n)인데 비해서 heap sort는 추가적인 공간 없이 배열에서 swap 연산으로 정렬  
   [in-place 알고리즘](http://en.wikipedia.org/wiki/In-place_algorithm)    
-  heap을 만들때는 largest value가 root에 있지만, 만든 이후 배열의 마지막으로 보내면   
-  가장 마지막 원소가 largest value가 된다. 즉, 배열은 heap 영역과 sorted 영역으로 구분된다.   
+  heap을 만들때는 largest value가 root에 있지만, 만든 이후 배열의 마지막으로 보내면 가장 마지막 원소가 largest value가 된다. 즉, 배열은 heap 영역과 sorted 영역으로 구분된다.   
 - 기본적으로 recursive 방식이 아니다.  
 
 ### 3. [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
@@ -54,8 +53,7 @@
       **A streaming, single-pass partial sort is also possible using heaps or other priority queue data structures. First, insert the first k elements of the input into the structure. Then make one pass over the remaining elements, add each to the structure in turn, and remove the largest element. Each insertion operation also takes O(log k) time, resulting in O(n log k) time overall; this algorithm is practical for small values of k and in online settings.**
     
 - 결과를 저장하는 배열(bucket)이 있는 경우 대략 아래와 같이 구현할 수 있다.     
-  예를 들어서 길이가 아주 긴 배열이 있을 때, 이중에서 최대값을 갖는 element 10개만 뽑고 싶은 경우가 있다.   
-  이때, 사이즈가 10인 bucket을 하나 두고 배열을 한번 스캔하면서 원하는 결과를 얻을 수 있다.   
+  예를 들어서 길이가 아주 긴 배열이 있을 때, 이중에서 최대값을 갖는 element 10개만 뽑고 싶은 경우가 있다. 이때, 사이즈가 10인 bucket을 하나 두고 배열을 한번 스캔하면서 원하는 결과를 얻을 수 있다.   
   배열을 스캔하면서 :   
   1) 초기 하나의 element를 bucket에 insert  
   2) 다음 element에 대해서   
@@ -89,8 +87,7 @@
   그것을 기준으로 오른쪽 배열이 바로 top-k list라는 것을 알 수 있을 것이다.    
   time complexity  
   n + k*log(k)  
-  결과물은 정렬되어 있지 않기(unordered selection) 때문에 정렬을 위해 추가적으로 k*log(k)만큼의   
-  시간이 더 필요하다.  
+  결과물은 정렬되어 있지 않기(unordered selection) 때문에 정렬을 위해 추가적으로 k*log(k)만큼의 시간이 더 필요하다.  
      
   여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
 
