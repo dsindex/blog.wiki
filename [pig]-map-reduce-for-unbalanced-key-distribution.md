@@ -10,14 +10,14 @@ reducer에서 처리할 일을 mapper로 당겨서 어느정도 처리해주는 
 
 ### sample pig script
 
-1. 데이터 단순 정렬 및 분산
+#### 데이터 단순 정렬 및 분산
 
 ```pig
 A = LOAD '$output1' USING PigStorage('\t');   
 STORE A INTO '$output2' USING PigStorage('\t'); <-- 같은 종류의 key값을 가급적 하나의 파일로 모은다. 정렬 및 block 단위로 입력 분산   
 ```
 
-2. reducer에서 할일을 mapper에서 전처리
+#### reducer에서 할일을 mapper에서 전처리
 
 ```pig
 define mapcmd    `$progname1` ship('$progpath1');
