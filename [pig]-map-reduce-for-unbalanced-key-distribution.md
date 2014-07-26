@@ -7,7 +7,7 @@
 
 모든 문제에 적용되는 것은 아니겠지만, 간단한 원칙이 하나 있다.   
 
-"divide and conquer"  
+> divide and conquer 
 
 reducer에서 처리할 일을 mapper로 당겨서 어느정도 처리해주는 방식이다.   
 (merge sort 알고리즘과 비슷한 개념)  
