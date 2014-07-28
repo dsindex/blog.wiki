@@ -1,7 +1,7 @@
-[reference 1](https://speakerdeck.com/bfaludi/python-performance-tuning)
+[reference 1](https://speakerdeck.com/bfaludi/python-performance-tuning)  
 [reference 2](http://stackoverflow.com/questions/582336/how-can-you-profile-a-python-script)
 
-> python -m cProfile -o cprofile.stats <script_name>
+> python -m cProfile -o cprofile.stats script.py
 
 ```python
 [cprofile_stats.py]
