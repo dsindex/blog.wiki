@@ -1,0 +1,1 @@
+[easy manual](http://rogerdudler.github.io/git-guide/index.ko.html)
