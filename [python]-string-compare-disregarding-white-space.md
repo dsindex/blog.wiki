@@ -69,6 +69,8 @@ def compare(a, b):
 
 #### string.translate, split, re.sub 처리 속도 테스트
 
+* 단순 비교를 위해서, utf8 string, whitespace는 `공백`만 있다고 가정하자. 
+
 ```python
 
 #!/usr/bin/env python
@@ -123,6 +125,9 @@ def compare_re(a, b):
     """
     return re.sub("\s*", "", a) == re.sub("\s*", "", b)
 
+def compare_replace(a, b):
+    return a.replace(" ","") == b.replace(" ","")
+
 if __name__ == '__main__':
 
     parser = OptionParser()
@@ -139,6 +144,8 @@ if __name__ == '__main__':
     print "split : " + str(t.timeit(100000))
     t = timeit.Timer(stmt="test.compare_re(test.a,test.b)", setup="import test")
     print "re : " + str(t.timeit(100000))
+    t = timeit.Timer(stmt="test.compare_replace(test.a,test.b)", setup="import test")
+    print "replace : " + str(t.timeit(100000))
 
 ```
 
@@ -146,4 +153,7 @@ if __name__ == '__main__':
 
 > translate : 0.171314001083  
   split : 0.123250961304  
-  re : 1.36332392693
+  re : 1.36332392693  
+  replace : 0.144765138626  
+
+* 결과적으로 `simple is best`
