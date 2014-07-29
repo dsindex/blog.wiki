@@ -56,7 +56,7 @@ def compare(a, b):
 
 ```
 
-#### using 'replace'
+#### using `replace`
 
 ```python
 
