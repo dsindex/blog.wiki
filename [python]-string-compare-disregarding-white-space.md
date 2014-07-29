@@ -31,17 +31,6 @@ def compare(a,b):
 
 * 참고 : [dict.fromkeys()](http://www.tutorialspoint.com/python/dictionary_fromkeys.htm)
 
-#### using `split`
-
-```python
-
-def compare(a,b):
-    return a.split() == b.split()
-
-```
-
-* translate()를 사용하는 방법과 비교하면 unicode일때나 아닐때나 동일하게 동작하는 split()방법이 더 깔끔해보인다. 
-
 #### using `re`
 
 ```python
@@ -67,7 +56,16 @@ def compare(a, b):
 
 ```
 
-#### string.translate, split, re.sub 처리 속도 테스트
+#### using 'replace'
+
+```python
+
+def compare(a, b):
+    return a.replace(" ","") == b.replace(" ","")
+
+```
+
+#### string.translate, re.sub, string.replace 처리 속도 테스트
 
 * 단순 비교를 위해서, utf8 string, whitespace는 `공백`만 있다고 가정하자. 
 
@@ -116,9 +114,6 @@ def compare_translate_utf8(a,b):
     """
     return a.translate(NULL, WHITE) == b.translate(NULL, WHITE)
 
-def compare_split(a,b):
-    return a.split() == b.split()
-
 def compare_re(a, b):
     """
     Compare two base strings, disregarding whitespace
@@ -140,8 +135,6 @@ if __name__ == '__main__':
 
     t = timeit.Timer(stmt="test.compare_translate_utf8(test.a,test.b)", setup="import test")
     print "translate : " + str(t.timeit(100000))
-    t = timeit.Timer(stmt="test.compare_split(test.a,test.b)", setup="import test")
-    print "split : " + str(t.timeit(100000))
     t = timeit.Timer(stmt="test.compare_re(test.a,test.b)", setup="import test")
     print "re : " + str(t.timeit(100000))
     t = timeit.Timer(stmt="test.compare_replace(test.a,test.b)", setup="import test")
@@ -152,7 +145,6 @@ if __name__ == '__main__':
 * 실행 결과는 아래와 같다. 
 
 > translate : 0.171314001083  
-  split : 0.123250961304  
   re : 1.36332392693  
   replace : 0.144765138626  
 
