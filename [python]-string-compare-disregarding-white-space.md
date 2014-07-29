@@ -31,7 +31,7 @@ def compare(a,b):
 
 * 참고 : [dict.fromkeys()](http://www.tutorialspoint.com/python/dictionary_fromkeys.htm)
 
-#### using `split()`
+#### using `split`
 
 ```python
 
