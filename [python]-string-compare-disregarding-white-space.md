@@ -66,3 +66,84 @@ def compare(a, b):
     return re.sub("\s*", " ", a) == re.sub("\s*", " ", b)
 
 ```
+
+#### string.translate, split, re.sub 처리 속도 테스트
+
+```python
+
+#!/usr/bin/env python
+#-*- coding: utf8 -*-
+
+import os
+import sys
+import re
+from   optparse import OptionParser
+import time
+import string
+import timeit
+
+# --verbose
+VERBOSE = 0
+
+NULL  = string.maketrans("","")
+WHITE = string.whitespace
+WHITE_MAP = dict.fromkeys(ord(c) for c in WHITE)
+
+a = "ab cd ef"
+b = "a b c d e f"
+
+def compare_translate(a,b):
+    """
+    Compare two base strings, disregarding whitespace
+    """
+    # unicode의 경우
+    if isinstance(a, unicode):
+        astrip = a.translate(WHITE_MAP)
+    # unicode가 아닌 경우
+    else:
+        astrip = a.translate(NULL, WHITE)
+    if isinstance(b, unicode):
+        bstrip = b.translate(WHITE_MAP)
+    else:
+        bstrip = b.translate(NULL, WHITE)
+    return astrip == bstrip
+
+def compare_translate_utf8(a,b):
+    """
+    Compare two base strings, disregarding whitespace
+    """
+    return a.translate(NULL, WHITE) == b.translate(NULL, WHITE)
+
+def compare_split(a,b):
+    return a.split() == b.split()
+
+def compare_re(a, b):
+    """
+    Compare two base strings, disregarding whitespace
+    """
+    return re.sub("\s*", "", a) == re.sub("\s*", "", b)
+
+if __name__ == '__main__':
+
+    parser = OptionParser()
+    parser.add_option("--verbose", action="store_const", const=1, dest="verbose", help="verbose mode")
+    (options, args) = parser.parse_args()
+
+    if options.verbose == 1 : VERBOSE = 1
+
+    startTime = time.time()
+
+    t = timeit.Timer(stmt="test.compare_translate_utf8(test.a,test.b)", setup="import test")
+    print "translate : " + str(t.timeit(100000))
+    t = timeit.Timer(stmt="test.compare_split(test.a,test.b)", setup="import test")
+    print "split : " + str(t.timeit(100000))
+    t = timeit.Timer(stmt="test.compare_re(test.a,test.b)", setup="import test")
+    print "re : " + str(t.timeit(100000))
+
+```
+
+* 실행 결과는 아래와 같다. 
+
+> translate : 0.171314001083  
+  split : 0.123250961304  
+  re : 1.36332392693
