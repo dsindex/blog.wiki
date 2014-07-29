@@ -1,0 +1,68 @@
+[reference 1](https://groups.google.com/forum/#!topic/comp.lang.python/Ktj66cwy4zM)  
+[reference 2](http://dryice.name/blog/python/compare-strings-disregarding-whitespace-without-re/)
+
+흥미로운 내용이다. `python`에서 두 문자열을 비교할때, `whitespace`를 무시하고 비교하는 방법
+
+#### using `string.translate`
+
+```python
+
+import string
+NULL = string.maketrans("","")
+WHITE = string.whitespace
+WHITE_MAP = dict.fromkeys(ord(c) for c in WHITE)
+
+def compare(a,b):
+     """
+     Compare two base strings, disregarding whitespace
+     """
+     # unicode의 경우
+     if isinstance(a, unicode):
+         astrip = a.translate(WHITE_MAP)
+     # unicode가 아닌 경우
+     else:
+         astrip = a.translate(NULL, WHITE)
+     if isinstance(b, unicode):
+         bstrip = b.translate(WHITE_MAP)
+     else:
+         bstrip = b.translate(NULL, WHITE)
+     return astrip == bstrip
+``` 
+
+* 참고 : [dict.fromkeys()](http://www.tutorialspoint.com/python/dictionary_fromkeys.htm)
+
+#### using `split()`
+
+```python
+
+def compare(a,b):
+    return a.split() == b.split()
+
+```
+
+* translate()를 사용하는 방법과 비교하면 unicode일때나 아닐때나 동일하게 동작하는 split()방법이 더 깔끔해보인다. 
+
+#### using `re`
+
+```python
+
+import re
+def compare(a, b):
+    """
+    Compare two base strings, disregarding whitespace
+    """
+    return re.sub("\s*", "", a) == re.sub("\s*", "", b)
+
+``` 
+
+* 참고로 여러개의 공백을 하나로 `normalize`한 다음 비교하는 방법은 아래와 같다. 
+
+```python
+
+def compare(a, b):
+    """
+    Compare two base strings, normalizing whitespace
+    """
+    return re.sub("\s*", " ", a) == re.sub("\s*", " ", b)
+
+```
