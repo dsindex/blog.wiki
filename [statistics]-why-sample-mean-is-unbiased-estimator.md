@@ -45,5 +45,5 @@ Expection은 linear operator이므로 sum을 밖으로 빼면 :
   
 E(Xi)는 모든 i(1...n)에 대해서 동일한 값을 갖으므로 :
 
-(4) E(X') = (n*E(Xi)) / n = E(Xi) = μ = global mean 
+(5) E(X') = (n*E(Xi)) / n = E(Xi) = μ = global mean 
    
