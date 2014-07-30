@@ -24,7 +24,8 @@ sample mean X' = (X1 + X2 + ... + Xn)/n = sum(Xi)/n = S(n)
 * random variable X ~ (μ,σ<sup>2</sup>)
   - S(n) ~ (μ,σ<sup>2</sup>/2) for large enough n
   - X가 정규분포를 따르는 경우, sample mean S(n)는 n이 충분히 큰 경우  
-    평균이 μ, 분산이 σ<sup>2</sup>/2인 정규분포를 따른다.
+    평균이 μ, 분산이 σ<sup>2</sup>/2인 정규분포를 따른다.  
+    (엄밀하게 말하자면, n이 무한으로 커질때)
   - by [Central Limit Theorem](http://en.wikipedia.org/wiki/Central_limit_theorem)  
     
 
