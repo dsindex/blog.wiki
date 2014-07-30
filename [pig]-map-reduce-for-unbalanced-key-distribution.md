@@ -33,3 +33,16 @@ E = STREAM D THROUGH reducecmd AS (key1, key2, val1, val23);    <-- 전체 병�
 F = ORDER E BY key1 ASC, key2 ASC;
 STORE F INTO '$output' USING PigStorage('\t');
 ```
+
+### idea behind
+
+#### general 
+
+* [이 문서](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3563.pdf)를 참고
+* map-reduce performance 튜닝을 위한 요소로 존재하는 combiner에 주목 
+
+#### combiner
+
+* `데이터 단순 정렬 및 분산`은 combiner의 효율성을 높이기 위해서 미리 key값이 같은 경우 같은 파일에 모이게 한다. 물론, 여러개의 파일에 걸쳐서 같은 key값이 존재할 수 있다. 
+
+* `reducer에서 할 일을 mapper에서 전처리`는 사실상 combiner와 동일한 기능을 수행한다. combiner를 구현하기 위해서는 [여기](http://stackoverflow.com/questions/11731770/combiner-and-reducer-can-be-different) 언급된 것과 같이 여러가지 조건이 필요하지만, streaming을 사용하는 구현에서는 map 프로그램의 내부에서 자체적으로 구현하면 된다. 
