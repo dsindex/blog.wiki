@@ -1,0 +1,45 @@
+debug 값이 True인 경우는   
+`autoreload`때문에 multi process로 실행이 안된다.   
+따라서, debug값에 따라서 single, multi로 분기 실행되도록 해야한다.   
+
+```python
+import tornado.web
+import tornado.ioloop
+import tornado.web
+import tornado.httpserver
+import tornado.process
+import tornado.autoreload as autoreload
+
+from tornado.options import define, options
+
+class Application(tornado.web.Application):
+    def __init__(self):
+        settings = dict(
+            static_path = os.path.join(os.path.dirname(__file__), 'static'),
+            template_path = os.path.join(os.path.dirname(__file__), 'templates'),
+            autoescape = None,
+            debug = options.debug,
+            gzip = True
+        )
+
+        handlers = [
+            (r'/', IndexHandler),
+        ]
+
+        tornado.web.Application.__init__(self, handlers, **settings)
+        autoreload.add_reload_hook(self.finalize)
+        .....
+
+def main():
+    tornado.options.parse_command_line()
+    application = Application()
+    httpServer = tornado.httpserver.HTTPServer(application, no_keep_alive=True)
+    if options.debug == True :
+        httpServer.listen(options.port)
+    else :
+        httpServer.bind(options.port)
+        httpServer.start(0) # Forks multiple sub-processes
+    .....
+    tornado.ioloop.IOLoop.instance().start()
+    ....
+```
