@@ -2,11 +2,15 @@
 
 Q : `sample mean`이 어째서 `global mean`의 `unbiased estimator`인가?
 
-* background
+* 이 질문은 아래와 같이 바꿀 수 있다. 
+
+> sample mean의 Expection과 global mean이 같은가?
+
+* 배경지식
   - [reference 1](https://answers.yahoo.com/question/index?qid=20080327173035AAiJUNx)  
     [reference 2](http://shazam.econ.ubc.ca/intro/sampdist.htm)
 
-* random sample(size n) X(or Xi)
+* random sample(size n) : (X1, X2, ..., Xn)
 ```
  | trial | X1  | X2  | ... | Xn  | sum(Xi) | sample mean(X')   |  
  | 1     | 0.8 | 0.4 | ... | 0.5 | 0.64*n  | 0.64              |  <-- a random sample 
@@ -16,7 +20,7 @@ Q : `sample mean`이 어째서 `global mean`의 `unbiased estimator`인가?
  
 * global mean = μ = E(X1) = E(X2) = ... = E(Xn) = E(Xi) = E(X)
 
-* prof
+* 증명
 
 ```
 (X1, X2, ..., Xn) : random sample
