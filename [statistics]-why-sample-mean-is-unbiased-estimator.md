@@ -11,12 +11,12 @@ Q : `sample mean`이 어째서 `global mean`의 `unbiased estimator`인가?
     [reference 2](http://shazam.econ.ubc.ca/intro/sampdist.htm)
 
 * random sample(size n) : (X1, X2, ..., Xn)
-```
- | trial | X1  | X2  | ... | Xn  | sum(Xi) | sample mean(X')   |  
- | 1     | 0.8 | 0.4 | ... | 0.5 | 0.64*n  | 0.64              |  <-- a random sample 
- | 2     | 0.7 | 0.6 | ... | 0.7 | 0.67*n  | 0.67              |  
- ....   
-```   
+
+| trial   | X1     | X2     | ...    | Xn     | sum(Xi)| sample mean(X') | etc                 |
+| ------  | ------ | ------ | ------ | ------ | ------ | ------          | -----:              |
+| 1       | 0.8    | 0.4    | ...    | 0.5    | 0.64*n | 0.64            | <-- a random sample |
+| 2       | 0.7    | 0.6    | ...    | 0.7    | 0.67*n | 0.67            |                     |  
+| ...     |        |        |        |        |        |                 |                     |
  
 * global mean = μ = E(X1) = E(X2) = ... = E(Xn) = E(Xi) = E(X)
 
