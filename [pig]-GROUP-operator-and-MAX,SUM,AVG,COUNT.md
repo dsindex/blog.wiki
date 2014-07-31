@@ -7,7 +7,7 @@ pig에서 특정 column에 한정해서 column(혹은 다른 column의)의 최�
 F = STREAM E THROUGH proc AS (key:chararray, score:float, value:chararray);
 -- get count of rows and max value in column 'score' for each 'key'
 G = GROUP F BY key;
-H = FOREACH G GENERATE FLATTEN(F.(key,score,value)), COUNT(F), MAX(F.score));
+H = FOREACH G GENERATE FLATTEN(F.(key,score,value)), COUNT(F), MAX(F.score);
 ...
 ``` 
 
@@ -18,6 +18,6 @@ H = FOREACH G GENERATE FLATTEN(F.(key,score,value)), COUNT(F), MAX(F.score));
 F = STREAM E THROUGH proc AS (key:chararray, score:float, value:chararray);
 -- get count of rows and max value in column 'score' through all rows
 G = GROUP F ALL;
-H = FOREACH G GENERATE FLATTEN(F.(key,score,value)), COUNT(F), MAX(F.score));
+H = FOREACH G GENERATE FLATTEN(F.(key,score,value)), COUNT(F), MAX(F.score);
 ...
 ```
