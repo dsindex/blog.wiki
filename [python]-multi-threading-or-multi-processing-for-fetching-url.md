@@ -2,7 +2,7 @@
 
 특정 WEB API에 대량의 쿼리를 던져서 결과를 받아올 경우,  `multi-threading`이나 `multi-processing`을 사용해서 구현할수 있다. 아래 코드는 위 링크의 것을 약간 수정한 버전이다.  
 
-`python`의 `Global Interpreter Lock`때문에 threading을 가지고 구현한 버전은 사실상 `single thread`로 동작하게 된다. 따라서, 거의 코드변경 없이 `multiprocessing`을 사용하는 것이 좋다. multiprocessing의 코딩 스타일은 threading을 사용할때와 거의 동일하고 내부적으로 process를 이용해서 GIL을 극복했다. process간 데이터 교환/상태 공유(예를 들어서, args에 있는 parameter가 어떻게 다른 process에 전달되는가?) 다음과 같은 것들을 사용한다.[^1] 
+`python`의 `Global Interpreter Lock`때문에 threading을 가지고 구현한 버전은 사실상 `single thread`로 동작하게 된다. 따라서, 거의 코드변경 없이 `multiprocessing`을 사용하는 것이 좋다. multiprocessing의 코딩 스타일은 threading을 사용할때와 거의 동일하고 내부적으로 process를 이용해서 GIL을 극복했다. process간 데이터 교환/상태 공유는 (예를 들어서, args에 있는 parameter가 어떻게 다른 process에 전달되는가?) 다음과 같은 것들을 사용한다.[^1]
 [^1]: https://docs.python.org/2/library/multiprocessing.html 
 
 * 데이터의 교환
