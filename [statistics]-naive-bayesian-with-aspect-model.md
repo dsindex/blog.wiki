@@ -2,7 +2,7 @@ motivation : [Named Entity Disambiguation with Freebase](http://static.googleuse
 
 * `naive bayesian`을 가지고 동명이인에 대한 중의성해소를 한다고 하자. (예를 들어서, '농수선수 이상민'과 '가수 이상민'을 구분) 
 
-일반적으로 사용하는 naive bayesian 분류기의 경우 class 확률 p\(c\)와 feature 확률 p(f | c)을 계산해 두는 것이 핵심이다. 
+일반적으로 사용하는 naive bayesian 분류기의 경우 class 확률 p( c )와 feature 확률 p(f | c)을 계산해 두는 것이 핵심이다. 
 aspect model의 경우 feature w(혹은 단어 w)가 어떤 variable z에서 생성되었고, c가 주어졌을 때 z의 분포를 안다면 아래와 같이 계산한다. 
 
 ```
