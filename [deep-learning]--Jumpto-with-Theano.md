@@ -1,4 +1,3 @@
-
 #### [deep learning survey](http://www.cs.unm.edu/~pdevineni/papers/Mo.pdf)
 
 #### [tutorial](http://deeplearning.net/tutorial/deeplearning.pdf)
@@ -26,6 +25,7 @@
 #### [installing Theano](http://deeplearning.net/software/theano/install_centos6.html#install-centos6)
 
 1. install blas, atlas, lapack
+  - [repo file for redhat 6](https://github.com/dsindex/blog/wiki/%5Brepo%5D-epel.repo-for-redhat-6)
 
 ```
 yum install blas-3.2.1-4.el6.x86_64  atlas-3.8.4-2.el6.x86_64 lapack-3.2.1-4.el6.x86_64  
@@ -48,7 +48,6 @@ python2.7을 altinstall로 설치할 경우
 문제가 된다.  따라서, 추가하고 ldconfig를 실행.
 ```
    
-
 
 
 
