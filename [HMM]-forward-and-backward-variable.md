@@ -1,0 +1,10 @@
+[`Hidden Markov Model`](http://blog.daum.net/hazzling/15669927)에서 관측열의 확률 P(O)를 계산할때 사용하는  `forward variable`, `backward variable`에 대해서 수식 전개를 하면 아래와 같다. (더 자세한 사항은 [Linguist's Guide to Statistics](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.48.3847) 참고)
+
+![alpha_beta](https://dl.dropboxusercontent.com/u/5061852/alpha_beta.png)
+
+P(O)를 계산할때는 굳이 beta값은 필요가 없을것이다. 그렇다면, 모델을 학습시킬 때는 beta값이 어떤 역할을 하는지 수식을 전개시켜서 확인해보자.   우선 transition probability를 추정하기 위해서 "어떤 특정 관측열 O가 주어졌을 때, 시간 t의 상태가  si이고  시간 t+1의 상태가 sj일 확율"을 계산할 필요가 있다. 그래야 전체 관측열 데이터를 가지고 통계적으로 추정할 수 있을 것이니...   
+이 확률값을 epsilon(t, i, j)이라고 전개하면 아래와 같다.   
+
+![forward_backward_var](https://dl.dropboxusercontent.com/u/5061852/forward_backward_var.png)
+
+epsilon 값은 alpha, beta 값을 포함하기 때문에 `forward-backward variable`이라고 부르며 beta 값이 없으면 이것을 계산할수가 없을 것이다.
