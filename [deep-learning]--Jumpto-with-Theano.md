@@ -3,28 +3,28 @@
 #### [tutorial](http://deeplearning.net/tutorial/deeplearning.pdf)
 
 #### references
-1. [`Restricted Boltzman Machine`](http://en.wikipedia.org/wiki/Restricted_Boltzmann_machine)
+* [`Restricted Boltzman Machine`](http://en.wikipedia.org/wiki/Restricted_Boltzmann_machine)
   - [ref 1](http://abipictures.tistory.com/773)
   - [ref 2](http://imonad.com/rbm/restricted-boltzmann-machine/)
 
-2. [`Gibbs Sampling`](http://en.wikipedia.org/wiki/Gibbs_sampling)
+* [`Gibbs Sampling`](http://en.wikipedia.org/wiki/Gibbs_sampling)
   - [youtube 1](http://www.youtube.com/watch?v=QaojSzk7Hpw)
   - [youtube 2](http://www.youtube.com/watch?v=A8Jo6aQ8Lcg)
 
-3. `GPU` and [`CUDA`](http://ko.wikipedia.org/wiki/CUDA)
+* `GPU` and [`CUDA`](http://ko.wikipedia.org/wiki/CUDA)
   - [using gpu](http://deeplearning.net/software/theano/tutorial/using_gpu.html)
 
-4. [`Theano`](http://deeplearning.net/software/theano/index.html)
+* [`Theano`](http://deeplearning.net/software/theano/index.html)
   - [numpy](http://docs.scipy.org/doc/numpy/user/index.html)
   - [tutorial](http://deeplearning.net/software/theano/tutorial/index.html#tutorial)
   - 참고로 Theano의 한글발음은 [`테아노`](http://ko.wikipedia.org/wiki/%ED%85%8C%EC%95%84%EB%85%B8_(%EC%B2%A0%ED%95%99%EC%9E%90))이다.
 
-5. [Deep Learning,NLP,and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
+* [Deep Learning,NLP,and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
   - Word Embeddings 
 
 #### [installing Theano](http://deeplearning.net/software/theano/install_centos6.html#install-centos6)
 
-1. install blas, atlas, lapack
+* install blas, atlas, lapack
   - [repo file for redhat 6](https://github.com/dsindex/blog/wiki/%5Brepo%5D-epel.repo-for-redhat-6)
 
 ```
@@ -37,9 +37,9 @@ blas-devel-3.2.1-4.el6.x86_64.rpm
 lapack-devel-3.2.1-4.el6.x86_64.rpm
 ```
 
-2. pip install nose
+* pip install nose
 
-3. [import theano  오류](http://stackoverflow.com/questions/21342931/error-importing-theano)
+* [import theano  오류](http://stackoverflow.com/questions/21342931/error-importing-theano)
 
 ```
 python2.7을 altinstall로 설치할 경우 
