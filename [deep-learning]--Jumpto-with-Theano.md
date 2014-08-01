@@ -37,7 +37,11 @@ blas-devel-3.2.1-4.el6.x86_64.rpm
 lapack-devel-3.2.1-4.el6.x86_64.rpm
 ```
 
-* pip install nose
+* install nose
+
+```
+pip install nose
+```
 
 * [import theano  오류](http://stackoverflow.com/questions/21342931/error-importing-theano)
 
