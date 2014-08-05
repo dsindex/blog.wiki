@@ -44,7 +44,7 @@ p(Y=1 | X=z) = (z의 label이 1인 갯수) / (z의 갯수)
 | 0 | 0.6 | 0.3 | ... |	0.5  | 0.5  | 0.5  | ... | 0.9 |
 | 1 | 0.4 | 0.7 | ... |	0.5  | 0.5  | 0.5  | ... | 0.1 |
 
-학습데이터에 있는 경우에 대해서는 특별히 건드리지 않았는데, 이것을 보통 `consistent to traning material`이라고 표현한다. 즉, 학습데이터를 매우 잘 표현하면서 동시에 H(Y | X)를 최대화 시키는 모델이 바로 가장 좋은 모델이라는 것이다. 이와 같은 기본 개념을 이해하고 나서, [이 문서](http://www.scai.fraunhofer.de/fileadmin/images/bio/data_mining/paper/crf_klinger_tomanek.pdf)에 나오는 Maximum Entropy Model의 수식 유도과정을 보면 좀더 이해하기 편할 것이다.   
+학습데이터에 있는 경우에 대해서는 특별히 건드리지 않았는데, 이것을 보통 `consistent to training material`이라고 표현한다. 즉, 학습데이터를 매우 잘 표현하면서 동시에 H(Y | X)를 최대화 시키는 모델이 바로 가장 좋은 모델이라는 것이다. 이와 같은 기본 개념을 이해하고 나서, [이 문서](http://www.scai.fraunhofer.de/fileadmin/images/bio/data_mining/paper/crf_klinger_tomanek.pdf)에 나오는 Maximum Entropy Model의 수식 유도과정을 보면 좀더 이해하기 편할 것이다.   
 
 위에서 언급된 `likelihood`에 대해는 [`Bayesian Theorem`](http://en.wikipedia.org/wiki/Bayes'_theorem)을 참고. 
 
