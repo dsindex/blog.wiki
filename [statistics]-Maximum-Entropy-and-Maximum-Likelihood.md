@@ -27,8 +27,23 @@ P(Y=0 | X=z) ~= p(X=z | Y=0) = (X=z 건수) / (Y=0 건수)
 P(Y=1 | X=z) ~= p(X=z | Y=1) = (X=z 건수) / (Y=1 건수)
 ```
 
-그런데 이렇게 구한 확률이 모집단에도 그대로 적용될까?(타당한가?) 그렇다고 가정하고 구하는 방법이 바로 [`Maximum Likelihood Estimation`](http://en.wikipedia.org/wiki/Maximum_likelihood)이다. MLE 방법은 데이터로부터 역으로 모델 파라미터를 추정하는 기법으로 `데이터`와 `모델` 사이 `likelihood`를 최대화 시키는 방향으로 모델 파라미터를 결정한다.
+그런데 이렇게 구한 확률이 모집단에도 그대로 적용될까?(타당한가?) 그렇다고 가정하고 구하는 방법이 바로 [`Maximum Likelihood Estimation`](http://en.wikipedia.org/wiki/Maximum_likelihood)이다. MLE 방법은 데이터로부터 역으로 모델 파라미터를 추정하는 기법으로 `데이터`와 `모델` 사이 `likelihood`를 최대화 시키는 방향으로 모델 파라미터를 결정한다.  
 
+```
+MLE에 대해서 좀더 자세하게 설명하면, 우선 likelihood를 알아야 한다. 
+likelihood는 아래와 같이 정의된다. 
+
+L(theta|evidence) = p(evidence|theta) 
+
+* theta : 모델 파라미터, 개별 p(Y=y | X=x) 값들이라고 생각하면 된다. 
+        : theta는 사실 random variable이 아니므로, p(evidence;theta)라고 표현하기도 한다. 
+
+p(evidence|theta)는 관측데이터 자체의 확률로 language model과 비교하면 어떤 corpus 자체의 확률이라고 생각하면 된다. 
+
+L(theta|evidence) = p(evidence|theta) 
+
+
+```
 테이블로 구해진 p(Y | X)를 표현해보면 아래와 같다. 
 
 |   | a   | b   | ... | k  | l  | m  | ... | z   |
