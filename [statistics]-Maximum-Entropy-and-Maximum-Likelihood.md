@@ -25,27 +25,20 @@ MLE를 이해하려면, 우선 likelihood를 알아야 한다. likelihood는 아
 
 > L(theta|data) = p(data|theta)   
   
-- theta : 모델 파라미터, p(X=_x_ |Y=_y_), p(Y=_y_) 값들이라고 생각하면 된다. theta는 사실 random variable이 아니므로, p(data;theta)라고 표현하기도 한다. p(data|theta)는 관측데이터 자체의 확률로 language model과 비교하면 어떤 corpus 자체의 확률이라고 생각하면 된다. p(data|theta)는 data의 개별 sample에 대한 확률값의 곲으로 설명할 수 있는데, 위 예제의 샘플데이터로 표현하면(보통은 log를 취한다) :
+- theta : 모델 파라미터, p(X=_x_ |Y=_y_), p(Y=_y_) 값들이라고 생각하면 된다. theta는 사실 random variable이 아니므로, p(data;theta)라고 표현하기도 한다. p(data|theta)는 관측데이터 자체의 확률로 language model과 비교하면 어떤 corpus 자체의 확률이라고 생각하면 된다. p(data|theta)는 data의 개별 sample에 대한 확률값의 곲으로 설명할 수 있는데, 위 예제의 샘플데이터로 표현하면(보통은 log를 취한다, log likelihood) :
   
 ```
 log p(data|theta) = log { p(X=a,Y=0|theta) * p(X=b,Y=1|theta) * p(X=a,Y=0|theta) * p(X=c,Y=0|theta) .... }
               = log(p(X=a | Y=0)*p(Y=0)) + log(p(X=b | Y=1)*p(Y=1)) + log(p(X=c | Y=0)*p(Y=0)) ... ; theta
 ```
 
-theta는 'p(X=_x_ | Y=_y_), p(Y=_y_)'가 가질 수 있는 수많은 combination 중 하나라고 할 수 있는데, 이중에 어떤 theta를 선택했을 때, p(data|theta) 값이 최대값을 가질까? 최대값을 선택하는 방법은 기본적으로 `편미분`이다. 예를 들어, 'p(X=a | Y=0)=A,p(X=a | Y=0)=1-A'에 대해 계산하고 싶은 경우 log p(data|theta)를 해당 파라미터로 편미분한다. 
+theta는 'p(X=_x_ | Y=_y_), p(Y=_y_)'가 가질 수 있는 수많은 combination 중 하나라고 할 수 있는데, 이중에 어떤 theta를 선택했을 때, p(data|theta) 값이 최대값을 가질까? 최대값을 선택하는 방법은 기본적으로 `편미분`이다. 예를 들어, 'p(X=a | Y=0)=A'에 대해 계산하고 싶은 경우 log p(data|theta)를 해당 파라미터로 편미분한다. 
 
 ```
-(a,0),(a,0),(a,1) 샘플만 있다고 가정한 경우 : 
-
-d[log p(data|theta)]/d[A] = 1/(A*p(Y=0)) + 1/(A*p(Y=0)) + 1/((1-A)*p(Y=1)) = 0
-p(Y=0) + p(Y=1) = 1
-
-최대값을 찾기 위해서 우변을 0으로 두고 정리하면
-
+예를 들어, 샘플이 (a,0),(a,0),(a,0),...
 B = p(Y=0)
-1/(A*B) + 1/(A*B) + 1/((1-A)*(1-B)) = 0
-
-```  
+d[log p(data|theta)]/d[A] = d[log(A*B) + log(A*B) + log(A*B)]/d[A] = 3/A = 0 ?
+```
 
 모든 파라미터에 대해서 비슷한 방식으로 위 수식을 만족하는 값을 찾으면 되는데, 이때의 likelihood를 maximum likelihood라고 한다.
 
