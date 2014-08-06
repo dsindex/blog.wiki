@@ -32,13 +32,14 @@ log p(data|theta) = log { p(X=a,Y=0|theta) * p(X=b,Y=1|theta) * p(X=a,Y=0|theta)
               = log(p(X=a | Y=0)*p(Y=0)) + log(p(X=b | Y=1)*p(Y=1)) + log(p(X=c | Y=0)*p(Y=0)) ... ; theta
 ```           
 
-theta는 'p(X=_x_ | Y=_y_), p(Y=_y_)'가 가질 수 있는 수많은 combination 중 하나라고 할 수 있는데, 이중에 어떤 theta를 선택했을 때, p(data|theta) 값이 최대값을 가질까? 최대값을 선택하는 방법은 기본적으로 `테스트` 방법이다. 예를 들어, 'p(X=a | Y=0) = 0.1, p(X=a | Y=0) = 0.9, p(Y=0) = 0.4, p(Y=1) = 0.6'이라고 정한 다음 log p(data|theta)를 계산한다. 이때 'X=a'와 무관한 샘플에 대해서는 무시하고 계산하면 : 
+theta는 'p(X=_x_ | Y=_y_), p(Y=_y_)'가 가질 수 있는 수많은 combination 중 하나라고 할 수 있는데, 이중에 어떤 theta를 선택했을 때, p(data|theta) 값이 최대값을 가질까? 최대값을 선택하는 방법은 기본적으로 `편미분`이다. 예를 들어, 'p(X=a | Y=0)=A,p(X=a | Y=0)=1-A'에 대해 계산하고 싶은 경우 log p(data|theta)를 해당 파라미터로 편미분한다. 
 
 ```
-log p(data|theta) = log(0.1 * 0.4) + ... + log(0.1 * 0.4) + ... + log(0.9 * 0.4) + ... + log(0.9 * 0.6) + ...
+d[log p(data|theta)]/d[A] = log(A*p(Y=0)) + ... + log(A*p(Y=0)) + ... + log((1-A)*p(Y=1)) ...  = 0
+p(Y=0) + p(Y=1) = 1
 ```  
 
-'p(X=a | Y=0), p(Y=0)'를 변경시키면서 log p(data|theta)가 최대가 되는 지점을 찾으면 되는데, 이때의 likelihood를 maximum likelihood라고 한다. 'X=b,X=c,..'등에 대해서도 비슷한 방식으로 계산할 수 있다.  
+모든 파라미터에 대해서 비슷한 방식으로 위 수식을 만족하는 값을 찾으면 되는데, 이때의 likelihood를 maximum likelihood라고 한다.
 
 * 참고할만한 문서
   - [이 문서](http://statgen.iop.kcl.ac.uk/bgim/mle/sslike_3.html)는 MLE에 대한 기본 컨셉을 잘 설명하고 있다.
@@ -48,7 +49,7 @@ log p(data|theta) = log(0.1 * 0.4) + ... + log(0.1 * 0.4) + ... + log(0.9 * 0.4)
   - probability : knowing parameters -> prediction of outcomes
   - likelihood  : observation of data -> estimation of parameters   
 
-각설하고, 테이블로 구해진 p(Y | X)를 표현해보면 아래와 같다. 
+각설하고, p(Y | X)가 아래와 같다고 하자. 
 
 |   | a   | b   | ... | k  | l  | m  | ... | z   |
 |--- |---   |---   |---   |---  |---  |---  |---   | ---: |   
