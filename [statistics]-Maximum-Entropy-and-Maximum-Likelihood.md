@@ -51,7 +51,8 @@ B = p(Y=0)
 
 * 참고할만한 문서
   - [이 문서](http://statgen.iop.kcl.ac.uk/bgim/mle/sslike_3.html)는 MLE에 대한 기본 컨셉을 잘 설명하고 있다.
-  - [이 문서](http://www.ysbl.york.ac.uk/~garib/mres_course/2010/Lecture4.pdf)는 normal distribution에서 MLE로 평균과 분산을 추정하는 방법에 대해 설명하고 있다. 
+  - [이 문서](http://www.ysbl.york.ac.uk/~garib/mres_course/2010/Lecture4.pdf)는 normal distribution에서 MLE로 평균과 분산을 추정하는 방법에 대해 설명하고 있다.
+  - [이 문서](http://www.cs.princeton.edu/courses/archive/spr08/cos511/scribe_notes/0414.pdf)는 MLE와 Maximum Entropy 방법을 사용해서 conditional probability density를 추정하는 방법에 대해서 설명하고 있다.  
 
 * probability와 likelihood의 차이점
   - probability : knowing parameters -> prediction of outcomes
