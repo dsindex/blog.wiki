@@ -49,9 +49,8 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - 이 sample로부터 파라미터 θ=p (즉, success의 확률)를 추정해보자(estimation)  
     ![binomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_1.png)  
     ![binomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_2.png)    
-    ![binomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_3.png)
-
-* maximum likelihood estimation for binomial distribution and others
+ 
+* maximum likelihood estimation for other distributions
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
     - geometric,poisson
   - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf) 
