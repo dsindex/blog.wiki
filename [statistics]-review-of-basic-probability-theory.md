@@ -23,7 +23,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - partition은 여러 응용에서 사용되는 개념인데, 대표적인 것은 아래와 같다. 
     ![partition](https://dl.dropboxusercontent.com/u/5061852/partition.png)   
 * random variable
-  - 다른 말 : stochastic variable, 확률변수, support, probability function의 x축
+  - 다른 말 : stochastic variable, 확률변수 -> support, probability function의 x축
   - function from sample space to real numbers  
     f : elementary event -> R
   - 직관적으로 생각하면 sample space를 어떤 실수로 매핑시켜둔것인데, 예를 들면 주사위던지기에서     
@@ -41,7 +41,10 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     ![distribution_function](https://dl.dropboxusercontent.com/u/5061852/distribution_function.png)
 * probability function
   - 다른 말 : frequency function, f(x), probability distribution function, probability distribution
-  - discrete random variable X : f(x) = p(X=x)
-  - continuous random variable X : f(x) = F'(x) = d[F(x)]/dx
+  - for discrete random variable X : f(x) = p(X=x)
+    - probability mass function(`pmf`)
+  - for continuous random variable X : f(x) = F'(x) = d[F(x)]/dx
+    - probability density function(`pdf`)
+* expectation
    
 
