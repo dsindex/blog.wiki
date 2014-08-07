@@ -41,10 +41,12 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     ![Bernoulli estimation 4](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_4.png)
   - 따라서, `θ=p=sample mean`
   
+* MLE for binomial distribution
+  - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
 
 * maximum likelihood estimation for binomial distribution and others
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
-    - binomial,geometric,poisson
+    - geometric,poisson
   - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf) 
     - poisson,normal,gamma,multinomial
 
