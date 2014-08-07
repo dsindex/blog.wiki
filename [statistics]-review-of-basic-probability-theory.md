@@ -70,7 +70,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - 다른 말 : 카테고리 분포, generalized Bernoulli distribution
   - 베르누이 분포를 일반화한 개념. 
     - random variable X = {1,...,k}, k possible outcomes
-    - P(X=i) = pi for X=i
+    - P(X=i) = p<sub>i</sub> for X=i
     - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
   - 예를 들어서, 주사위던지기(fair die) 시행에서 각 눈금을 random variable X로 매핑하면 X는 정확히 categorial distribution을 따른다. 
 * [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
@@ -80,11 +80,12 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - categorical distribution에서 각각의 확률이 p<sub>i</sub>(i=1,...,k)  
     n번 수행한 결과 sequence는 예를 들면 '1215444433335....k....1...'  
     여기서 각각의 i에 대한 발생 횟수를  X(i)라고 하면  
-    X = [X(1),X(2),X(3),...,X(k)]
+    X = [X(1),X(2),X(3),...,X(k)], X(i) = {0,1,2,...,n}
     random vector X는 multinomial distribution을 따른다고 말한다. 
     ![multinomial_distribution](http://upload.wikimedia.org/math/4/7/f/47f3344c0d641fa910088ca66cd1ecf8.png)
-  - 위 수식에서 경우의 수가 어째서 그렇게 나오는지는 [이 문서](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/)를 보면 알 수 있다.
-    ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg) 
+  - 위 수식에서 경우의 수가 어째서 그렇게 나오는지는 [이 문서](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/)를 보면 알 수 있다. 
     - 기본 개념은 n개에서 X(1)개를 선택하는 경우의 수는 <sub>n</sub>C<sub>X(1)</sub>, 이렇게 선택한 이후에 남아있는 칸은 'n-X(1)'
     - 다시 'n-X(1)'에서 X(2)개를 선택하는 경우의 수는 <sub>n-X(1)</sub>C<sub>X(2)</sub>
-    - 이런식으로 해서 모든 경우의 수를 곱하면 된다.    
+    - 이런식으로 해서 모든 경우의 수를 곱하면 된다.
+  - 아래 그림은 n=3, k=3일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
+    ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
