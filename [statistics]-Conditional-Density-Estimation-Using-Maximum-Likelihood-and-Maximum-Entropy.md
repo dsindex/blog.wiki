@@ -41,6 +41,8 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - [solution by Wolfram Alpha](http://www.wolframalpha.com/input/?i=10x%2Fp+-+10%281-x%29%281%2F%281-p%29%29%3D0)
   - 따라서, `θ=p=sample mean`
 
+* 
+
 ----
 번역
 ----
