@@ -42,7 +42,7 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - 따라서, `θ=p=sample mean`
 
 * maximum likelihood estimation for binomial distribution and others
-  - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf)
+  - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
     - binomial,geometric,poisson
   - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf) 
     - poisson,normal,gamma,multinomial
