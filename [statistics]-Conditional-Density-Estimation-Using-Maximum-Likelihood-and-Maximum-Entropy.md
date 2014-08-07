@@ -27,7 +27,7 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - 앞에서 모델 파라미터 θ에 대해서 언급했었는데, θ값을 바꿀때마다 L(θ|X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>)값도 변할 것이다. 그렇다면 어떤 θ가 더 좋은 것일까? likelihood는 [0,1] 사이의 값을 갖는 확률이므로 당연히 더 큰 값을 갖게 하는 θ가 좋다고 할 수 있다.(`what θ makes sample data most likely?`) 
   - likelihood를 최대로 하는 θ를 찾는 방법이 바로 `maximum likelihood estimation`이다.    
 
-* why sample mean is equal to maximum likelihood estimator?
+* why sample mean is equal to maximum likelihood estimator in case Bernoulli distribution?
   - [reference](http://www.colorado.edu/economics/morey/6818/maxlik.pdf)
   - Bernoulli distribution을 따르는 random variable X가 있을 때, 이 분포로부터 생성된(drawn) 사이즈가 n인 sample이 있다고 하자. 
     - sample = { x<sub>1</sub>,x<sub>2</sub>,...,x<sub>n</sub> }
@@ -41,7 +41,11 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - [solution by Wolfram Alpha](http://www.wolframalpha.com/input/?i=10x%2Fp+-+10%281-x%29%281%2F%281-p%29%29%3D0)
   - 따라서, `θ=p=sample mean`
 
-* 
+* maximum likelihood estimation for binomial distribution and others
+  - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf)
+    - binomial,geometric,poisson
+  - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf) 
+    - poisson,normal,gamma,multinomial
 
 ----
 번역
