@@ -77,15 +77,15 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - 다른 말 : 다항분포, generalization of binomial distribution, 'one of the most important multivariate distribution'
   - 이항분포를 일반화한 개념
   - binomial distribution은 기본적으로 Bernoulli trial을 n번 수행한 결과가 sample space가 되는데, 비슷하게 multinomial distribution에서는 categorical distribution을 따르는 trial을 n번 수행한 결과가 sample space가 된다.
-  - categorical distribution에서 각각의 확률이 p<sub>i</sub>(i=1,...,k)  
+  - k-way categorical distribution에서 각각의 확률이 p<sub>i</sub>(i=1,...,k)  
     n번 수행한 결과 sequence는 예를 들면 '1215444433335....k....1...'  
-    여기서 각각의 i에 대한 발생 횟수를  X(i)라고 하면  
-    X = [X(1),X(2),X(3),...,X(k)], X(i) = {0,1,2,...,n}
+    여기서 각각의 i에 대한 발생 횟수를  x(i)라고 하면  
+    X = [x(1),x(2),x(3),...,x(k)], x(i) = {0,1,2,...,n}
     random vector X는 multinomial distribution을 따른다고 말한다. 
     ![multinomial_distribution](http://upload.wikimedia.org/math/4/7/f/47f3344c0d641fa910088ca66cd1ecf8.png)
   - 위 수식에서 경우의 수가 어째서 그렇게 나오는지는 [이 문서](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/)를 보면 알 수 있다. 
-    - 기본 개념은 n개에서 X(1)개를 선택하는 경우의 수는 <sub>n</sub>C<sub>X(1)</sub>, 이렇게 선택한 이후에 남아있는 칸은 'n-X(1)'
-    - 다시 'n-X(1)'에서 X(2)개를 선택하는 경우의 수는 <sub>n-X(1)</sub>C<sub>X(2)</sub>
+    - 기본 개념은 n개에서 x(1)개를 선택하는 경우의 수는 <sub>n</sub>C<sub>x(1)</sub>, 이렇게 선택한 이후에 남아있는 칸은 'n-x(1)'
+    - 다시 'n-x(1)'에서 x(2)개를 선택하는 경우의 수는 <sub>n-x(1)</sub>C<sub>x(2)</sub>
     - 이런식으로 해서 모든 경우의 수를 곱하면 된다.
   - 아래 그림은 n=3, k=3일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
     ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
