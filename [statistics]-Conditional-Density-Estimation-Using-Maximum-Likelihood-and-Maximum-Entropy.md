@@ -2,7 +2,11 @@
 
 model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자료라고 생각되어서 번역을 해볼까한다.(~~잘될지 모르겠지만~~)
 
-번역을 하기 전에, 우선 probability theory의 기본적인 용어(terminology)에 대해 알아보도록 하자. 읽어볼 자료 : [basic probability theory](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D-review-of-basic-probability-theory)
+번역을 하기 전에, 우선 probability theory의 기본적인 용어(terminology)에 대해 알아보도록 하자. 
+* 읽어볼 자료
+  - [basic probability theory](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D-review-of-basic-probability-theory)
+  - [why sample mean is unbiased estimator](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D-why-sample-mean-is-unbiased-estimator)
+  - [central limit theorem](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D--Central-Limit-Theorem)
  
 ----
 사전지식
