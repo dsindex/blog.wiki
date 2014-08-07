@@ -22,6 +22,10 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     f : elementary event -> R
   - 직관적으로 생각하면 sample space를 어떤 실수로 매핑시켜둔것인데, 예를 들면 주사위던지기에서     
     f : {one,two,three,four,five,six} -> {1,2,3,4,5,6}
-   
-
+* discrete and continuous random variable
+  - discrete : random variable is finite or countable
+    - 예) X = {1,2,3,4,5,6}
+  - continuous : random variable is continuous and differentiable except a finite number of points
+    - 예) X = [-infinite,+infinite]
+ 
 
