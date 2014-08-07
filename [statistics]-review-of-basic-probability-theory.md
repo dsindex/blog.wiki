@@ -17,7 +17,11 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - A(i)<sub>i=1,2,...,N</sub>가 sample space에서의 event라고 하자., A(i) != A(j)이고 'sum(P(A(i)))<sub>i=1,2,...,N</sub> = 1'을 만족할 경우, A(i)<sub>i=1,2,...,N</sub>를 sample space의 partition이라고 한다. 
   - partition은 여러 응용에서 사용되는 개념인데, 대표적인 것은 아래와 같다. 
     ![partition](https://dl.dropboxusercontent.com/u/5061852/partition.png)   
-
+* random variable(stochastic variable)
+  - function from sample space to real numbers  
+    f : elementary event -> R
+  - 직관적으로 생각하면 sample space를 어떤 실수로 매핑시켜둔것인데, 예를 들면 주사위던지기에서     
+    f : {one,two,three,four,five,six} -> {1,2,3,4,5,6}
    
 
 
