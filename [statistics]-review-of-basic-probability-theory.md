@@ -74,7 +74,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
   - 예를 들어서, 주사위던지기(fair die) 시행에서 각 눈금을 random variable X로 매핑하면 X는 정확히 categorial distribution을 따른다. 
 * [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
-  - 다른 말 : 다항분포, generalization of binomial distribution
+  - 다른 말 : 다항분포, generalization of binomial distribution, 'one of the most important multivariate distribution'
   - 이항분포를 일반화한 개념
   - binomial distribution은 기본적으로 Bernoulli trial을 n번 수행한 결과가 sample space가 되는데, 비슷하게 multinomial distribution에서는 categorical distribution을 따르는 trial을 n번 수행한 결과가 sample space가 된다.
   - categorical distribution에서 각각의 확률이 p<sub>i</sub>(i=1,...,k)  
@@ -83,4 +83,5 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     X = [X(1),X(2),X(3),...,X(k)]
     random vector X는 multinomial distribution을 따른다고 말한다. 
     ![multinomial_distribution](http://upload.wikimedia.org/math/4/7/f/47f3344c0d641fa910088ca66cd1ecf8.png)
+  - 
    
