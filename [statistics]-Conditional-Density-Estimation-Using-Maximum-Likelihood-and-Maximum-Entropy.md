@@ -52,6 +52,8 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     ![binomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_2.png)   
     - logarithm function은 `monotonically increasing`이므로 최대값이 존재한다. p에 대해 미분하면    
     ![binomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_3.png)
+    - 수식을 정리하면  
+    ![binomial estimation 4](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_4.png)  
 
 * maximum likelihood estimation for other distributions
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
