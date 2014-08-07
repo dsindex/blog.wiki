@@ -91,6 +91,6 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - 이런식으로 해서 모든 경우의 수를 곱하면 된다.
   - multinomial distribution은 [gamma function](http://en.wikipedia.org/wiki/Gamma_function)을 사용해서 아래와 같이 표현 가능하다.   
     ![multinomial_distribution_gamma](http://upload.wikimedia.org/math/a/9/8/a98d4e9f38e21f4e40f090b2771cddb2.png)
-  - 아래 그림은 n=3, k=3일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
+  - 아래 그림은 n=10, k=3, p<sub>i</sub> = [1/2,1/3,1/6] 일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
     ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
   - 예) 주사위던지기를 60번 수행했을 때, 각 눈금이 X=[8,12,5,15,14,6] 이렇게 나올 확률
