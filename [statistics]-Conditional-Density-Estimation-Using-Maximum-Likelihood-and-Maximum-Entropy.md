@@ -34,7 +34,10 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - 이 sample로부터 Bernoulli distribution의 파라미터 θ=p (즉, success의 확률)를 추정해보자(estimation)
     ![Bernoulli estimation 1](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_1.png)
     ![Bernoulli estimation 2](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_2.png)
-  - 
+  - likelihood는 보통 ln을 취해서 log likelihood로 계산하는데, 위 수식도 그러하다. 중간에 x<sub>i</sub>의 summation이 sample mean의 10배가 된다는 것이 문제 해결의 `key`
+  - 위 수식에서 log likelihood가 최대가 되는 파라미터 p를 찾으면 되는데, 이것은 전통적으로 미분을 해서 해결할 수 있다. 
+    ![Bernoulli estimation 3](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_3.png)
+    ![Bernoulli estimation 4](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_4.png)
 
 ----
 번역
