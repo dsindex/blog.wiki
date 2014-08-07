@@ -23,7 +23,9 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     - ~~이 형태는 NLP에서 매우 자주 등장한다. language model의 corpus 확률 혹은 sentence의 확률~~
   - 결국 likelihood는 random variable P(X;θ)로부터 생성된 sample 자체의 확률값이라고 볼 수 있다. 
 
-* maximum likelihood
+* [maximum likelihood](http://en.wikipedia.org/wiki/Maximum_likelihood)
+  - 앞에서 모델 파라미터 θ에 대해서 언급했었는데, θ값을 바꿀때마다 L(θ|X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>)값도 변할 것이다. 그렇다면 어떤 θ가 더 좋은 것일까? likelihood는 [0,1] 사이의 값을 갖는 확률이므로 당연히 더 큰 값을 갖게 하는 θ가 좋다고 할 수 있다.(`what θ makes sample data most likely?`) 
+  - likelihood를 최대로 하는 θ를 찾는 방법이 바로 `maximum likelihood estimation`이다.    
 
 * why sample mean is equal to maximum likelihood estimator?
   - [reference](http://www.colorado.edu/economics/morey/6818/maxlik.pdf)
