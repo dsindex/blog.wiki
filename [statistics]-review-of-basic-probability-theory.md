@@ -19,7 +19,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - P(A | B) : posterior probability, updated probability of A knowing B, 다른 사건이 벌어진 상태에서의 확률
 * partition
   - 다른 말 : 분할
-  - A(i)<sub>i=1,2,...,N</sub>가 sample space에서의 event라고 하자., A(i) != A(j)이고 'sum(P(A(i)))<sub>i=1,2,...,N</sub> = 1'을 만족할 경우, A(i)<sub>i=1,2,...,N</sub>를 sample space의 partition이라고 한다. 
+  - A(i)<sub>i=1,2,...,N</sub>가 sample space에서의 event라고 하자., A(i) != A(j)이고 'sum{P(A(i))}<sub>i=1,2,...,N</sub> = 1'을 만족할 경우, A(i)<sub>i=1,2,...,N</sub>를 sample space의 partition이라고 한다. 
   - partition은 여러 응용에서 사용되는 개념인데, 대표적인 것은 아래와 같다. 
     ![partition](https://dl.dropboxusercontent.com/u/5061852/partition.png)   
 * random variable
@@ -55,6 +55,13 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - variance는 standard deviation(표준편차)의 제곱이다. 
 * [Bernoulli distribution](http://en.wikipedia.org/wiki/Bernoulli_distribution)
   - 다른 말 : 베르누이 분포
-  - random variable 'X = {0, 1}'이고 'P(X=1) = p, P(X=0) = 1 - p'일때 probability distribution
-  - f(x) = p<sup>k</sup>(1-p)<sup>1-k</sup> for k={0,1} 
+  - probability distribution of 'random variable  X = {0, 1}', 'P(X=1) = p, P(X=0) = 1 - p'
+  - f(x) = p<sup>x</sup>(1-p)<sup>1-x</sup> for x={0,1} 
+* [categorical distribution](http://en.wikipedia.org/wiki/Categorical_distribution)
+  - 다른 말 : 카테고리 분포, generalized Bernoulli distribution
+  - 베르누이 분포를 일반화한 개념. 
+    - random variable X = {1,...,k}
+    - P(X=i) for X=i
+    - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
+  - 예를 들어서, 주사위던지기(fair die) 시행에서 각 눈금을 random variable로 매핑하면 정확히 categorial distribution
    
