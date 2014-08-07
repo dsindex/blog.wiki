@@ -23,10 +23,14 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     - ~~이 형태는 NLP에서 매우 자주 등장한다. language model의 corpus 확률 혹은 sentence의 확률~~
   - 결국 likelihood는 random variable P(X;θ)로부터 생성된 sample 자체의 확률값이라고 볼 수 있다. 
 
+* maximum likelihood
+
+* why sample mean is equal to maximum likelihood estimator?
+  - [reference](http://www.colorado.edu/economics/morey/6818/maxlik.pdf)
+
 ----
 번역
 ----
 Summary. 이번 강의에서는 random sample(관측데이터)로부터 `probability density function(pdf)`을 추정하는 방법 대해 알아보기로 하자. 이러한 추정은 `probability modeling` 혹은 `density estimation`이라고도 하는데, 두가지 표준적인 방법인 `maximum likelihood`와 `maximum entropy`에 대해 소개한다. 
 
 1. Conditional Density Estimation
-
