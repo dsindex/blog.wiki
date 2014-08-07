@@ -12,15 +12,16 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
 사전지식
 ----
 
-* [likelihood](http://en.wikipedia.org/wiki/Likelihood_function)
-- likelihood function  
+* [likelihood function](http://en.wikipedia.org/wiki/Likelihood_function)  
   ![likelihood function](http://upload.wikimedia.org/math/a/5/5/a55576255ab0f9b86f0f13ec5f4a0d2e.png)
   - 보면 알겠지만, likelihood는 `P(X=x;θ)`로 표현되는데 이것은 random variable X가 특정한 x일때 확률값이다. 여기서 θ는 어떤 모델 파라미터인데 probability distribution는 θ에 종속적(dependent)이다. 예를 들면, 동전던지기에서 앞면이 나올 확률값이 0.4라고 한다면 이것을 θ로 생각할 수 있다. 이 상태에서 동전이 앞면이 나온 결과 혹은 뒷면이 나온 결과에 대한 likelihood를 계산해보자. 
     - L(θ|X=H) = P(X=H;θ) = 0.4, L(θ|X=T) = P(X=T;θ) = 0.6   
       ~~참 쉽죠잉~~ 
   - 위와 같이 observed sample이 1개일때가 아니라 여러개일때도 생각해보자. 
-    - 개별 sample이 X~P(X)로부터 독립적으로 생성되었다고 하면 
+    - 개별 sample이 X~P(X;θ)로부터 독립적으로 생성되었다고 하면 
     - L(θ|X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>) = P(X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>;θ) = Product{P(X=x<sub>i</sub>;θ)}
+    - ~~이 형태는 NLP에서 매우 자주 등장한다. language model의 corpus 확률 혹은 sentence의 확률~~
+  - 결국 likelihood는 random variable P(X;θ)로부터 생성된 sample 자체의 확률값이라고 볼 수 있다. 
 
 ----
 번역
