@@ -94,3 +94,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - 아래 그림은 n=10, k=3, p<sub>i</sub> = [1/2,1/3,1/6] 일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
     ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
   - 예) 주사위던지기를 60번 수행했을 때, 각 눈금이 X=[8,12,5,15,14,6] 이렇게 나올 확률
+* [normal distribution](http://en.wikipedia.org/wiki/Normal_distribution)
+  - 다른 말 : 정규분포, Gaussian distribution  
+    ![normal distribution](http://upload.wikimedia.org/math/7/3/a/73ad15f79b11af99bd2477ff3ffc5a35.png)
+  - 예) 대부분의 자연현상, 대한민국 인구 나이 분포, 학생들의 키 분포, ... 
