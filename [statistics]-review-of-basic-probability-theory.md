@@ -72,4 +72,5 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - 그러면 random variable X = {0,1,2,...,n}
     - P(X=k) = nCk * p<sup>k</sup>(1-p)<sup>n-k</sup>  
       nPk = n*(n-1)*...*(n-k+1) = n!/(n-k)!
+      nCk = nPk / k!
    
