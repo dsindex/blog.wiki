@@ -82,7 +82,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - k-way categorical distribution에서 각각의 확률이 p<sub>i</sub>(i=1,...,k)  
     n번 수행한 결과 sequence는 예를 들면 '1215444433335....k....1...'  
     여기서 각각의 i에 대한 발생 횟수를  x(i)라고 하면  
-    X = [x(1),x(2),x(3),...,x(k)], x(i) = {0,1,2,...,n}
+    X = [x(1),x(2),x(3),...,x(k)], x(i) = {0,1,2,...,n}, sum{x(i)} = n for i=1,..,k
     random vector X는 multinomial distribution을 따른다고 말한다.   
     ![multinomial_distribution](http://upload.wikimedia.org/math/4/7/f/47f3344c0d641fa910088ca66cd1ecf8.png)
   - 위 수식에서 경우의 수가 어째서 그렇게 나오는지는 [이 문서](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/)를 보면 알 수 있다. 
