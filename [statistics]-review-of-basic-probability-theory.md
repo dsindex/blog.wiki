@@ -42,9 +42,9 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
 * probability function(of a random variable)
   - 다른 말 : frequency function, f(x), probability distribution function, probability distribution
   - for discrete random variable X : f(x) = p(X=x)
-    - probability mass function(`pmf`)
+    - probability mass function(`pmf`), 확률질량함수
   - for continuous random variable X : f(x) = F'(x) = d[F(x)]/dx
-    - probability density function(`pdf`)
+    - probability density function(`pdf`), 확률밀도함수
 * expectation(value of a random variable)
   - 다른 말 : 기대값, statistical mean of random variable(stochastic variable), simply mean
     ![expectation](https://dl.dropboxusercontent.com/u/5061852/expectation.png)
@@ -53,4 +53,8 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - mean과 차이의 제곱에 대한 expectation으로 정의한다. 
     ![variance](https://dl.dropboxusercontent.com/u/5061852/variance.png)
   - variance는 standard deviation(표준편차)의 제곱이다. 
+* [Bernoulli distribution](http://en.wikipedia.org/wiki/Bernoulli_distribution)
+  - 다른 말 : 베르누이 분포
+  - random variable 'X = {0, 1}'이고 'P(X=1) = p, P(X=0) = 1 - p'일때 probability distribution
+  - f(x) = p<sup>k</sup>(1-p)<sup>1-k</sup> for k={0,1} 
    
