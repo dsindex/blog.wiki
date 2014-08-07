@@ -34,17 +34,20 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - 예) X = {1,2,3,4,5,6}
   - continuous : random variable is continuous and differentiable except a finite number of points
     - 예) X = [-infinite,+infinite]
-* distribution function
+* distribution function(of a random variable)
   - 다른 말 : cumulative distribution function(`cdf`)
   - random variable X가 어떤 x보다 작거나 같은 경우, [-infinite,x], 이것의 확률값
   - 보통 F(x)라고 표현한다. 
     ![distribution_function](https://dl.dropboxusercontent.com/u/5061852/distribution_function.png)
-* probability function
+* probability function(of a random variable)
   - 다른 말 : frequency function, f(x), probability distribution function, probability distribution
   - for discrete random variable X : f(x) = p(X=x)
     - probability mass function(`pmf`)
   - for continuous random variable X : f(x) = F'(x) = d[F(x)]/dx
     - probability density function(`pdf`)
-* expectation
+* expectation(value of a random variable)
+  - 다른 말 : 기대값, statistical mean of random variable(stochastic variable)
+    ![expectation](https://dl.dropboxusercontent.com/u/5061852/expectation.png)
+* variance
    
 
