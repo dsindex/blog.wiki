@@ -32,6 +32,9 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - Bernoulli distribution을 따르는 random variable X가 있을 때, 이 분포로부터 생성된(drawn) 사이즈가 n인 sample이 있다고 하자. 
     - sample = { x<sub>1</sub>,x<sub>2</sub>,...,x<sub>n</sub> }
   - 이 sample로부터 Bernoulli distribution의 파라미터 θ=p (즉, success의 확률)를 추정해보자(estimation)
+    ![Bernoulli estimation 1](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_1.png)
+    ![Bernoulli estimation 2](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_2.png)
+  - 
 
 ----
 번역
