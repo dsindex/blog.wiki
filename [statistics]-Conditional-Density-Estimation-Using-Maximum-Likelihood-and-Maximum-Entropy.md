@@ -46,9 +46,10 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - Bernoulli distribution에서의 MLE 방법과 비슷하게 추정 가능하다. 
   - binomial distribution을 따르는 random variable X, 이 분포로부터 생성된(drawn) 사이즈가 m인 sample이 있다고 하자. 
     - sample = { x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> }
-  ![binomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_1.png)
-  ![binomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_2.png)
-  ![binomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_3.png)
+  - 이 sample로부터 파라미터 θ=p (즉, success의 확률)를 추정해보자(estimation)  
+    ![binomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_1.png)  
+    ![binomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_2.png)    
+    ![binomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_3.png)
 
 * maximum likelihood estimation for binomial distribution and others
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
