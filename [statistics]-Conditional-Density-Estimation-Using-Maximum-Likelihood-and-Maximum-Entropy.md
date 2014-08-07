@@ -48,7 +48,9 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     - sample = { x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> }
   - 이 sample로부터 파라미터 θ=p (즉, success의 확률)를 추정해보자(estimation)  
     ![binomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_1.png)  
-    ![binomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_2.png)    
+    - 양변에 로그를 취하면  
+    ![binomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_2.png)   
+    - logarithm function은 `monotonically increasing`이므로 최대값이 존재한다. p에 대해 미분하면    
     ![binomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_3.png)
 
 * maximum likelihood estimation for other distributions
