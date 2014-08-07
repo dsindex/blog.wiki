@@ -30,7 +30,7 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
 * MLE for Bernoulli distribution
   - `why sample mean is equal to maximum likelihood estimator in case Bernoulli distribution?`
   - [reference](http://www.colorado.edu/economics/morey/6818/maxlik.pdf)
-  - Bernoulli distribution을 따르는 random variable X가 있을 때, 이 분포로부터 생성된(drawn) 사이즈가 n인 sample이 있다고 하자. 
+  - Bernoulli distribution을 따르는 random variable X, 이 분포로부터 생성된(drawn) 사이즈가 n인 sample이 있다고 하자. 
     - sample = { x<sub>1</sub>,x<sub>2</sub>,...,x<sub>n</sub> }
   - 이 sample로부터 Bernoulli distribution의 파라미터 θ=p (즉, success의 확률)를 추정해보자(estimation)
     ![Bernoulli estimation 1](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_1.png)
@@ -43,6 +43,11 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   
 * MLE for binomial distribution
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
+  - Bernoulli distribution에서의 MLE 방법과 비슷하게 추정 가능하다. 
+  - binomial distribution을 따르는 random variable X, 이 분포로부터 생성된(drawn) 사이즈가 m인 sample이 있다고 하자. 
+    - sample = { x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> }
+  ![binomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_1.png)
+  ![binomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_2.png)
 
 * maximum likelihood estimation for binomial distribution and others
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
