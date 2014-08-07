@@ -63,5 +63,13 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - random variable X = {1,...,k}
     - P(X=i) for X=i
     - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
-  - 예를 들어서, 주사위던지기(fair die) 시행에서 각 눈금을 random variable로 매핑하면 정확히 categorial distribution
+  - 예를 들어서, 주사위던지기(fair die) 시행에서 각 눈금을 random variable X로 매핑하면 X는 정확히 categorial distribution을 따른다. 
+* [binomial distribution](http://en.wikipedia.org/wiki/Binomial_distribution)
+  - 다른 말 : 이항분포
+  - Bernoulli 시행을 n번 수행하면 'success','failure'에 대한 sequence가 나온다. 
+    - 예를 들면, 'SSFFFSSFSFFSSS....'
+    - sequence에서 success의 횟수를 k라고 하고, 그러한 sequence들의 집합을 하나의 elementary event로 간주해보자.
+    - 그러면 random variable X = {0,1,2,...,n}
+    - P(X=k) = nCk * p<sup>k</sup>(1-p)<sup>n-k</sup>  
+      nPk = n*(n-1)*...*(n-k+1) = n!/(n-k)!
    
