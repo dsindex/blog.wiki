@@ -19,7 +19,8 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     - L(θ|X=H) = P(X=H;θ) = 0.4, L(θ|X=T) = P(X=T;θ) = 0.6   
       ~~참 쉽죠잉~~ 
   - 위와 같이 observed sample이 1개일때가 아니라 여러개일때도 생각해보자. 
-    - L(θ|X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>) = P(X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>;θ) 
+    - 개별 sample이 X~P(X)로부터 독립적으로 생성되었다고 하면 
+    - L(θ|X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>) = P(X=x<sub>1</sub>,X=x<sub>2</sub>,...,X=x<sub>n</sub>;θ) = Product{P(X=x<sub>i</sub>;θ)}
 
 ----
 번역
