@@ -81,4 +81,5 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     n번 수행한 결과 sequence는 예를 들면 '1215444433335....k....1...'  
     여기서 각각의 i에 대한 발생 횟수를  X(i)라고 하면  
     X = [X(1),X(2),X(3),...,X(k)]
+    random vector X는 multinomial distribution을 따른다고 말한다. 
    
