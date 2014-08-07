@@ -57,13 +57,6 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - 다른 말 : 베르누이 분포
   - probability distribution of 'random variable  X = {0, 1}', 'P(X=1) = p, P(X=0) = 1 - p'
   - f(x) = p<sup>x</sup>(1-p)<sup>1-x</sup> for x={0,1} 
-* [categorical distribution](http://en.wikipedia.org/wiki/Categorical_distribution)
-  - 다른 말 : 카테고리 분포, generalized Bernoulli distribution
-  - 베르누이 분포를 일반화한 개념. 
-    - random variable X = {1,...,k}
-    - P(X=i) for X=i
-    - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
-  - 예를 들어서, 주사위던지기(fair die) 시행에서 각 눈금을 random variable X로 매핑하면 X는 정확히 categorial distribution을 따른다. 
 * [binomial distribution](http://en.wikipedia.org/wiki/Binomial_distribution)
   - 다른 말 : 이항분포
   - Bernoulli 시행을 n번 수행하면 'success','failure'에 대한 sequence가 나온다. 
@@ -71,6 +64,21 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - sequence에서 success의 횟수를 k라고 하고, 그러한 sequence들의 집합을 하나의 elementary event로 간주해보자.
     - 그러면 random variable X = {0,1,2,...,n}
     - P(X=k) = nCk * p<sup>k</sup>(1-p)<sup>n-k</sup>  
-      nPk = n*(n-1)*...*(n-k+1) = n!/(n-k)!
-      nCk = nPk / k!
+      nPk = n*(n-1)*...*(n-k+1) = n!/(n-k)!, nCk = nPk / k!
+  - n=1일때는 정확히 Bernoulli distribution
+* [categorical distribution](http://en.wikipedia.org/wiki/Categorical_distribution)
+  - 다른 말 : 카테고리 분포, generalized Bernoulli distribution
+  - 베르누이 분포를 일반화한 개념. 
+    - random variable X = {1,...,k}, k possible outcomes
+    - P(X=i) = pi for X=i
+    - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
+  - 예를 들어서, 주사위던지기(fair die) 시행에서 각 눈금을 random variable X로 매핑하면 X는 정확히 categorial distribution을 따른다. 
+* [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
+  - 다른 말 : 다항분포, generalization of binomial distribution
+  - 이항분포를 일반화한 개념
+  - binomial distribution은 기본적으로 Bernoulli trial을 n번 수행한 결과가 sample space가 되는데, 비슷하게 multinomial distribution에서는 categorical distribution을 따르는 trial을 n번 수행한 결과가 sample space가 된다.
+  - categorical distribution에서 각각의 확률이 pi(i=1,...,k)  
+    n번 수행한 결과 sequence는 예를 들면 '1215444433335....k....1...'  
+    여기서 각각의 i에 대한 발생 횟수를  X(i)라고 하면  
+    X = [X(1),X(2),X(3),...,X(k)]
    
