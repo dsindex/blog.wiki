@@ -83,5 +83,6 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     X = [X(1),X(2),X(3),...,X(k)]
     random vector X는 multinomial distribution을 따른다고 말한다. 
     ![multinomial_distribution](http://upload.wikimedia.org/math/4/7/f/47f3344c0d641fa910088ca66cd1ecf8.png)
-  - 
+  - 위 수식에서 경우의 수가 어째서 그렇게 나오는지는 [이 문서](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/)를 보면 알 수 있다.
+    ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg) 
    
