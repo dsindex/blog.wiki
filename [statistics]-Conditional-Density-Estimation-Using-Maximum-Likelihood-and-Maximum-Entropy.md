@@ -54,6 +54,15 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     ![binomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_3.png)
     - 수식을 정리하면  
     ![binomial estimation 4](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_4.png)  
+    - 이 값을 잘 살펴보면 결국 sample에서 success의 횟수에 대한 비율로 sample mean과 같다는 것을 알수 있다.  
+```
+sample size m = 10, trial n = 5
+x1  : 1 1 0 0 1    x1 = 3
+x2  : 1 0 1 0 1    x2 = 3
+x3  : 0 0 0 1 1    x3 = 2
+...
+x10 : 0 1 0 1 1    x10 = 3
+```
 
 * maximum likelihood estimation for other distributions
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
