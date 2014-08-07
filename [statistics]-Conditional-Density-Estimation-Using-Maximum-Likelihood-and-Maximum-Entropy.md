@@ -65,10 +65,12 @@ x10 : 0 1 0 1 1    x10 = 3
 ```
 
 * maximum likelihood estimation for other distributions
+  - [reference](http://dspace.library.cornell.edu/bitstream/1813/9252/1/TR001375.pdf)
+    - multinomial
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
     - geometric,poisson
   - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf) 
-    - poisson,normal,gamma,multinomial
+    - normal,gamma
 
 ----
 번역
