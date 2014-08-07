@@ -46,7 +46,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - for continuous random variable X : f(x) = F'(x) = d[F(x)]/dx
     - probability density function(`pdf`), 확률밀도함수
 * expectation(value of a random variable)
-  - 다른 말 : 기대값, statistical mean of random variable(stochastic variable), simply mean
+  - 다른 말 : 기대값, statistical mean of random variable(stochastic variable), simply mean  
     ![expectation](https://dl.dropboxusercontent.com/u/5061852/expectation.png)
 * variance
   - 다른 말 : 분산
