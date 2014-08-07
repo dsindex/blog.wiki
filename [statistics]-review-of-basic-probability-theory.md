@@ -77,7 +77,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - 다른 말 : 다항분포, generalization of binomial distribution
   - 이항분포를 일반화한 개념
   - binomial distribution은 기본적으로 Bernoulli trial을 n번 수행한 결과가 sample space가 되는데, 비슷하게 multinomial distribution에서는 categorical distribution을 따르는 trial을 n번 수행한 결과가 sample space가 된다.
-  - categorical distribution에서 각각의 확률이 pi(i=1,...,k)  
+  - categorical distribution에서 각각의 확률이 p<sub>i</sub>(i=1,...,k)  
     n번 수행한 결과 sequence는 예를 들면 '1215444433335....k....1...'  
     여기서 각각의 i에 대한 발생 횟수를  X(i)라고 하면  
     X = [X(1),X(2),X(3),...,X(k)]
