@@ -14,7 +14,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - P(A) : prior probability, 아무 조건이 없는 상태에서의 확률
   - P(A | B) : posterior probability, updated probability of A knowing B, 다른 사건이 벌어진 상태에서의 확률
 * partition
-  - A(i)<sub>i=1,2,...,N</sub>가 sample space에서의 event라고 하자., A(i) != A(j)이고 sum(A(i))<sub>i=1,2,...,N</sub> = 1을 만족할 경우  
+  - A(i)<sub>i=1,2,...,N</sub>가 sample space에서의 event라고 하자., A(i) != A(j)이고 'sum(P(A(i)))<sub>i=1,2,...,N</sub> = 1'을 만족할 경우  
 
    
 
