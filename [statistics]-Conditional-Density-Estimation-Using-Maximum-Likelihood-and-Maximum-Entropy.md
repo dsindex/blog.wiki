@@ -38,6 +38,8 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - 위 수식에서 log likelihood가 최대가 되는 파라미터 p를 찾으면 되는데, 이것은 전통적으로 미분을 해서 해결할 수 있다. 
     ![Bernoulli estimation 3](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_3.png)
     ![Bernoulli estimation 4](https://dl.dropboxusercontent.com/u/5061852/Bernoulli_distribution_estimation_4.png)
+  - [solution by Wolfram Alpha](http://www.wolframalpha.com/input/?i=10x%2Fp+-+10%281-x%29%281%2F%281-p%29%29%3D0)
+  - 따라서, `θ=p=sample mean`
 
 ----
 번역
