@@ -106,10 +106,13 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - P(X=i)는 다른 방식으로도 표현 가능하다.   
       - ![categorical probability 1](http://upload.wikimedia.org/math/1/c/9/1c983734c1914322cbf969eea97ae9a5.png)
       - ![categorical probability 2](http://upload.wikimedia.org/math/e/4/1/e41d5d12d0c09c589c0b5d3eea6bb137.png)
-    - E(X) = 
-  - k=3일때   
+      - []는 [Iverson Bracket](http://en.wikipedia.org/wiki/Iverson_bracket)
+      - _P_ = [p<sub>1</sub>,p<sub>1</sub>,...,p<sub>1</sub>]
+    - E(X) = _P_
+  - k=3일때 2-simplex    
    ![simplex](http://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2D-simplex.svg/220px-2D-simplex.svg.png)
- 
+    - 1-simplex는 Bernoulli distribution의 확률 p+q=1에 대해서 그려볼 수 있다.
+
 * [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
   - 다른 말 : 다항분포, generalization of binomial distribution, 'one of the most important multivariate distribution'
   - 이항분포를 일반화한 개념
