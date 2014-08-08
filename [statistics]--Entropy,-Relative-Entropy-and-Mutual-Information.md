@@ -2,7 +2,8 @@
  
 Chapter 2. Entropy, Relative Entropy and Mutual Information
 
-2.1 Entropy
+### Entropy
  
-Entropy is Measure of uncertainty of a random variable
+> Entropy is Measure of uncertainty of a random variable
  
+![entropy_1](https://dl.dropboxusercontent.com/u/5061852/entropy_1.jpg)
