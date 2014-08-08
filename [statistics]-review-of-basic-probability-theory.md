@@ -86,7 +86,8 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - sample space -> map -> random variable X = {0,1,...,n} (number of success)
     - P(X=k) = nCk * p<sup>k</sup>(1-p)<sup>n-k</sup>  
       nPk = n*(n-1)*...*(n-k+1) = n!/(n-k)!, nCk = nPk / k!
-    - E(X) = np, Var(X) = np(1-p)
+    - E(X) = np, Var(X) = np(1-p)  
+    ![binomial distribution plot](http://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Binomial_distribution_pmf.svg/300px-Binomial_distribution_pmf.svg.png)
   - sample space의 elementary event에 대해서 헷갈리는 부분 
     - 예) '11000','10100','10010',... 이와 같이 1이 2번 나오는 elementary event들은 전부 X=2로 매핑된다. 
     - Q: P('11000') = p<sup>2</sup>(1-p)<sup>3</sup> (?)
