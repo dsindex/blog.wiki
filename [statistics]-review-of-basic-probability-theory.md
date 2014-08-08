@@ -114,6 +114,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
    ![simplex](http://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2D-simplex.svg/220px-2D-simplex.svg.png)
   - 1-simplex는 Bernoulli distribution의 확률 p+q=1에 대해서 그려볼 수 있다.
   - a sample drawn from pmf P(X=i)
+    - sample = {1,3,2,4,1,5,3,1,4,4,5,....}, k=5, size = n
 
 * [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
   - 다른 말 : 다항분포, generalization of binomial distribution, 'one of the most important multivariate distribution'
@@ -134,7 +135,8 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     ![multinomial_distribution_gamma](http://upload.wikimedia.org/math/a/9/8/a98d4e9f38e21f4e40f090b2771cddb2.png)
   - 아래 그림은 n=10, k=3, p<sub>i</sub> = [1/2,1/3,1/6] 일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
     ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
-  - a sample drawn from pmf P(X=i)
+  - a sample drawn from pmf f(x(1),x(2),...,x(k); n; p(1),p(2),...,p(k))
+    - sample = {'11223...','23432...','554324...',...}, size=m
 
 * [normal distribution](http://en.wikipedia.org/wiki/Normal_distribution)
   - 다른 말 : 정규분포, Gaussian distribution  
