@@ -76,6 +76,10 @@ p' = (x1+x2+..+xm)/nm = (1+4+..+7)/7m
 
 * MLE for multinomial distribution
   - [reference](http://dspace.library.cornell.edu/bitstream/1813/9252/1/TR001375.pdf)
+  - 앞에서 binomial distribution에 대한 파라미터 추정을 할때, size가 m인 샘플을 사용했었다. 하지만, 여기서는 size가 1이지만 매우 큰 n값을 갖는 sample이 하나 있다고 보고 계산해보자.  
+    ![multinomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_1.png)  
+    ![multinomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_2.png)  
+    ![multinomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_3.png)  
 
 * maximum likelihood estimation for other distributions
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
