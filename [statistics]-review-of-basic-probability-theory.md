@@ -49,14 +49,15 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
 
 * probability function(of a random variable)
   - 다른 말 : frequency function, f(x), probability distribution function, probability distribution
-  - for discrete random variable X : f(x) = p(X=x)
+  - for discrete random variable X : f(x) = P(X=x)
     - probability mass function(`pmf`), 확률질량함수
   - for continuous random variable X : f(x) = F'(x) = d[F(x)]/dx
     - probability density function(`pdf`), 확률밀도함수
 
-* expectation(value of a random variable)
-  - 다른 말 : 기대값, statistical mean of random variable(stochastic variable), simply mean  
+* expectation(of a random variable)
+  - 다른 말 : 기대값, statistical mean of random variable(stochastic variable), mean  
     ![expectation](https://dl.dropboxusercontent.com/u/5061852/expectation.png)
+  - X ~ f(X)에서 E(X)는 결국 random variable X의 확률적 무게중심이라고 볼수도 있다. 어쨌든 x축에 존재
 
 * variance
   - 다른 말 : 분산
@@ -66,29 +67,45 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
 
 * [Bernoulli distribution](http://en.wikipedia.org/wiki/Bernoulli_distribution)
   - 다른 말 : 베르누이 분포
-  - probability distribution of 'random variable  X = {0, 1}', 'P(X=1) = p, P(X=0) = 1 - p'
-  - f(x) = p<sup>x</sup>(1-p)<sup>1-x</sup> for x={0,1} 
   - 예) 동전던지기를 1번 시행했을 때, 앞면/뒷면이 나올 확률 
+  - sample space = {F,S}
+  - random variable = X = {0,1}
+  - probability distribution of random variable X and parameter p = P(X=1)
+  - f(x) = p<sup>x</sup>(1-p)<sup>1-x</sup> for x={0,1} 
+  - E(X) = p
+  - a sample drawn from pmf f(x)
+    - sample = { 0,1,1,0,1,0,0,....,1 }, size = n
 
 * [binomial distribution](http://en.wikipedia.org/wiki/Binomial_distribution)
   - 다른 말 : 이항분포
-  - Bernoulli 시행을 n번 수행하면 'success','failure'에 대한 sequence가 나온다. 
-    - 예를 들면, 'SSFFFSSFSFFSSS....'
+  - 예) 동전던지기를 n번 시행하고 앞면이 k번 나온 경우에 대한 확률
+  - Bernoulli 시행을 n번 수행하면 sequence가 나온다. 
+    - 예) 'SSFFFSSFSFFSSS....'
     - basic sample space = {S,F}
     - sample space = {S,F} X {S,F} X ... X {S,F} (n factors)
     - sample space -> map -> random variable X = {0,1,...,n} (number of success)
     - P(X=k) = nCk * p<sup>k</sup>(1-p)<sup>n-k</sup>  
       nPk = n*(n-1)*...*(n-k+1) = n!/(n-k)!, nCk = nPk / k!
-  - 예) 동전던지기를 n번 시행하고 앞면이 k번 나온 경우에 대한 확률
-  - n=1일때는 정확히 Bernoulli distribution
+    - E(X) = np, Var(X) = np(1-p)
+  - sample space의 elementary event에 대해서 헷갈리는 부분 
+    - 예) '11000','10100','10010',... 이와 같이 1이 2번 나오는 elementary event들은 전부 X=2로 매핑된다. 
+    - Q: P('11000') = p<sup>2</sup>(1-p)<sup>3</sup> (?)
+    - A: '11000'에서 1이 있는 위치는 순서에 무관하다고 정의했으므로 '11000','10100','10010'은 전부 같은 event이다. 
+      - 따라서, P('11000') = 5C2 * p<sup>2</sup>(1-p)<sup>3</sup> = P('10100') = P('10010') = ...
+  - a sample drawn from pmf P(X=k;p)
+    - sample = {'110011...','10001101...','0001010...',...}, size = m
+  - n=1일때는 Bernoulli distribution
 
 * [categorical distribution](http://en.wikipedia.org/wiki/Categorical_distribution)
   - 다른 말 : 카테고리 분포, generalized Bernoulli distribution
   - 베르누이 분포를 일반화한 개념. 
-    - random variable X = {1,...,k}, k possible outcomes
-    - P(X=i) = p<sub>i</sub> for X=i
-    - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
-  - 예) 주사위던지기(fair die) 시행에서 각 눈금을 random variable X로 매핑하면 X는 정확히 categorial distribution을 따른다.
+    - sample space = {1,...,k}, k possible outcomes
+    - random variable X = {1,...,k}
+    - P(X=i) = p<sub>i</sub> for i = 1,..,k
+      - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
+    - E(X) = 
+  - k=3일때 
+   ![simplex](http://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2D-simplex.svg/220px-2D-simplex.svg.png)
  
 * [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
   - 다른 말 : 다항분포, generalization of binomial distribution, 'one of the most important multivariate distribution'
