@@ -7,6 +7,7 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
   - [basic probability theory](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D-review-of-basic-probability-theory)
   - [why sample mean is unbiased estimator](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D-why-sample-mean-is-unbiased-estimator)
   - [central limit theorem](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D--Central-Limit-Theorem)
+  - [entropy,relative entropy and mutual information](https://github.com/dsindex/blog/wiki/%5Bstatistics%5D--Entropy,-Relative-Entropy-and-Mutual-Information)
  
 ----
 사전지식
