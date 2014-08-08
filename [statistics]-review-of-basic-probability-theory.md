@@ -108,18 +108,20 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
       - ![categorical probability 2](http://upload.wikimedia.org/math/e/4/1/e41d5d12d0c09c589c0b5d3eea6bb137.png)
       - []는 [Iverson Bracket](http://en.wikipedia.org/wiki/Iverson_bracket)
     - E(X) = _P_
-      - _P_ = [p<sub>1</sub>,p<sub>1</sub>,...,p<sub>1</sub>]
+      - _P_ = [p<sub>1</sub>,p<sub>2</sub>,...,p<sub>k</sub>]
       - categorical distribution의 기대값은 Bernoulli와는 다른게 k-dimensional vector로 표현
   - k=3일때 2-simplex    
    ![simplex](http://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2D-simplex.svg/220px-2D-simplex.svg.png)
   - 1-simplex는 Bernoulli distribution의 확률 p+q=1에 대해서 그려볼 수 있다.
+  - a sample drawn from pmf P(X=i)
 
 * [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
   - 다른 말 : 다항분포, generalization of binomial distribution, 'one of the most important multivariate distribution'
   - 이항분포를 일반화한 개념
+  - 예) 주사위던지기를 60번 수행했을 때, 각 눈금이 X=[8,12,5,15,14,6] 이렇게 나올 확률
   - binomial distribution은 기본적으로 Bernoulli trial을 n번 수행한 결과가 sample space가 되는데, 비슷하게 multinomial distribution에서는 categorical distribution을 따르는 trial을 n번 수행한 결과가 sample space가 된다.
-  - k-way categorical distribution에서 각각의 확률이 p<sub>i</sub>(i=1,...,k)  
-    n번 수행한 결과 sequence는 예를 들면 '1215444433335....k....1...'  
+  - k-way categorical distribution에서 P(X=i)=p<sub>i</sub>(i=1,...,k)  
+    sequence = '1215444433335....k....1...'  
     여기서 각각의 i에 대한 발생 횟수를  x(i)라고 하면  
     X = [x(1),x(2),x(3),...,x(k)], x(i) = {0,1,2,...,n}, sum{x(i)} = n for i=1,..,k
     random vector X는 multinomial distribution을 따른다고 말한다.   
@@ -132,7 +134,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     ![multinomial_distribution_gamma](http://upload.wikimedia.org/math/a/9/8/a98d4e9f38e21f4e40f090b2771cddb2.png)
   - 아래 그림은 n=10, k=3, p<sub>i</sub> = [1/2,1/3,1/6] 일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
     ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
-  - 예) 주사위던지기를 60번 수행했을 때, 각 눈금이 X=[8,12,5,15,14,6] 이렇게 나올 확률
+  - a sample drawn from pmf P(X=i)
 
 * [normal distribution](http://en.wikipedia.org/wiki/Normal_distribution)
   - 다른 말 : 정규분포, Gaussian distribution  
