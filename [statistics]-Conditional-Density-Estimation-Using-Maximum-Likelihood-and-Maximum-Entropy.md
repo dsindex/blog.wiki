@@ -54,7 +54,25 @@ model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자
     ![binomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_3.png)
   - 수식을 정리하면  
     ![binomial estimation 4](https://dl.dropboxusercontent.com/u/5061852/binomial_estimation_4.png)  
-  - 이 결과를 잘 들여다보면, 결국 sample로부터 계산된 proportion
+  - 이 결과를 잘 들여다보면, 결국 p는 sample로부터 계산된 success의 비율(proportion)과 정확히 같다는 것을 알 수 있다. 
+
+```
+n = 7일때, 사이즈가 m인 ramdom sample이 아래와 같다고 하자. 
+
+x1 = 1  '1000000' 
+x2 = 4  '1010101'
+...
+xm = 7  '1111111'
+
+여기서 p를 MLE방법으로 추정하면  
+
+p' = (x1+x2+..+xm)/nm = (1+4+..+7)/7m
+
+그런데, sample에서 1의 비율을 단순히 계산하면  
+1의 개수 = x1 + x2 + ... + xm = 1+4+..+7
+전체 개수 = n * m = 7m
+따라서, 1의 비율 = (1+4+..+7)/7m = p'
+```
 
 * maximum likelihood estimation for other distributions
   - [reference](http://dspace.library.cornell.edu/bitstream/1813/9252/1/TR001375.pdf)
