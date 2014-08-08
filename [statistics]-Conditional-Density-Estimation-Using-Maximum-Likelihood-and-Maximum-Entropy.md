@@ -74,9 +74,10 @@ p' = (x1+x2+..+xm)/nm = (1+4+..+7)/7m
 따라서, 1의 비율 = (1+4+..+7)/7m = p'
 ```
 
-* maximum likelihood estimation for other distributions
+* MLE for multinomial distribution
   - [reference](http://dspace.library.cornell.edu/bitstream/1813/9252/1/TR001375.pdf)
-    - multinomial
+
+* maximum likelihood estimation for other distributions
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
     - geometric,poisson
   - [reference](http://statweb.stanford.edu/~susan/courses/s200/lectures/lect11.pdf) 
