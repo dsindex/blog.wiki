@@ -103,6 +103,9 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - random variable X = {1,...,k}
     - P(X=i) = p<sub>i</sub> for i = 1,..,k
       - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
+    - P(X=i)는 다른 방식으로도 표현 가능하다.   
+      ![categorical probability 1](http://upload.wikimedia.org/math/1/c/9/1c983734c1914322cbf969eea97ae9a5.png)
+      ![categorical probability 2](http://upload.wikimedia.org/math/e/4/1/e41d5d12d0c09c589c0b5d3eea6bb137.png)
     - E(X) = 
   - k=3일때   
    ![simplex](http://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2D-simplex.svg/220px-2D-simplex.svg.png)
