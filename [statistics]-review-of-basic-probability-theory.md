@@ -1,4 +1,4 @@
-statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해가 안되거나 헷갈리는 부분이 있는데 여기서는 이것들을 어느정도 정리하고 가자. `definition`에 대해 알아보려면 이것([`Linguist's Guide to Statistics`](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.48.3847))을 추천한다.  
+statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해가 안되거나 헷갈리는 부분이 있는데 여기서는 이것들을 어느정도 정리하고 가자. `definition`에 대해 알아보려면 이것([`Probability`](http://www.theanalysisofdata.com/probability/0_1.html)) 혹은 이것([`Linguist's Guide to Statistics`](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.48.3847))을 추천한다. 
 
 * sample space
   - 다른 말 : 표본공간
