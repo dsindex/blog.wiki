@@ -137,6 +137,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
   - a sample drawn from pmf f(x(1),x(2),...,x(k); n; p(1),p(2),...,p(k))
     - sample = {'11223...','23432...','554324...',...}, size=m
+  - n=1 일때 categorical distribution
 
 * [normal distribution](http://en.wikipedia.org/wiki/Normal_distribution)
   - 다른 말 : 정규분포, Gaussian distribution  
