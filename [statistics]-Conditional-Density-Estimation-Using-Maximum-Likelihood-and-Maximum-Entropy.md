@@ -76,9 +76,12 @@ p' = (x1+x2+..+xm)/nm = (1+4+..+7)/7m
 
 * MLE for multinomial distribution
   - [reference](http://dspace.library.cornell.edu/bitstream/1813/9252/1/TR001375.pdf)
-  - 앞에서 binomial distribution에 대한 파라미터 추정을 할때, size가 m인 샘플을 사용했었다. 하지만, 여기서는 size가 1이지만 매우 큰 n값을 갖는 sample이 하나 있다고 보고 계산해보자.  
+  - 앞에서 binomial distribution에 대한 파라미터 추정을 할때, size가 m인 샘플을 사용했었다. 하지만, 여기서는 size가 1이지만 매우 큰 n값을 갖는 sample이 하나 있다고 보고 계산해보자.  category의 수는 k개.  
+    multinomial distribution의 pmf은 아래와 같이 정의된다.   
     ![multinomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_1.png)  
+    sample의 사이즈가 1이므로, likelihood는 정확히 pmf과 같다.  
     ![multinomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_2.png)  
+    이 식을 최대화시키기는 parameter vector를 찾기 위해서는 앞서 binomial distribution에서 사용했던 방법을 그대로 사용할수는 없다. 왜냐하면 변수가 k개나 존재하고 각 변수끼리는 상호연관되어 있기 때문이다. 
     ![multinomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_3.png)  
 
 * maximum likelihood estimation for other distributions
