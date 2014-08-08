@@ -104,7 +104,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - P(X=i) = p<sub>i</sub> for i = 1,..,k
       - sum{P(X=i)}<sub>i=1,..,k</sub> = 1
     - E(X) = 
-  - k=3일때 
+  - k=3일때   
    ![simplex](http://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2D-simplex.svg/220px-2D-simplex.svg.png)
  
 * [multinomial distribution](http://en.wikipedia.org/wiki/Multinomial_distribution)
