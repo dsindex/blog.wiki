@@ -1,8 +1,10 @@
 [Elements of Information Theory (Thomas M. Cover, Joy A. Thomas)](https://web.cse.msu.edu/~cse842/Papers/CoverThomas-Ch2.pdf)
  
-Chapter 2. Entropy, Relative Entropy and Mutual Information
+**Chapter 2. Entropy, Relative Entropy and Mutual Information**
+
 
 #### Entropy
+----
  
 > Entropy is Measure of uncertainty of a random variable
  
@@ -12,8 +14,10 @@ Chapter 2. Entropy, Relative Entropy and Mutual Information
 
 ![entropy_2](https://dl.dropboxusercontent.com/u/5061852/entropy_2.jpg)
 
+
 #### Joint Entropy and Conditional Entropy
- 
+---- 
+
 * discrete random variable X, Y에 대한 joint entropy는 아래와 같이 정의된다.  
   ![entropy_3](https://dl.dropboxusercontent.com/u/5061852/entropy_3.jpg)
 
@@ -26,8 +30,40 @@ Chapter 2. Entropy, Relative Entropy and Mutual Information
   - 만약, 어떤 random variable Z가 condition으로 주어진다면 H(X,Y)는 어떻게 될까?
     - H(X,Y | Z) = H(X|Z) + H(Y|X,Z)
 
+
 #### Relative Entropy And Mutual Information
- 
-어떤 (실제)확률 분포 p(X)와  어떤 (추정된)확률 분포 q(X)와의 거리는 어떻게 계산할 수 있을까?
- 
-아래와 같이 정의된 Relative Entropy(혹은 KL-distance)를 사용하면 된다.
+---- 
+
+* 어떤 (실제)확률 분포 p(X)와  어떤 (추정된)확률 분포 q(X)와의 거리는 어떻게 계산할 수 있을까?
+  - 아래와 같이 정의된 Relative Entropy(혹은 KL-distance)를 사용하면 된다.  
+  ![entropy_7](https://dl.dropboxusercontent.com/u/5061852/entropy_7.jpg)
+  - p, q는 같은 random variable X에서 정의된 두 확률 분포이고, p에서 q로의 거리 D(p||q)는 위와 같이 정의된다. 그런데, 이 relative enropy는 D(p||q) != D(q||p) 이므로, 엄밀하게 말해서 거리는 아니지만(does not satisfy the triangle inequality) `distance`의 개념으로 많이 사용된다.
+
+* relative entropy(KL distance)가 같은 random variable X에 대한 두 확률 분포의 거리를 계산하는 척도라면 두개의 서로 다른 random variable X, Y에 대해서 각각 정의된 p(X), p(Y)에 대해서 X가 Y의 정보를 어느 정도 가지고 있는 지 판단하는 척도는 뭘까?
+  - 이것은 아래와 같이 정의된 mutual information으로 계산할 수 있다.  
+  ![entropy_8](https://dl.dropboxusercontent.com/u/5061852/entropy_8.jpg)
+  - 즉, mutual information I(X;Y)는 p(X, Y)와 p(X) * p(Y)의 relative entropy이다. 복잡하긴 하지만, I(X;Y)는 entropy로 바꿔서 계산될 수도 있다.  
+  ![entropy_9](https://dl.dropboxusercontent.com/u/5061852/entropy_9.jpg)  
+  ![entropy_10](https://dl.dropboxusercontent.com/u/5061852/entropy_10.jpg)
+  - 'I(X;Y) = H(X) - H(X|Y)' 이 식은 X, Y를 뒤바꿔도 성립된다. 따라서, 'I(X;Y) = H(Y) - H(Y|X)'
+  - 앞에서 배운 chain rule 'H(X,Y) = H(X) + H(Y|X)' 를 이용하면 아래와 같이 정리된다.
+  - I(X;Y) = H(X) + H(Y) - H(X, Y)
+  - entropy와 mutual information의 관계는 아래 벤다이어그램과 같이 설명될 수 있다.  
+  ![entropy_11](https://dl.dropboxusercontent.com/u/5061852/entropy_11.jpg)
+
+* 만약 어떤 두 명사 사이의 MI를 계산하려고 한다면?
+  - 출처는 'http://register.itfind.or.kr/Report/200201/ETRI/ETRI-0899/ETRI-0899.pdf'인데 지금은 접근이 안된다.  
+  ![entropy_12](https://dl.dropboxusercontent.com/u/5061852/entropy_12.jpg)
+  - 위 설명과 같이, 계산하면 된다. 여기서 문제는 p(x, y)를 계산하기 위한 대상 window를 추출하는 것과 그 사이즈를 정하는 것인데, 보통 window size = 1(즉, 바로 인접한 명사만 대상으로 한다)로 잡고 대량의 코퍼스에서 window를 추출하면 된다. 이렇게 추출된 데이터의 모양은 대략 아래와 같다. 
+
+```
+ noun1 noun2
+ noun1 noun2
+ noun2 noun3
+ noun3 noun10
+ ..... 
+``` 
+
+  - 이렇게 데이터가 모아졌다면, 쉽게  MI(noun1, noun2)를 계산할 수 있을 것다. (MI가 계산되면 대략 어떤 임계치 이상만 '밀접한 관련이 있다'라고 정해서 뽑으면 된다) 
+  
+  
