@@ -77,12 +77,13 @@ p' = (x1+x2+..+xm)/nm = (1+4+..+7)/7m
 * MLE for multinomial distribution
   - [reference](http://dspace.library.cornell.edu/bitstream/1813/9252/1/TR001375.pdf)
   - 앞에서 binomial distribution에 대한 파라미터 추정을 할때, size가 m인 샘플을 사용했었다. 하지만, 여기서는 size가 1이지만 매우 큰 n값을 갖는 sample이 하나 있다고 보고 계산해보자.  category의 수는 k개.  
-    multinomial distribution의 pmf은 아래와 같이 정의된다.   
-    ![multinomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_1.png)  
-    sample의 사이즈가 1이므로, likelihood는 정확히 pmf과 같다.  
-    ![multinomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_2.png)  
-    이 식을 최대화시키기는 parameter vector를 찾기 위해서는 앞서 binomial distribution에서 사용했던 방법을 그대로 사용할수는 없다. 왜냐하면 변수가 k개나 존재하고 각 변수끼리는 상호연관되어 있기 때문이다. 
-    ![multinomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_3.png)  
+    - multinomial distribution의 pmf은 아래와 같이 정의된다.   
+      ![multinomial estimation 1](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_1.png)  
+    - sample의 사이즈가 1이므로, likelihood는 정확히 pmf과 같다.    
+      ![multinomial estimation 2](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_2.png)  
+    - 이 식을 최대화시키기는 parameter vector를 찾기 위해서는 앞서 binomial distribution에서 사용했던 방법을 그대로 사용할수는 없다. 왜냐하면 변수가 k개나 존재하고 각 변수끼리는 상호연관되어 있기 때문이다. 따라서, constraint optimization에서 자주 사용하는 Lagrange multiplier를 적용해본다. 그리고나서 좌변을 0으로 만드는 parameter vector를 편미변을 사용해서 찾는다. 
+      ![multinomial estimation 3](https://dl.dropboxusercontent.com/u/5061852/multinomial_estimation_3.png)  
+    - 여기에서도 비슷하게 추정된 p<sub>j</sub> 값은 sample에서 j의 상대 빈도수 혹은 비율(proportion)과 같다는 것을 알 수 있다.
 
 * maximum likelihood estimation for other distributions
   - [reference](http://wolfweb.unr.edu/~zal/STAT653_Fall12/HW2_sol.pdf)
