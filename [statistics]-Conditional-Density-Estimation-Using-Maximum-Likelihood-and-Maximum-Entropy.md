@@ -117,8 +117,11 @@ log likelihood가 최대가 되는 q를 찾는 문제는 수식 (3)을 최소화
 ![ml 2](https://dl.dropboxusercontent.com/u/5061852/ml_2.png)  
 또한, 추정된 q가 있을 때, 이것과 실제 distribution D와의 차이를 `true risk`라고 부르는데, 이것은 수식 (4)와 같이 정의된다. 
 ![ml 3](https://dl.dropboxusercontent.com/u/5061852/ml_3.png)  
-수식 (4)의 좌변은 `cross entropy of D and q`라고 부르는데, 위 수식과 같이 `relative entropy`와 `entropy of D`의 합으로 표현 가능하다. 직관적으로 이 수식이 최소값을 가지려면 'D=q'. 
-  * 위 수식이 어째서 저렇게 되는지는 log의 성질을 이용해서 간단하게 증명 가능하다.
+수식 (4)의 좌변은 `cross entropy of D and q`라고 부르는데, 위 수식과 같이 `relative entropy`와 `entropy of D`의 합으로 표현 가능하다. 직관적으로 이 수식이 최소값을 가지려면 'D=q'. 위 수식이 어째서 저렇게 되는지는 log의 성질을 이용해서 간단하게 증명 가능하다.
+
 ```
 -log A = log 1/A = log (1/B) / (A/B) = log 1/B - log A/B = log B / A - log B  
 ```
+
+우리가 추정하려고 하는 q(x)는 x<sub>i</sub>를 n개의 feature function f<sub>j</sub>로 표현가능하다면 아래와 같이 exponential familiy로 만들 수 있다.   
+![ml 4](https://dl.dropboxusercontent.com/u/5061852/ml_4.png)  
