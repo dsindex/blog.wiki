@@ -137,3 +137,11 @@ log likelihood가 최대가 되는 q를 찾는 문제는 수식 (3)을 최소화
 ![me 2](https://dl.dropboxusercontent.com/u/5061852/me_2.png)  
 
 모든 j(j=1,2,...,n)에 대해서 수식 (8)을 만족하는 distribution p를 찾으면 되는데, 이런 p는 아주 많을 것이다. 이것들 중에서 `uniform distribution`과의 relative distance가 최소인 p를 찾으면 결국 H(p)를 최대화시키는 p를 찾는 문제와 같다. 따라서, 수식 (9)와 같이 표현할 수 있다. 
+
+#### Duality between Maximum Entropy and Maximum Likelihood
+
+사실 maximum entropy는 maximum likelihood와 같은 '해'를 찾는다. 
+![du 1](https://dl.dropboxusercontent.com/u/5061852/du_1.png)
+즉, entropy를 최대화시키는 distribution p를 찾는 것과 log likelihood를 최대화시키는 distribution q를 찾는 것은 같은 문제인 것이다. 
+어째서 같은 문제인지는 아래와 같이 식을 전개하면 알 수 있다. 
+![du 2](https://dl.dropboxusercontent.com/u/5061852/du_2.png)
