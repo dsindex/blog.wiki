@@ -1,6 +1,6 @@
 [Conditional Density Estimation](http://www.cs.princeton.edu/courses/archive/spr08/cos511/scribe_notes/0414.pdf)
 
-model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자료라고 생각되어서 번역을 해볼까한다.(~~잘될지 모르겠지만~~)
+model parameter estimation에서 아주 중요한 컨셉에 대해 설명한 자료라고 생각되어서 번역(?)을 해볼까한다.(~~잘될지 모르겠지만~~)
 
 번역을 하기 전에, 우선 probability theory의 기본적인 용어(terminology)에 대해 알아보도록 하자. 
 * 읽어볼 자료
@@ -99,7 +99,17 @@ Summary. 이번 강의에서는 random sample(관측데이터)로부터 `probabi
 
 1. Conditional Density Estimation
 
-unknown distribution으로부터 생성된 samples (x,y)가 주어진 상태에서 conditional probability Pr(y | x)를 추정해보자. 이런 문제는 아래와 같이 두가지 방법으로 해결할 수 있다.
+unknown distribution으로부터 생성된 samples (x,y)가 주어진 상태에서 conditional probability P(y | x)를 추정해보자. 이런 문제는 아래와 같이 두가지 방법으로 해결할 수 있다.
 
-  *   
+* Discriminative approach
+  - P(y | x) 추정
+* Generative approach
+  - P(x,y) 추정
+  - Bayesian Rule : P(y | x) = {P(x | y)*P(y)} / P(x)
+  - 결국 P(x | y)를 추정하는 문제
+  - P(x)는 상수이고, P(y)는 sample에서 marginal distribution이므로 쉽게 계산되기 때문이다.  
 
+2. Maximum Likelihood
+
+x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> example은 어떤 'distribution D over X'로부터 생성된 sample이라고 하자. 우리의 목표는 data에 가장 적합한(best fit) model을 찾는 것이다. 이런 문제는 풀때는 항상 model의 quality를 측정하는 어떤 measure가 필요한데, 바로 `likelihood`. likelihood of x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> under q는 아래와 같이 정의된다.  
+![ml 1](https://dl.dropboxusercontent.com/u/5061852/ml_1.png)
