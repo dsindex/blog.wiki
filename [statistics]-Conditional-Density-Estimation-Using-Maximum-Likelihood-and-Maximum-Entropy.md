@@ -111,12 +111,12 @@ unknown distribution으로부터 생성된 samples (x,y)가 주어진 상태에�
 
 #### Maximum Likelihood
 
-x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> example은 어떤 'distribution D over X'로부터 생성된 sample이라고 하자. 우리의 목표는 data에 가장 적합한(best fit) model을 찾는 것이다. 이런 문제는 풀때는 항상 model의 quality를 측정하는 어떤 measure가 필요한데, 바로 `likelihood`. likelihood of x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> under q, log likelihood는 아래와 같이 정의된다.  
-![ml 1](https://dl.dropboxusercontent.com/u/5061852/ml_1.png)  
+P(x | y)를 추정하는 문제는 y를 하나씩 고정시켜둔 상태에서 P(x)를 추정하는 문제와 같다. x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> example은 어떤 'distribution D over X'로부터 생성된 sample이라고 하자. 우리의 목표는 data에 가장 적합한(best fit) model을 찾는 것이다. 이런 문제는 풀때는 항상 model의 quality를 측정하는 어떤 measure가 필요한데, 바로 `likelihood`. likelihood of x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> under q, log likelihood는 아래와 같이 정의된다.  
+![ml 1](https://dl.dropboxusercontent.com/u/5061852/ml_1.png)    
 log likelihood가 최대가 되는 q를 찾는 문제는 수식 (3)을 최소화시키는 문제와 같다. 이것은 error라고 볼수 있기 때문에, 'log loss function'이라고도 부른다. 즉, log likelihood를 최대화시키는 것은 log loss를 최소화시키는 문제와 같다.
-![ml 2](https://dl.dropboxusercontent.com/u/5061852/ml_2.png)
+![ml 2](https://dl.dropboxusercontent.com/u/5061852/ml_2.png)  
 또한, 추정된 q가 있을 때, 이것과 실제 distribution D와의 차이를 `true risk`라고 부르는데, 이것은 수식 (4)와 같이 정의된다. 
-![ml 3](https://dl.dropboxusercontent.com/u/5061852/ml_3.png)
+![ml 3](https://dl.dropboxusercontent.com/u/5061852/ml_3.png)  
 수식 (4)의 좌변은 `cross entropy of D and q`라고 부르는데, 위 수식과 같이 `relative entropy`와 `entropy of D`의 합으로 표현 가능하다. 직관적으로 이 수식이 최소값을 가지려면 'D=q'. 
   * 위 수식이 어째서 저렇게 되는지는 log의 성질을 이용해서 간단하게 증명 가능하다.
 ```
