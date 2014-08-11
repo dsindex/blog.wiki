@@ -115,3 +115,4 @@ x<sub>1</sub>,x<sub>2</sub>,...,x<sub>m</sub> example은 어떤 'distribution D 
 ![ml 1](https://dl.dropboxusercontent.com/u/5061852/ml_1.png)  
 log likelihood가 최대가 되는 q를 찾는 문제는 수식 (3)을 최소화시키는 문제와 같다. 이것은 error라고 볼수 있기 때문에, 'log loss function'이라고도 부른다. 즉, log likelihood를 최대화시키는 것은 log loss를 최소화시키는 문제와 같다.
 ![ml 2](https://dl.dropboxusercontent.com/u/5061852/ml_2.png)
+또한, 추정된 q가 있을 때, 이것과 실제 distribution D와의 차이를 `true risk`라고 부르는데, 이것은 수식 (4)와 같이 정의된다. 
