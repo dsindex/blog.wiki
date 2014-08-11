@@ -123,5 +123,6 @@ log likelihood가 최대가 되는 q를 찾는 문제는 수식 (3)을 최소화
 -log A = log 1/A = log (1/B) / (A/B) = log 1/B - log A/B = log B / A - log B  
 ```
 
-우리가 추정하려고 하는 q(x)는 x<sub>i</sub>를 n개의 feature function f<sub>j</sub>로 표현가능하다면 아래와 같이 exponential familiy로 만들 수 있다.   
+우리가 추정하려고 하는 q(x)는 x<sub>i</sub>를 n개의 feature function f<sub>j</sub>로 표현가능하다면 아래와 같이 exponential familiy로 만들 수 있다. ~~이 부분은 솔직히 잘 이해가 안됨~~  
 ![ml 4](https://dl.dropboxusercontent.com/u/5061852/ml_4.png)  
+따라서, q(x)를 위와 같이 표현할때 log likelihood를 최대화시키는 문제를 풀면 된다.  
