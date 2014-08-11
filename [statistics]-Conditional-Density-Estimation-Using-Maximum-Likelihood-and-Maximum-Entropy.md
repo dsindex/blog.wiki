@@ -126,3 +126,11 @@ log likelihood가 최대가 되는 q를 찾는 문제는 수식 (3)을 최소화
 우리가 추정하려고 하는 q(x)는 x<sub>i</sub>를 n개의 feature function f<sub>j</sub>로 표현가능하다면 아래와 같이 exponential familiy로 만들 수 있다. ~~이 부분은 솔직히 잘 이해가 안됨~~  
 ![ml 4](https://dl.dropboxusercontent.com/u/5061852/ml_4.png)  
 따라서, q(x)를 위와 같이 표현할때 log likelihood를 최대화시키는 문제를 풀면 된다.  
+
+#### Maximum Entropy
+
+앞에서와 같은 문제를 해결하는 또다른 접근방법은 maximum entropy. 이 방법은 기본적으로 아래와 같은 가정에서 출발한다. 
+![me 1](https://dl.dropboxusercontent.com/u/5061852/me_1.png)
+
+> 어떤 feature function f<sub>j</sub>에 대해서 sample에서 계산된 empirical everage는 true distribution D에서 계산된 f<sub>j</sub>의 expectation과 같다.
+
