@@ -98,3 +98,8 @@ p' = (x1+x2+..+xm)/nm = (1+4+..+7)/7m
 Summary. 이번 강의에서는 random sample(관측데이터)로부터 `probability density function(pdf)`을 추정하는 방법 대해 알아보기로 하자. 이러한 추정은 `probability modeling` 혹은 `density estimation`이라고도 하는데, 두가지 표준적인 방법인 `maximum likelihood`와 `maximum entropy`에 대해 소개한다. 
 
 1. Conditional Density Estimation
+
+unknown distribution으로부터 생성된 samples (x,y)가 주어진 상태에서 conditional probability Pr(y | x)를 추정해보자. 이런 문제는 아래와 같이 두가지 방법으로 해결할 수 있다.
+
+  *   
+
