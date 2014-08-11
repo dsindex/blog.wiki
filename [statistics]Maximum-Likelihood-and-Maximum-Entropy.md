@@ -107,7 +107,7 @@ unknown distribution으로부터 생성된 samples (x,y)가 주어진 상태에�
   - P(x,y) 추정
   - Bayesian Rule : P(y | x) = {P(x | y)*P(y)} / P(x)
   - 결국 P(x | y)를 추정하는 문제
-  - P(x)는 상수이고, P(y)는 sample에서 marginal distribution이므로 쉽게 계산되기 때문이다.  
+  - P(x)는 상수이고, P(y)는 sample에서 marginal distribution을 통해 계산될 수 있다.   
 
 #### Maximum Likelihood
 
