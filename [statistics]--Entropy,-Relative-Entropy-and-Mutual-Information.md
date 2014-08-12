@@ -52,7 +52,7 @@
   ![entropy_11](https://dl.dropboxusercontent.com/u/5061852/entropy_11.jpg)
 
 * 만약 어떤 두 명사 사이의 MI를 계산하려고 한다면?
-  - 출처는 'http://register.itfind.or.kr/Report/200201/ETRI/ETRI-0899/ETRI-0899.pdf'인데 지금은 접근이 안된다.  
+  - 출처는 `http://register.itfind.or.kr/Report/200201/ETRI/ETRI-0899/ETRI-0899.pdf`인데 지금은 접근이 안된다.  
   ![entropy_12](https://dl.dropboxusercontent.com/u/5061852/entropy_12.jpg)
   - 위 설명과 같이, 계산하면 된다. 여기서 문제는 p(x, y)를 계산하기 위한 대상 window를 추출하는 것과 그 사이즈를 정하는 것인데, 보통 window size = 1(즉, 바로 인접한 명사만 대상으로 한다)로 잡고 대량의 코퍼스에서 window를 추출하면 된다. 이렇게 추출된 데이터의 모양은 대략 아래와 같다. 
 
