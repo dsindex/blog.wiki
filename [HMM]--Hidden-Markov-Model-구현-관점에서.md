@@ -61,8 +61,8 @@ V(2,K) = P(x2 | y2=K) * max { a(i, 2) * V(1,K) } for all i=1...K
 
 위에서 언급한 path node까지 고려한 space complexity는 T*K*2가 될 것이고, time complexity는 그대로이다. V값을 계산할 때, 확률은 0~1 사이 값이므로 곱했을 때, 매우 작아질 수 있다. 따라서, 구현시에는 log값을 취해서 계산하는 트릭을 사용한다.     
 
-<그림출처>
-1. http://www.cs.cmu.edu/~epxing/Class/10701-10s/recitation/recitation6.pdf  
-2. KISS ILVB Tutorial(한국정보과학회) 에서 발표( Dr. Sung-Jung Cho)된 내용 중 발췌
+* 그림출처
+  1. http://www.cs.cmu.edu/~epxing/Class/10701-10s/recitation/recitation6.pdf  
+  2. KISS ILVB Tutorial(한국정보과학회) 에서 발표( Dr. Sung-Jung Cho)된 내용 중 발췌
 
  
