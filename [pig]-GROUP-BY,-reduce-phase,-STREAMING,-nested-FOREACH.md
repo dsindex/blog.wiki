@@ -1,4 +1,4 @@
-#### 데이터의 컬럼이 아래와 같이 있다고 하자. 
+#### 1. 데이터의 컬럼이 아래와 같이 있다고 하자. 
 
 ```  
 a b c d e
@@ -9,7 +9,7 @@ a b c d e
 .....
 ```
 
-#### 데이터를 (a,b)로 `GROUP BY`하고 해당 data chunk에 대해서만 streaming으로 처리   
+#### 2. 데이터를 (a,b)로 `GROUP BY`하고 해당 data chunk에 대해서만 streaming으로 처리   
 ```pig
 define proc1 `$progname1` ship('$progpath1');
 A = LOAD '$input' USING PigStorage('\t') AS (a,b,c,d,e)
@@ -37,7 +37,7 @@ D = STREAM C THROUGH proc1;
 1 3 3 9 9 
 ``` 
 
-#### 데이터를 (a,b)로 `GROUP BY`하고 해당 data chunk에 대해서만 streaming으로 처리할때, 'c' 컬럼으로 정렬한 결과를 받고 싶은 경우
+#### 3. 데이터를 (a,b)로 `GROUP BY`하고 해당 data chunk에 대해서만 streaming으로 처리할때, 'c' 컬럼으로 정렬한 결과를 받고 싶은 경우
 
 ```pig
 define proc2 `$progname2` ship('$progpath2');
