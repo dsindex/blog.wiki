@@ -1,5 +1,7 @@
 [pig merge join](https://wiki.apache.org/pig/PigMergeJoin)
+
 [pig functions](http://www.qubole.com/pig-function-cheat-sheet/)
+
 
 file A, line count = 10,000,000,000 (100억)
 > query \t frequency  
@@ -32,6 +34,7 @@ STORE B INTO '$output' USING PigStorage('\t');
   - query가 'a a \t 100', 'aa \t 1000'과 같이 공백을 제거하면 같은 값이지만 서로 다르게 존재할 경우는 'ASC'정렬 순서에서 첫번째 매칭되는 것이 출력될 것이다. 
   - 이런 문제를 방지하기 위해서 미리 query를 key값으로 통일시켜두는 것이 좋다.  
 
+* 새로운 입력 파일 포맷
 file A, line count = 10,000,000,000 (100억)
 > query_key \t query \t frequency  
 
