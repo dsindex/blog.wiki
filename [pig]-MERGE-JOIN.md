@@ -4,9 +4,11 @@
 
 
 file A, line count = 10,000,000,000 (100억)
+
 > query \t frequency  
 
 file B, line count = 100,000,000 (10억)
+
 > query
 
 Q : file B에 있는 query가 file A에 존재하는 경우, 해당하는 frequency를 가져오고 싶다. 
@@ -35,8 +37,10 @@ STORE B INTO '$output' USING PigStorage('\t');
   - 이런 문제를 방지하기 위해서 미리 query를 key값으로 통일시켜두는 것이 좋다.  
 
 * 새로운 입력 파일 포맷
-file A, line count = 10,000,000,000 (100억)
-> query_key \t query \t frequency  
+  - file A, line count = 10,000,000,000 (100억)  
 
-file B, line count = 100,000,000 (10억)
+> query_key \t query \t frequency    
+
+  - file B, line count = 100,000,000 (10억)  
+
 > query_key \t query
