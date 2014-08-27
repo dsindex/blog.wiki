@@ -33,17 +33,17 @@ B = ORDER A BY $0 ASC;
 STORE B INTO '$output' USING PigStorage('\t');
 ```
 
-* 문제점 
-  - query가 'a a \t 100', 'aa \t 1000'과 같이 공백을 제거하면 같은 값이지만 서로 다르게 존재할 경우는 'ASC'정렬 순서에서 첫번째 매칭되는 것이 출력될 것이다. 
-  - 이런 문제를 방지하기 위해서 미리 query를 key값으로 통일시켜두는 것이 좋다.  
-  - 'C = JOIN A by REPLACE(LOWER($0),' ',''), B by REPLACE(LOWER($0),' ','') using 'merge';' 이런식으로 사용하면 같은 키값이 여러번 존재한다는 오류가 발생한다. 
+* 주의
+  - query가 'a a \t 100', 'aa \t 1000'과 같이 공백을 제거하면 같은 값인 경우, 미리 query를 key값으로 통합 
+  - ~~'C = JOIN A by REPLACE(LOWER($0),' ',''), B by REPLACE(LOWER($0),' ','') using 'merge';' 이런식으로 사용하면 같은 키값이 여러번 존재한다는 오류가 발생한다.~~ 
 
 * 새로운 입력 파일 포맷
-  - query_key가 같은 경우는 frequency를 병합
+  - A, query_key가 같은 경우는 frequency를 병합
+  - A, query_key가 같은 경우 여러개의 query 중에서는 가장 큰 frequency값을 갖는 query를 사용
 ```
 file A, line count = 10,000,000,000 (100억)  
 
-query_key \t query \t frequency    
+query_key \t query \t sum_frequency    
 
 file B, line count = 100,000,000 (10억)  
 
