@@ -48,7 +48,7 @@ p(h2) = 0.5
                
 * p(x|y)
   - posterior
-  - update of p(x) given event y
+  - update belief of p(x) given event y
   - example
 ```
 p(h1 | e1)
@@ -68,7 +68,7 @@ p(e2 | h2) = 20/40
 ```                 
   
 * p(y)
-  - sum p(y|x')p(x') for all x'
+  - sum p(y | x')p(x') for all x'
   - partition property
   - normalization factor
   - marginal likelihood
@@ -98,3 +98,16 @@ hypothesis h1이 좀더 적합한 가설(혹은 model)이 된다.
 ```
 
 * 동전 던지기에 대한 inference
+  - 위에서 사용된 example에서 박스#1, 박스#2를 각각 아래와 같이 치환해보자. 
+    - M : m1 : 앞면이 나올 확률 p = 1/4, m2 : 앞면이 나올 확률 p = 1/2
+    - E : 빨간공 -> head, 하얀공 -> tail
+  - 그러면, 동전의 앞면이 나올 확률 p에 대한 inferene는 동일한 과정으로 설명될 수 있다. 
+  - 최초 p(m1) = p(m2) = 1/2
+  - 'tail' 발생
+  - p(m1 | 'tail') = 0.6, 따라서, m1이 좀더 적합하다. 
+  - 'tail'->'tail'->'head' 발생
+    - 이런 경우는 p(m1 | 'tail,tail,head')를 계산해야하는데
+    - likelihood p('tail,tail,head' | m1) = p('tail' | m1) * p('tail' | m1) * p('head' | m1)
+    - marginal likelihood는 모든 가능한 m이 m1,m2만 있는 경우라면 상관없겠지만, 무한대로 존재가능한 경우 계산이 불가능하다.
+    - p(m1 | 'tail,tail,head'), p(m2 | 'tail,tail,head')의 대소관계 비교에서는 p(E)는 생략가능
+  - observation이 늘어날수록 model에 대한 선호도는 분명해짐
