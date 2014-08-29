@@ -97,7 +97,7 @@ p(h2 | e2) = 0.4
 hypothesis h1이 좀더 적합한 가설(혹은 model)이 된다. 
 ```
 
-* 동전 던지기에 대한 inference
+* 동전 던지기에 대한 inference & model fitting(learning)
   - 위에서 사용된 example에서 박스#1, 박스#2를 각각 아래와 같이 치환해보자. 
     - M : m1 : 앞면이 나올 확률 p = 1/4, m2 : 앞면이 나올 확률 p = 1/2
     - E : 빨간공 -> head, 하얀공 -> tail
