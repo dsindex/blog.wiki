@@ -27,7 +27,7 @@ h2 -> e1
 h2 -> e2
 ```
 
-* what is most probable hypothesis x given event y?
+* what is the most probable hypothesis x given event y?
   - choose maximum a posteriori(map)
   - argmax<sub>x'</sub> p(x' | y), for all x'
   - example
