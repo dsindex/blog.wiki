@@ -22,7 +22,7 @@ e2 : 하얀공
 
 * what is most probable hypothesis x given event y?
   - choose maximum a posteriori(map)
-  - `argmax<sub>x'</sub>` p(x'|y), for all x'
+  - argmax<sub>x'</sub> p(x'|y), for all x'
   - 하얀공이 나왔을때 어떤 박스에서 나왔을 가능성이 가장 큰가?
 
 ```
