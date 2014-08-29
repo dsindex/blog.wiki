@@ -103,12 +103,12 @@ hypothesis h1이 좀더 적합한 가설(혹은 model)이 된다.
     - E : 빨간공 -> head, 하얀공 -> tail
   - 그러면, 동전의 앞면이 나올 확률 p에 대한 inferene는 동일한 과정으로 설명될 수 있다. 
   - 최초 p(m1) = p(m2) = 1/2
-  - 'tail' 발생
+  - E = 'tail'
   - p(m1 | 'tail') = 0.6, 따라서, m1이 좀더 적합하다. 
-  - 'tail'->'tail'->'head' 발생
+  - E = 'tail'->'tail'->'head'
     - 이런 경우는 p(m1 | 'tail,tail,head')를 계산해야하는데
     - likelihood p('tail,tail,head' | m1) = p('tail' | m1) * p('tail' | m1) * p('head' | m1)
-    - marginal likelihood는 모든 가능한 m이 m1,m2만 있는 경우라면 상관없겠지만, 무한대로 존재가능한 경우 계산이 불가능하다.
+    - marginal likelihood P(E)는 모든 가능한 m이 m1,m2만 있는 경우라면 상관없겠지만, 무한대로 존재가능한 경우 계산이 불가능하다.
     - p(m1 | 'tail,tail,head'), p(m2 | 'tail,tail,head')의 대소관계 비교에서는 p(E)는 생략가능
   - observation이 늘어날수록 model에 대한 선호도는 분명해짐
   - 어느정도 데이터를 더 관찰해서 model의 확률을 통해 선호되는 model을 선택했다면, 이번에는 다른 model과 비교해본다. 
