@@ -1,4 +1,4 @@
-[Bayesian inference 1](http://en.wikipedia.org/wiki/Bayesian_inference)
+[Bayesian inference 1](http://en.wikipedia.org/wiki/Bayesian_inference)  
 [Bayesian inference 2](https://www.dropbox.com/s/2cpn86bjj9caaxc/ML_Class2.pdf?dl=0)
 
 * unknown variable x
@@ -25,6 +25,7 @@ e2 : 하얀공
   - `argmax<sub>x'</sub>` p(x'|y), for all x'
   - 하얀공이 나왔을때 어떤 박스에서 나왔을 가능성이 가장 큰가?
 
+```
      p(x) : prior, unknown distribution
                assume uniform,normal
                or sampling
