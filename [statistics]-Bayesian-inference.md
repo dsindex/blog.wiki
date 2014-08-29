@@ -116,3 +116,4 @@ hypothesis h1이 좀더 적합한 가설(혹은 model)이 된다.
     - 이렇게 한 상태에서 동일한 과정을 수행하면 m1보다 m2가 더 적합한 model일수 있다. 
     - 다시 선택된 model을 그대로 두고, 다른 model을 수정하고 같은 과정을 반복
     - 유의미한 차이가 없을때까지 이 과정을 반복하면 최종 model이 선택될 것이다. 
+  - `maximum likelihood`를 이용해서 적합한 model을 선택하는 방법과 비교해보자. [참고](https://github.com/dsindex/blog/wiki/%5Bstatistics%5DMaximum-Likelihood-and-Maximum-Entropy) 
