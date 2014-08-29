@@ -1,26 +1,29 @@
-```
-     unknown x
-        : hidden variable, hypothesis
-          state
-          model
-          parametors
-          박스#1(빨간공 10, 하얀공 30) h1
-          박스#2(빨간공 20, 하얀공 20) h2
-        
-     data y 
-        : observation variable
-          signal
-          event
-          빨간공,하얀공 e1 e2
-          
-     generation
-     x --> y
+[Bayesian inference 1](http://en.wikipedia.org/wiki/Bayesian_inference)
+[Bayesian inference 2](https://www.dropbox.com/s/2cpn86bjj9caaxc/ML_Class2.pdf?dl=0)
 
-     what is most probable x given y?
-     choose maximum a posteriori(map)
-     argmax p(x|y)
-     하얀공이 나왔을때 어떤 박스에서 
-     나왔을 가능성이 가장 큰가?
+* unknown variable x
+  - hidden variable, hypothesis, state, model, parameter
+  - hypothesis example
+``` 
+h1 : 박스#1(빨간공 10, 하얀공 30)
+h2 : 박스#2(빨간공 20, 하얀공 20)
+```
+ 
+* data y 
+ - observation variable, signal, event
+ - event example
+```
+e1 : 빨간공
+e2 : 하얀공
+```   
+    
+* generation process
+ - x --> y
+
+* what is most probable hypothesis x given event y?
+  - choose maximum a posteriori(map)
+  - `argmax<sub>x'</sub>` p(x'|y), for all x'
+  - 하얀공이 나왔을때 어떤 박스에서 나왔을 가능성이 가장 큰가?
 
      p(x) : prior, unknown distribution
                assume uniform,normal
