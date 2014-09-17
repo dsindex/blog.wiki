@@ -38,8 +38,6 @@ STORE B INTO '$output' USING PigStorage('\t');
   - ~~'C = JOIN A by REPLACE(LOWER($0),' ',''), B by REPLACE(LOWER($0),' ','') using 'merge';' 이런식으로 사용하면 같은 키값이 여러번 존재한다는 오류가 발생한다.~~ 
 
 * 새로운 입력 파일 포맷
-  - A, query_key가 같은 경우는 frequency를 병합
-  - A, query_key가 같은 경우 여러개의 query 중에서는 가장 큰 frequency값을 갖는 query를 사용
 ```
 file A, line count = 10,000,000,000 (100억)  
 
