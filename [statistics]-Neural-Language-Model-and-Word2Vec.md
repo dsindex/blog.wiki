@@ -14,10 +14,12 @@
   - [A Neural Probabilistic Language Model](http://jmlr.org/papers/volume3/bengio03a/bengio03a.pdf)
   - [NEURAL NETWORK BASED LANGUAGE MODELS FOR HIGHLY INFLECTIVE
 LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2009_nnlm_4.pdf)
-  - [Efficient Estimation of Word Representations in
-Vector Space](http://arxiv.org/pdf/1301.3781.pdf)
 
 2. Word2Vec
+  - [Efficient Estimation of Word Representations in
+Vector Space](http://arxiv.org/pdf/1301.3781.pdf) 
+  - [Distributed Representations of Words and Phrases
+and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
   - [google word2vec in C](https://code.google.com/p/word2vec/)
   - [gensim word2vec in python](http://radimrehurek.com/2013/09/deep-learning-with-word2vec-and-gensim/)
 
