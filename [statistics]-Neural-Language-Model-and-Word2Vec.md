@@ -7,5 +7,6 @@
   - [A Neural Probabilistic Language Model](http://jmlr.org/papers/volume3/bengio03a/bengio03a.pdf)
 
 2. Word2Vec
-  - [google word2vec](https://code.google.com/p/word2vec/)
+  - [google word2vec in C](https://code.google.com/p/word2vec/)
+  - [gensim word2vec in python](http://radimrehurek.com/2013/09/deep-learning-with-word2vec-and-gensim/)
 
