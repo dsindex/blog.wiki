@@ -1,9 +1,23 @@
+### Experiments
+  - 15G, 593678766 line, key-value 파일로 테스트 진행
+  - key는 대량의 text에서 추출한 어절 bigram, value는 빈도수
+  - cache size : 512M
+  - DB_INIT_MPOOL flag
+  - make bdb
+    - 빌드 시간 : XXX
+    - 최대 메모리 사용량 : VIR 721M, RES 548M, SHR 544M
+  - search bdb
+    - 입력 파일을 가지고 다시 탐색하는데 걸리는 시간 : YYY
+    - 최대 메모리 사용량 : ZZZ
+
 ### reference
   - https://www.jcea.es/programacion/pybsddb.htm
   - https://www.jcea.es/programacion/pybsddb_doc/dbenv.html
 
-## install
+## install Berkely DB 6.1.x and python bindings
 ```
+download 'db-6.1.19.gz' and install
+
 $ pip install bsddb3 
 
 you are linking a Berkeley DB version licensed under AGPL3 or have a commercial license. 
@@ -109,7 +123,6 @@ if __name__ == '__main__':
 
     dbenv = db.DBEnv()
     dbenv.set_cachesize(0,1024*1024*512,1)
-    dbenv.set_mp_mmapsize(1024*1024*100)
     dbenv.open(dir_path, db.DB_CREATE | db.DB_INIT_MPOOL)
     d = db.DB(dbenv)
     d.open(bdb_file, db.DB_BTREE, db.DB_RDONLY)
