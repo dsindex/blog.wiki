@@ -59,7 +59,8 @@ if __name__ == '__main__':
     d.close()
     dbenv.close()
 
-```
+```  
+
 3. search db
 ```python
 #!/usr/bin/env python
