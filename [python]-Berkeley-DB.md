@@ -18,7 +18,7 @@
 ```
   - search bdb
     - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간
-      - XX
+      - 115m43.328s, read speed = 85507 line / sec
     - 최대 메모리 사용량
       - VIR 682M, RES 546M, SHR 542M 
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
