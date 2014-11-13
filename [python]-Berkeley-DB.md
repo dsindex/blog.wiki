@@ -4,7 +4,7 @@
   - cache size : 512M
   - DB_INIT_MPOOL flag
   - make bdb
-    - 빌드 시간 : XXX
+    - 빌드 시간 : 77m22.047s, write speed = 127892 line / sec
     - 최대 메모리 사용량 : VIR 721M, RES 548M, SHR 544M
     - bdb files in env directory
 ```
@@ -14,8 +14,8 @@
 2014-11-13 18:48 __db.001
 ```
   - search bdb
-    - 입력 파일을 가지고 다시 탐색하는데 걸리는 시간 : YYY
-    - 최대 메모리 사용량 : ZZZ
+    - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간 : 
+    - 최대 메모리 사용량 : VIR 682M, RES 546M, SHR 542M 
 
 ### reference
   - https://www.jcea.es/programacion/pybsddb.htm
@@ -40,10 +40,128 @@ $ export YES_I_HAVE_THE_RIGHT_TO_USE_THIS_BERKELEY_DB_VERSION=1
 ### make db
 ```python
 
+#!/usr/bin/env python
+#-*- coding: utf8 -*-
+
+import os
+import sys
+import re
+from   optparse import OptionParser
+from   bsddb3 import db
+
+if __name__ == '__main__':
+
+    parser = OptionParser()
+    parser.add_option("--verbose", action="store_const", const=1, dest="verbose", help="verbose mode")
+    parser.add_option("-d", "--dir", dest="dir",help="home directory", metavar="DIR")
+    parser.add_option("-b", "--bdb", dest="bdbfile",help="bdb file name", metavar="BDB")
+    (options, args) = parser.parse_args()
+
+    if options.verbose == 1 : VERBOSE = 1
+
+    dir_path = options.dir
+    if dir_path == None :
+        parser.print_help()
+        sys.exit(1)
+
+    bdb_file = options.bdbfile
+    if bdb_file == None :
+        parser.print_help()
+        sys.exit(1)
+
+    dbenv = db.DBEnv()
+    dbenv.set_cachesize(0,1024*1024*512,1) # 512M
+    if dbenv.open(dir_path, db.DB_CREATE | db.DB_INIT_MPOOL) :
+        sys.stderr.write("DBEnv.open() fail\n")
+        sys.exit(1)
+    d = db.DB(dbenv)
+    if d.open(bdb_file, db.DB_BTREE, db.DB_CREATE | db.DB_TRUNCATE, 0666) :
+        sys.stderr.write("DB.open() fail\n")
+        sys.exit(1)
+
+    linecount = 0
+    while 1 :
+        try : line = sys.stdin.readline()
+        except KeyboardInterrupt : break
+        if not line : break
+        try : line = line.strip()
+        except : continue
+        if not line : continue
+        linecount += 1
+        if linecount % 1000 == 0 :
+            sys.stderr.write("[linecount]" + "\t" + str(linecount) + "\n")
+
+        key,value = line.split('\t',1)
+        if not key or not value : continue
+
+        d.put(key,value)
+
+    d.close()
+    dbenv.close()
 
 ```  
 
 ### search db
 ```python
 
+#!/usr/bin/env python
+#-*- coding: utf8 -*-
+
+import os
+import sys
+import re
+from   optparse import OptionParser
+from   bsddb3 import db
+
+if __name__ == '__main__':
+
+    parser = OptionParser()
+    parser.add_option("--verbose", action="store_const", const=1, dest="verbose", help="verbose mode")
+    parser.add_option("-d", "--dir", dest="dir",help="home directory", metavar="DIR")
+    parser.add_option("-b", "--bdb", dest="bdbfile",help="bdb file name", metavar="BDB")
+    (options, args) = parser.parse_args()
+
+    if options.verbose == 1 : VERBOSE = 1
+
+    dir_path = options.dir
+    if dir_path == None :
+        parser.print_help()
+        sys.exit(1)
+
+    bdb_file = options.bdbfile
+    if bdb_file == None :
+        parser.print_help()
+        sys.exit(1)
+
+    dbenv = db.DBEnv()
+    dbenv.set_cachesize(0,1024*1024*512,1)
+    if dbenv.open(dir_path, db.DB_CREATE | db.DB_INIT_MPOOL) :
+        sys.stderr.write("DBEnv.open() fail\n")
+        sys.exit(1)
+    d = db.DB(dbenv)
+    if d.open(bdb_file, db.DB_BTREE, db.DB_RDONLY) :
+        sys.stderr.write("DB.open() fail\n")
+        sys.exit(1)
+
+    linecount = 0
+    while 1 :
+        try : line = sys.stdin.readline()
+        except KeyboardInterrupt : break
+        if not line : break
+        try : line = line.strip()
+        except : continue
+        if not line : continue
+        linecount += 1
+        if linecount % 1000 == 0 :
+            sys.stderr.write("[linecount]" + "\t" + str(linecount) + "\n")
+
+        key,value = line.split('\t',1)
+        if not key or not value : continue
+
+        v = d.get(key)
+        if v :
+            print v
+
+    d.close()
+    dbenv.close()
 ```
