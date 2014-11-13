@@ -16,12 +16,22 @@
   - search bdb
     - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간 : 
     - 최대 메모리 사용량 : VIR 682M, RES 546M, SHR 542M 
+  - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
+    - 기준 : read performance, shared memory, multi processing
+    - 단점 : LevelDB, KyotoCabinet benchmark 결과 느린 결과가 많다. 
+      - http://leveldb.googlecode.com/svn/trunk/doc/benchmark.html
+      - http://symas.com/mdb/microbench/
+    - 장점 : multi process 방식으로 사용 가능. 
+      - http://stackoverflow.com/questions/11550236/kyotocabinet-and-multiple-processes
+      - http://stackoverflow.com/questions/23271361/can-rocksdb-handle-multiple-read-only-clients
+      - https://groups.google.com/forum/#!topic/leveldb/7WyCMZ3egOo
 
-### reference
+### Reference
   - https://www.jcea.es/programacion/pybsddb.htm
   - https://www.jcea.es/programacion/pybsddb_doc/dbenv.html
+  - http://pybsddb.sourceforge.net/bsddb3.html
 
-## install Berkely DB 6.1.x and python bindings
+### Install Berkely DB 6.1.x and python bindings
 ```
 download 'db-6.1.19.gz' and install
 
@@ -37,7 +47,7 @@ AGPL3 is a strong copyleft license and derivative works must be equivalently lic
 $ export YES_I_HAVE_THE_RIGHT_TO_USE_THIS_BERKELEY_DB_VERSION=1
 ```
 
-### make db
+### Make db
 ```python
 
 #!/usr/bin/env python
@@ -101,7 +111,7 @@ if __name__ == '__main__':
 
 ```  
 
-### search db
+### Search db
 ```python
 
 #!/usr/bin/env python
