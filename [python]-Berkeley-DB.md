@@ -71,7 +71,7 @@ if __name__ == '__main__':
 
     dbenv = db.DBEnv()
     dbenv.set_cachesize(0,1024*1024*512,1) # 512M
-    dbenv.open(dir_path, db.DB_CREATE | db.DB_INIT_MPOOL)
+    dbenv.open(dir_path, db.DB_CREATE | db.DB_TRUNCATE | db.DB_INIT_MPOOL)
     d = db.DB(dbenv)
     d.open(bdb_file, db.DB_BTREE, db.DB_CREATE, 0666)
 
