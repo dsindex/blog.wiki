@@ -1,7 +1,8 @@
-1. reference
+### reference
   - https://www.jcea.es/programacion/pybsddb.htm
   - https://www.jcea.es/programacion/pybsddb_doc/dbenv.html
-2. make db
+
+### make db
 ```python
 
 #!/usr/bin/env python
@@ -61,7 +62,7 @@ if __name__ == '__main__':
 
 ```  
 
-3. search db
+### search db
 ```python
 #!/usr/bin/env python
 #-*- coding: utf8 -*-
