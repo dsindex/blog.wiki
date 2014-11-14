@@ -242,6 +242,7 @@ if __name__ == '__main__':
 ### LevelDB
   - https://github.com/dsindex/leveldb
   - http://htmlpreview.github.io/?https://github.com/google/leveldb/blob/master/doc/index.html
+  - https://www.igvita.com/2012/02/06/sstable-and-log-structured-storage-leveldb/
   - https://code.google.com/p/py-leveldb/
   - make db
     - 시간 : 
