@@ -62,8 +62,8 @@
   - flag : DB_INIT_MPOOL
   - make bdb
     - 빌드 시간
-      - h, write speed =   line / sec
-    - bdb files in env directory
+      - 4시간 정도에 5억 2천만건 정도를 insert하는데, 그 이후 급격하게 느려진다. 8시간이 지나도 5억 7천만건이 안되서 실험 중지
+    - bdb files in env directory(5억 6천 4백만건 정도까지)
     ```
     39G 2014-11-15 01:05 bigram.bdb
     264K 2014-11-15 01:05 __db.003
@@ -71,14 +71,6 @@
     720K 2014-11-14 17:46 __db.001
     ...
    ```
-  - search bdb
-    - random search
-      - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
-      - os cache는 미리 지운다.
-      ```
-        $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
-      ```
-      - 시간 :     
 
 ### Reference
   - http://web.stanford.edu/class/cs276a/projects/docs/berkeleydb/reftoc.html
