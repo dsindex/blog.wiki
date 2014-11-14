@@ -38,12 +38,15 @@
     - cache size는 'make db'단계에서 결정되기 때문이다.
     - 'make db'에서 cache size를 늘렸을때 속도는 아래와 같다. 
     ```
-    1) cache size 1G
+    1) cache size(1G)
        make db : 약 70m, write speed = 141352 line / sec
        search db(random) : 236s, read speed = 423 line / sec
-    2) cache size 2G 
+    2) cache size(2G) 
        make db : 약 80m47s, write speed = 122483 line / sec
        search db(random) : 179s, read speed = 558 line / sec 
+    3) cache size(default)
+       make db : 
+       search db(random) :
     ```
   - 중간 결론
     - cache size를 크게 잡아도 큰 변화는 없음
