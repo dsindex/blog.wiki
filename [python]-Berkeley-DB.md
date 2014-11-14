@@ -1,10 +1,11 @@
 ### Experiments
   - key-value 파일로 테스트 진행
+    - key로 정렬된 파일
     - 15G, 593678766 line
     - key는 대량의 text에서 추출한 어절 bigram, value는 빈도수
   - type : BTREE
   - cache size : 512M
-  - DB_INIT_MPOOL flag
+  - flag : DB_INIT_MPOOL
   - make bdb
     - 빌드 시간
       - 77m22.047s, write speed = 127892 line / sec
@@ -18,7 +19,8 @@
 2014-11-13 18:48 __db.001
 ```
   - search bdb
-    - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간, 즉, cache hit가 계속되는 상황
+    - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간
+      - 입력 파일이 정렬되어 있으므로, cache hit가 계속되는 상황
       - 115m43.328s, read speed = 85507 line / sec
     - 최대 메모리 사용량
       - VIR 682M, RES 546M, SHR 542M 
