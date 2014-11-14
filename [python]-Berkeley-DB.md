@@ -36,23 +36,24 @@
       ```
       - 시간 : 190s, read speed = 526 line / sec
       - 참고로 bsearch를 사용한 탐색 시간은 377 line / sec, bsearch보다 약간 빠른 정도임
-  - increasing cache size
+  - modification of cache size
     - 512M cache size로 빌드된 것을 탐색할때, cache size를 늘려도 최대 메모리 사용량은 동일하다.
     - cache size는 'make db'단계에서 결정되기 때문이다.
-    - 'make db'에서 cache size를 늘렸을때 속도는 아래와 같다. 
+    - 'make db'에서 cache size를 변경했을때 속도는 아래와 같다. 
     ```
     1) cache size(1G)
-       make db : 약 70m, write speed = 141352 line / sec
+       make db : 70m, write speed = 141352 line / sec
        search db(random) : 236s, read speed = 423 line / sec
     2) cache size(2G) 
-       make db : 약 80m47s, write speed = 122483 line / sec
+       make db : 80m47s, write speed = 122483 line / sec
        search db(random) : 179s, read speed = 558 line / sec 
     3) cache size(default)
-       make db : 
-       search db(random) :
+       make db : 4211s, write speed = 140982 line / sec
+       search db(random) : 133s, read speed = 751 line / sec 
     ```
   - 중간 결론
     - cache size를 크게 잡아도 큰 변화는 없음
+    - 오히려, default cache size에서 random search 속도가 가장 빨랐음
     - bigram 데이터를 사용하는 모듈의 입력은 일반적은 문서. 따라서, 자주 등장하는 bigram pattern이 계속해서 발생할 가능성이 높고 사용하면 할수록 cache에 올라가서 속도가 빨라진다. 하지만, random search 속도가 지나치게 느리다. 모듈을 사용하기 전에, 전체 sequential search를 통해 cache에 올리는 작업을 항상 할수도 없는 일이고... 
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
@@ -71,16 +72,11 @@
   - make bdb
     - 빌드 시간
       - 
-    - 최대 메모리 사용량
-      - 
     - bdb files in env directory
     ```
     ...
    ```
   - search bdb
-    - sequential search
-      - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간
-        - 
     - random search
       - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
       - os cache는 미리 지운다.
