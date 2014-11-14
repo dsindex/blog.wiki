@@ -243,7 +243,7 @@ if __name__ == '__main__':
   - https://github.com/dsindex/leveldb
   - https://code.google.com/p/py-leveldb/
   - 생성된 db를 read only, multi process로 사용하는 방법  
-  ```
+  ```python
   db = leveldb.LevelDB(db_dir)
   lock_file = db_dir + '/LOCK'
   if os.path.exists(lock_file) :
