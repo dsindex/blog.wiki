@@ -48,7 +48,7 @@
        make db : 80m47s, write speed = 122483 line / sec
        search db(random) : 179s, read speed = 558 line / sec 
     3) cache size(default)
-       make db : 4211s, write speed = 140982 line / sec
+       make db : 70m18s, write speed = 140982 line / sec
        search db(random) : 133s, read speed = 751 line / sec 
     ```
   - 중간 결론
@@ -62,7 +62,7 @@
   - flag : DB_INIT_MPOOL
   - make bdb
     - 빌드 시간
-      - 
+      - 4h, write speed =  41227 line / sec
     - bdb files in env directory
     ```
     ...
