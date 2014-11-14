@@ -17,13 +17,17 @@
 2014-11-13 18:48 __db.001
 ```
   - search bdb
-    - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간
+    - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간, 즉, cache hit가 계속되는 상황
       - 115m43.328s, read speed = 85507 line / sec
     - 최대 메모리 사용량
       - VIR 682M, RES 546M, SHR 542M 
     - cache size를 1G로 늘리는 경우
       - 시간 : 92m17s, read speed = 107220 line / sec
       - 최대 메모리 사용량 : cache를 늘려도 VIR/RES/SHR는 동일하다.
+    - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
+      - 시간 : 2s, read speed = 50000 line / sec
+    - 랜덤 샘플링에서 cache size를 1G로 늘리는 경우 
+      - 시간 : 2s, read speed = 50000 line / sec
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
     - 단점 : LevelDB, KyotoCabinet benchmark 결과 느린 결과가 많다. 
