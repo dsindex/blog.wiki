@@ -29,14 +29,14 @@
       - 최대 메모리 사용량 : cache를 늘려도 VIR/RES/SHR는 동일하다.
       - cache size는 'make db'단계에서 결정된다.따라서, 큰 변화없음
       - 그래서, 'make db'에서 cache size를 1G로 늘렸을때 속도는 아래와 같다. 
-        ```
-        1) cache size 1G
-           make db : 
-           search db(random) :
-        2) cache size 2G 
-           make db : 
-           search db(random) : 
-        ```
+      ```
+      1) cache size 1G
+         make db : 
+         search db(random) :
+      2) cache size 2G 
+         make db : 
+         search db(random) : 
+      ```
     - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
       - random search
       - 시간 : 34s, read speed = 2941 line / sec
