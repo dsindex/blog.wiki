@@ -12,15 +12,16 @@
     - 최대 메모리 사용량
       - VIR 721M, RES 548M, SHR 544M
     - bdb files in env directory
-```
-21G 2014-11-13 18:48 bigram.bdb
-512M 2014-11-13 18:48 __db.003  <- cache size
-29M 2014-11-13 18:48 __db.002
-2014-11-13 18:48 __db.001
-```
+    ```
+    21G 2014-11-13 18:48 bigram.bdb
+    512M 2014-11-13 18:48 __db.003  <- cache size
+    29M 2014-11-13 18:48 __db.002
+    ...
+   ```
   - search bdb
     - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간
       - 입력 파일이 정렬되어 있으므로, cache hit가 계속되는 상황
+      - sequencial search
       - 115m43.328s, read speed = 85507 line / sec
     - 최대 메모리 사용량
       - VIR 682M, RES 546M, SHR 542M 
@@ -29,11 +30,13 @@
       - cache size는 'make db'단계에서 결정된다.따라서, 큰 변화없음
       - 그래서, 'make db'에서 cache size를 1G로 늘렸을때 속도는 아래와 같다. 
         ```
-        ㅁㅁㅁ
+        ....
         ```
     - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
+      - random search
       - 시간 : 34s, read speed = 2941 line / sec
     - 랜덤 샘플링으로 다시한번 테스트, 즉, os cache된 경우 
+      - random search with os cached
       - 시간 : 2s, read speed = 50000 line / sec
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
