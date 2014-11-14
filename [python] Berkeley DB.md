@@ -252,7 +252,7 @@ if __name__ == '__main__':
     ```
     - batch write를 사용하면 더 빠르게 만들 수 있음.
   - search db(random)
-    - 시간 : 
+    - 시간 : 110s, 909 line / sec
       - 생성된 db를 read only, multi process로 사용하는 방법  
       ```python  
       db = leveldb.LevelDB(db_dir)
