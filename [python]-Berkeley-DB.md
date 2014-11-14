@@ -25,18 +25,6 @@
       - 115m43.328s, read speed = 85507 line / sec
     - 최대 메모리 사용량
       - VIR 682M, RES 546M, SHR 542M 
-    - cache size를 1G로 늘리는 경우
-      - 최대 메모리 사용량 : cache를 늘려도 VIR/RES/SHR는 동일하다.
-      - cache size는 'make db'단계에서 결정된다.따라서, 큰 변화없음
-      - 그래서, 'make db'에서 cache size를 1G로 늘렸을때 속도는 아래와 같다. 
-      ```
-      1) cache size 1G
-         make db : 
-         search db(random) :
-      2) cache size 2G 
-         make db : 
-         search db(random) : 
-      ```
     - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
       - random search
       - 시간 : 34s, read speed = 2941 line / sec
@@ -47,6 +35,18 @@
       ```
       $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
       ```
+  - cache size를 1G로 늘리는 경우
+    - 512M cache size로 빌드된 것을 탐색할때, cache size를 1G로 늘려도 최대 메모리 사용량은 동일하다.
+    - cache size는 'make db'단계에서 결정되기 때문이다.
+    - 'make db'에서 cache size를 1G로 늘렸을때 속도는 아래와 같다. 
+    ```
+    1) cache size 1G
+       make db : 
+       search db(random) :
+    2) cache size 2G 
+       make db : 
+       search db(random) : 
+    ```
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
     - 단점 : LevelDB, KyotoCabinet benchmark 결과 느린 결과가 많다. 
