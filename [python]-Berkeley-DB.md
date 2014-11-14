@@ -12,6 +12,7 @@
       - 77m22.047s, write speed = 127892 line / sec
     - 최대 메모리 사용량
       - VIR 721M, RES 548M, SHR 544M
+      - 메모리 사용량은 cache size에 의존적임
     - bdb files in env directory
     ```
     21G 2014-11-13 18:48 bigram.bdb
@@ -26,6 +27,7 @@
       - 115m43.328s, read speed = 85507 line / sec
       - 최대 메모리 사용량
         - VIR 682M, RES 546M, SHR 542M 
+        - make db에서와 거의 동일하다고 봐도 된다.
     - random search
       - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
       - os cache는 미리 지운다.
