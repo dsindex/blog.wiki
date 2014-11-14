@@ -62,7 +62,7 @@
   - flag : DB_INIT_MPOOL
   - make bdb
     - 빌드 시간
-      - 4h, write speed =  41227 line / sec
+      - h, write speed =   line / sec
     - bdb files in env directory
     ```
     39G 2014-11-15 01:05 bigram.bdb
