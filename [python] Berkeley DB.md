@@ -18,7 +18,7 @@
     21G 2014-11-13 18:48 bigram.bdb
     512M 2014-11-13 18:48 __db.003  <- cache size
     29M 2014-11-13 18:48 __db.002
-    ...
+    720K 2014-11-14 16:13 __db.001
    ```
   - search bdb
     - sequential search
@@ -65,6 +65,10 @@
       - 4h, write speed =  41227 line / sec
     - bdb files in env directory
     ```
+    39G 2014-11-15 01:05 bigram.bdb
+    264K 2014-11-15 01:05 __db.003
+    64K 2014-11-15 01:05 __db.002
+    720K 2014-11-14 17:46 __db.001
     ...
    ```
   - search bdb
@@ -245,10 +249,13 @@ if __name__ == '__main__':
   - https://www.igvita.com/2012/02/06/sstable-and-log-structured-storage-leveldb/
   - https://code.google.com/p/py-leveldb/
   - make db
-    - 시간 : 
+    - 시간 : 12412s, write speed = 47831 line / sec
     - db files
     ```
+    8.2G
+    8093개의 파일, 최대 2M를 넘지 않는다.
     ```
+    - batch write를 사용하면 더 빠르게 만들 수 있음.
   - search db(random)
     - 시간 : 
       - 생성된 db를 read only, multi process로 사용하는 방법  
