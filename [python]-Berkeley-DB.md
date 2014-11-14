@@ -1,11 +1,10 @@
-### Experiments
+### Experiments, BTREE
   - input file
     - key-value 파일
     - key는 대량의 text에서 추출한 유닉한 어절 bigram, value는 빈도수
     - key로 정렬
     - file size = 15G
     - record count = 593678766 line
-  - bdb type : BTREE
   - initial cache size : 512M
   - flag : DB_INIT_MPOOL
   - make bdb
@@ -55,6 +54,31 @@
       - http://stackoverflow.com/questions/11550236/kyotocabinet-and-multiple-processes
       - http://stackoverflow.com/questions/23271361/can-rocksdb-handle-multiple-read-only-clients
       - https://groups.google.com/forum/#!topic/leveldb/7WyCMZ3egOo
+
+### Experiments, HASH
+  - BTREE를 HASH로만 바꿔서 테스트 진행
+  - initial cache size : 512M
+  - flag : DB_INIT_MPOOL
+  - make bdb
+    - 빌드 시간
+      - 
+    - 최대 메모리 사용량
+      - 
+    - bdb files in env directory
+    ```
+    ...
+   ```
+  - search bdb
+    - sequential search
+      - 입력 파일(15G, 593678766 line)을 가지고 다시 탐색하는데 걸리는 시간
+        - 
+    - random search
+      - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
+      - os cache는 미리 지운다.
+      ```
+        $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
+      ```
+      - 시간 :     
 
 ### Reference
   - https://www.jcea.es/programacion/pybsddb.htm
