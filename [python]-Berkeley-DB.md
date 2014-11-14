@@ -2,6 +2,7 @@
   - key-value 파일로 테스트 진행
     - 15G, 593678766 line
     - key는 대량의 text에서 추출한 어절 bigram, value는 빈도수
+  - type : BTREE
   - cache size : 512M
   - DB_INIT_MPOOL flag
   - make bdb
