@@ -39,7 +39,9 @@
       - random search with os cached
       - 시간 : 2s, read speed = 50000 line / sec
       - 따라서, os cache를 지우고 테스트해야한다.
-        - http://www.linuxtoday.com/upload/how-to-clear-memory-cache-on-linux-130703011018.html
+      ```
+      $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
+      ```
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
     - 단점 : LevelDB, KyotoCabinet benchmark 결과 느린 결과가 많다. 
