@@ -4,7 +4,7 @@
     - 15G, 593678766 line
     - key는 대량의 text에서 추출한 어절 bigram, value는 빈도수
   - type : BTREE
-  - cache size : 512M
+  - initial cache size : 512M
   - flag : DB_INIT_MPOOL
   - make bdb
     - 빌드 시간
@@ -35,10 +35,10 @@
       ```
       $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
       ```
-  - cache size를 1G로 늘리는 경우
-    - 512M cache size로 빌드된 것을 탐색할때, cache size를 1G로 늘려도 최대 메모리 사용량은 동일하다.
+  - cache size를 늘리는 경우
+    - 512M cache size로 빌드된 것을 탐색할때, cache size를 늘려도 최대 메모리 사용량은 동일하다.
     - cache size는 'make db'단계에서 결정되기 때문이다.
-    - 'make db'에서 cache size를 1G로 늘렸을때 속도는 아래와 같다. 
+    - 'make db'에서 cache size를 늘렸을때 속도는 아래와 같다. 
     ```
     1) cache size 1G
        make db : 약 70m, write speed = 141352 line / sec
