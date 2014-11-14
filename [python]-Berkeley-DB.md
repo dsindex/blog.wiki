@@ -33,7 +33,7 @@
       ```
         $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
       ```
-      - 시간 : 34s, read speed = 2941 line / sec    
+      - 시간 :     
   - increasing cache size
     - 512M cache size로 빌드된 것을 탐색할때, cache size를 늘려도 최대 메모리 사용량은 동일하다.
     - cache size는 'make db'단계에서 결정되기 때문이다.
@@ -41,7 +41,7 @@
     ```
     1) cache size 1G
        make db : 약 70m, write speed = 141352 line / sec
-       search db(random) : 
+       search db(random) : 236s, read speed = 423 line / sec
     2) cache size 2G 
        make db : 약 80m47s, write speed = 122483 line / sec
        search db(random) :  
