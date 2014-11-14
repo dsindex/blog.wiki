@@ -14,7 +14,7 @@
     - bdb files in env directory
 ```
 21G 2014-11-13 18:48 bigram.bdb
-512M 2014-11-13 18:48 __db.003
+512M 2014-11-13 18:48 __db.003  <- cache size
 29M 2014-11-13 18:48 __db.002
 2014-11-13 18:48 __db.001
 ```
@@ -25,8 +25,8 @@
     - 최대 메모리 사용량
       - VIR 682M, RES 546M, SHR 542M 
     - cache size를 1G로 늘리는 경우
-      - 시간 : 92m17s, read speed = 107220 line / sec
       - 최대 메모리 사용량 : cache를 늘려도 VIR/RES/SHR는 동일하다.
+      - cache size는 'make db'단계에서 결정된다.따라서, 큰 변화없음
     - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
       - 시간 : 34s, read speed = 2941 line / sec
     - 랜덤 샘플링으로 다시한번 테스트, 즉, os cache된 경우 
