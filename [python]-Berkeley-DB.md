@@ -32,7 +32,7 @@
       ```
         $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
       ```
-      - 시간 :     
+      - 시간 : 190s, read speed = 526 line / sec    
   - increasing cache size
     - 512M cache size로 빌드된 것을 탐색할때, cache size를 늘려도 최대 메모리 사용량은 동일하다.
     - cache size는 'make db'단계에서 결정되기 때문이다.
@@ -45,6 +45,8 @@
        make db : 약 80m47s, write speed = 122483 line / sec
        search db(random) : 179s, read speed = 558 line / sec 
     ```
+  - 중간 결론
+    - bigram 데이터를 사용하는 모듈의 입력은 일반적은 문서라서 자주 등장하는 bigram pattern이 계속해서 발생할 가능성이 높고, 사용하면 할수록 cache에 올라가서 속도가 빨라지겠지만, random search 속도가 지나치게 느리다. 모듈을 사용하기 전에, 전체 sequential search를 통해 cache에 올리는 작업을 항상 할수도 없는 일이고... 일단 사용하는 부분은 holding 
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
     - 단점 : LevelDB, KyotoCabinet benchmark 결과 느린 결과가 많다. 
