@@ -60,9 +60,9 @@
   - BTREE를 HASH로만 바꿔서 테스트 진행
   - initial cache size : default
   - flag : DB_INIT_MPOOL
-  - make bdb
+  - make db
     - 빌드 시간
-      - 4시간 정도에 5억 2천만건 정도를 insert하는데, 그 이후 급격하게 느려진다. 8시간이 지나도 5억 7천만건이 안되서 실험 중지
+      - 4시간 정도에 5억 2천만건 정도를 insert하는데, 그 이후 급격하게 느려진다. 8시간이 지나도 5억 7천만건을 넘지 못한다. 그래서 insert 중지.
     - bdb files in env directory(5억 6천 4백만건 정도까지)
     ```
     39G 2014-11-15 01:05 bigram.bdb
@@ -71,6 +71,9 @@
     720K 2014-11-14 17:46 __db.001
     ...
    ```
+  - search db(random)
+    - 완전하게 빌드되지는 않았지만, 이런 상태에서 테스트해봤다. 간단하게, 속도정도는 알수 있을것 같으니....
+    - 시간 : 
 
 ### Reference
   - http://web.stanford.edu/class/cs276a/projects/docs/berkeleydb/reftoc.html
