@@ -22,7 +22,7 @@
     - 최대 메모리 사용량
       - VIR 682M, RES 546M, SHR 542M 
     - cache size를 1G로 늘리는 경우
-      - 시간 : XXX
+      - 시간 : 92m17s, read speed = 107220 line / sec
       - 최대 메모리 사용량 : cache를 늘려도 VIR/RES/SHR는 동일하다.
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
