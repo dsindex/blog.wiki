@@ -242,6 +242,19 @@ if __name__ == '__main__':
 ### LevelDB
   - https://github.com/dsindex/leveldb
   - https://code.google.com/p/py-leveldb/
+  - 생성된 db를 read only, multi process로 사용하는 방법
+  ```
+  db = leveldb.LevelDB(db_dir)
+  lock_file = db_dir + '/LOCK'
+  if os.path.exists(lock_file) :
+      try : os.remove(lock_file
+      except OSError :
+          sys.stderr.write("remove lock file(%s) fail\n" % (lock_file))
+          sys.exit(1)
+  ....
+  multi process가 동일한 db를 참조하는 경우, LOCK파일만 없으면 read-only로 접근하는데 문제없음.
+  단, db를 열고 LOCK 파일을 삭제하기전에 다른 process가 접근하는 경우만 제어하면된다. 
+  ```
   - make db
     - 시간 : 
     - db files
