@@ -241,6 +241,7 @@ if __name__ == '__main__':
 
 ### LevelDB
   - https://github.com/dsindex/leveldb
+  - http://htmlpreview.github.io/?https://github.com/google/leveldb/blob/master/doc/index.html
   - https://code.google.com/p/py-leveldb/
   - make db
     - 시간 : 
