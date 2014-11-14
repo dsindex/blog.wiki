@@ -262,5 +262,5 @@ if __name__ == '__main__':
       multi process가 동일한 db를 참조하는 경우, LOCK파일만 없으면 read-only로 접근하는데 문제없음.
       단, db를 열고 LOCK 파일을 삭제하기전에 다른 process가 접근하는 경우만 제어하면된다. 
       ```
-      - tornado server에서 multi process를 실행시키는 경우는 Application의 __init__(self) 에서 해당 코드를 추가하면 된다. 약간의 sleep(1) 명령으로 delay를 주면 될듯. 
+      - tornado server에서 multi process를 실행시키는 경우는 Application의 <code>__init__(self)</code> 에서 해당 코드를 추가하면 된다. 약간의 sleep(1) 명령으로 delay를 주면 될듯. 
  
