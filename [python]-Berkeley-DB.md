@@ -34,7 +34,8 @@
       ```
         $ sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
       ```
-      - 시간 : 190s, read speed = 526 line / sec    
+      - 시간 : 190s, read speed = 526 line / sec
+      - 참고로 bsearch를 사용한 탐색 시간은 377 line / sec, bsearch보다 약간 빠른 정도임
   - increasing cache size
     - 512M cache size로 빌드된 것을 탐색할때, cache size를 늘려도 최대 메모리 사용량은 동일하다.
     - cache size는 'make db'단계에서 결정되기 때문이다.
