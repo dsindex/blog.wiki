@@ -240,3 +240,12 @@ if __name__ == '__main__':
       - https://groups.google.com/forum/#!topic/leveldb/7WyCMZ3egOo
 
 ### LevelDB
+  - https://github.com/dsindex/leveldb
+  - https://code.google.com/p/py-leveldb/
+  - make db
+    - 시간 : 
+    - db files
+    ```
+    ```
+  - search db(random)
+    - 시간 : 
