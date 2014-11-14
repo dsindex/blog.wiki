@@ -236,6 +236,3 @@ if __name__ == '__main__':
     d.close()
     dbenv.close()
 ```
-
-### Next step
-  - http://highscalability.com/blog/2014/1/15/vedis-an-embedded-implementation-of-redis-supporting-terabyt.html
