@@ -44,7 +44,7 @@
        search db(random) : 236s, read speed = 423 line / sec
     2) cache size 2G 
        make db : 약 80m47s, write speed = 122483 line / sec
-       search db(random) :  
+       search db(random) : 179s, read speed = 558 line / sec 
     ```
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
