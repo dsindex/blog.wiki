@@ -25,8 +25,8 @@
       - 시간 : 92m17s, read speed = 107220 line / sec
       - 최대 메모리 사용량 : cache를 늘려도 VIR/RES/SHR는 동일하다.
     - 입력 파일을 랜덤 샘플링해서 10만건을 추출한 이후, 이것으로 테스트
-      - 시간 : 2s, read speed = 50000 line / sec
-    - 랜덤 샘플링에서 cache size를 1G로 늘리는 경우 
+      - 시간 : 34s, read speed = 2941 line / sec
+    - 랜덤 샘플링으로 다시한번 테스트, 즉, os cache된 경우 
       - 시간 : 2s, read speed = 50000 line / sec
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
