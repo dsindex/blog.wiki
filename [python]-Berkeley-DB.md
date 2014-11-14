@@ -55,15 +55,6 @@
     - cache size를 크게 잡아도 큰 변화는 없음
     - 오히려, default cache size에서 random search 속도가 가장 빨랐음
     - bigram 데이터를 사용하는 모듈의 입력은 일반적은 문서. 따라서, 자주 등장하는 bigram pattern이 계속해서 발생할 가능성이 높고 사용하면 할수록 cache에 올라가서 속도가 빨라진다. 하지만, random search 속도가 지나치게 느리다. 모듈을 사용하기 전에, 전체 sequential search를 통해 cache에 올리는 작업을 항상 할수도 없는 일이고... 
-  - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
-    - 기준 : read performance, shared memory, multi processing
-    - 단점 : LevelDB, KyotoCabinet benchmark 결과 느린 결과가 많다. 
-      - http://leveldb.googlecode.com/svn/trunk/doc/benchmark.html
-      - http://symas.com/mdb/microbench/
-    - 장점 : multi process 방식으로 사용 가능. 
-      - http://stackoverflow.com/questions/11550236/kyotocabinet-and-multiple-processes
-      - http://stackoverflow.com/questions/23271361/can-rocksdb-handle-multiple-read-only-clients
-      - https://groups.google.com/forum/#!topic/leveldb/7WyCMZ3egOo
 
 ### Experiments, HASH
   - BTREE를 HASH로만 바꿔서 테스트 진행
@@ -236,3 +227,16 @@ if __name__ == '__main__':
     d.close()
     dbenv.close()
 ```
+
+### Other embedded key-value db
+  - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
+    - 기준 : read performance, shared memory, multi processing
+    - 단점 : LevelDB, KyotoCabinet benchmark 결과 느린 결과가 많다. 
+      - http://leveldb.googlecode.com/svn/trunk/doc/benchmark.html
+      - http://symas.com/mdb/microbench/
+    - 장점 : multi process 방식으로 사용 가능. 
+      - http://stackoverflow.com/questions/11550236/kyotocabinet-and-multiple-processes
+      - http://stackoverflow.com/questions/23271361/can-rocksdb-handle-multiple-read-only-clients
+      - https://groups.google.com/forum/#!topic/leveldb/7WyCMZ3egOo
+
+### LevelDB
