@@ -94,6 +94,7 @@
   - https://www.jcea.es/programacion/pybsddb.htm
   - https://www.jcea.es/programacion/pybsddb_doc/dbenv.html
   - http://pybsddb.sourceforge.net/bsddb3.html
+  - http://www.solanara.net/solanara/berkeleydb
 
 ### Install Berkely DB 6.1.x and python bindings
 ```
