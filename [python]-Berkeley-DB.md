@@ -46,6 +46,7 @@
        search db(random) : 179s, read speed = 558 line / sec 
     ```
   - 중간 결론
+    - cache size를 크게 잡아도 큰 변화는 없음
     - bigram 데이터를 사용하는 모듈의 입력은 일반적은 문서라서 자주 등장하는 bigram pattern이 계속해서 발생할 가능성이 높고, 사용하면 할수록 cache에 올라가서 속도가 빨라지겠지만, random search 속도가 지나치게 느리다. 모듈을 사용하기 전에, 전체 sequential search를 통해 cache에 올리는 작업을 항상 할수도 없는 일이고... 일단 사용하는 부분은 holding 
   - 다른 embedded key-value db와 비교해볼때(현재 programming pattern에 기반해서)
     - 기준 : read performance, shared memory, multi processing
