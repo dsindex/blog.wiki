@@ -73,7 +73,7 @@
    ```
   - search db(random)
     - 완전하게 빌드되지는 않았지만, 이런 상태에서 테스트해봤다. 간단하게, 속도정도는 알수 있을것 같으니....
-    - 시간 : 
+    - 시간 : 722s
 
 ### Reference
   - http://web.stanford.edu/class/cs276a/projects/docs/berkeleydb/reftoc.html
