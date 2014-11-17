@@ -27,7 +27,7 @@ doc.txt
 
 * 사용 가능한 process(or server)의 수만큼 사전을 쪼갠다.
 ```
-  - generate ngram
+  - generate ngram (distributable)
 ```
 /usr/local/irstlm/bin/ngt -InputFile=../doc.txt -FilterDict=dict.000 -NgramSize=3 -OutputFile=ngram.000 -OutputGoogleFormat=yes
 /usr/local/irstlm/bin/ngt -InputFile=../doc.txt -FilterDict=dict.001 -NgramSize=3 -OutputFile=ngram.001 -OutputGoogleFormat=yes
@@ -35,9 +35,17 @@ doc.txt
 
 * 개별 process에 job을 할당시킨다.
 ```
-  - estimate single lms
+  - estimate single LMs (distributable)
 ```
 /usr/local/irstlm/bin/build-sublm.pl --size 3 --ngrams ngram.000 --sublm lm.000
 /usr/local/irstlm/bin/build-sublm.pl --size 3 --ngrams ngram.001 --sublm lm.001
 /usr/local/irstlm/bin/build-sublm.pl --size 3 --ngrams ngram.002 --sublm lm.002
+
+* 개별 process에 job을 할당시킨다.
+```
+  - merge single LMs
+```
+/usr/local/irstlm/bin/merge-sublm.pl --size 3 --sublm lm -lm iarpa_lm.gz
+
+* 개별 process가 생성한 lm들을 한 server에 모으고, 병합한다.
 ```
