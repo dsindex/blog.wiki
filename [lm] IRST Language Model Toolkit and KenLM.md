@@ -68,7 +68,7 @@ ngram 3= 10286822
   - transform arpa format to irstlm format
 ```bash
 # IRST LM에서 사용하는 형태로 변환
-/usr/local/irstlm/bin/compile-lm iarpa_lm.gz irstlm.lm
+/usr/local/irstlm/bin/compile-lm iarpa_lm.gz irst_lm
 
 # KenLM에서 사용하는 형태로 변환
 /usr/local/irstlm/bin/compile-lm --text=yes iarpa_lm iarpa_lm.arpa
