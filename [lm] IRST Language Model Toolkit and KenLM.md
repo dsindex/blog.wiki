@@ -8,7 +8,7 @@
     - [source](https://github.com/kpu/kenlm)
     - [paper](http://www.kheafield.com/professional/avenue/kenlm.pdf)
 
-### build language model in distributed context
+### build language model
   - prepare corpus
 ```
 doc.txt
