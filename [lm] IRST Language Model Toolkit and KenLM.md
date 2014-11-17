@@ -8,7 +8,7 @@
     - [source](https://github.com/kpu/kenlm)
     - [paper](http://www.kheafield.com/professional/avenue/kenlm.pdf)
 
-### build language model
+### build language model with IRSTLM
   - prepare corpus
 ```
 doc.txt
@@ -122,4 +122,13 @@ done
 ${IRSTLM}/merge-sublm.pl --size ${SPLIT} --sublm ${LM} -lm ${ARPA}
 ${IRSTLM}/quantize-lm ${ARPA} ${QARPA}
 
+```
+
+### search language model with KenLM
+
+  - build binary
+```bash
+KENLM=../package/kenlm/bin
+
+${KENLM}/build_binary -s -w mmap ../irstlm/qarpa_lm qarpa_lm.mmap
 ```
