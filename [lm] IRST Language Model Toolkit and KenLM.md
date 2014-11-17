@@ -71,7 +71,7 @@ ngram 3= 10286822
 /usr/local/irstlm/bin/compile-lm iarpa_lm.gz irst_lm
 
 # KenLM에서 사용하는 형태로 변환
-/usr/local/irstlm/bin/compile-lm --text=yes iarpa_lm iarpa_lm.arpa
+/usr/local/irstlm/bin/compile-lm --text=yes iarpa_lm arpa_lm
 ```
   - quantize LM
 ```bash
@@ -128,10 +128,20 @@ ${IRSTLM}/compile-lm --text=yes ${iARPA} ${ARPA}
 
 ```
 
-### search language model with KenLM
+### search language model with KenLM 
   - build binary
 ```bash
-KENLM=../package/kenlm/bin
+# IRST LM에서 생성된 ARPA 파일을 가지고 빌드한다.
 
+KENLM=../package/kenlm/bin
 ${KENLM}/build_binary -s -i -w mmap ../irstlm/arpa_lm arpa_lm.mmap
+```
+  - query
+```bash
+${KENLM}/query -s arpa_lm.mmap
+대한민국
+대한민국=5345 1 -4.37187	</s>=0 1 -1.42066	Total: -5.79253 OOV: 0
+대한민국 정부
+대한민국=5345 1 -4.37187	정부=13228 2 -2.76022	</s>=0 1 -1.60771	Total: -8.7398 OOV: 0
+....
 ```
