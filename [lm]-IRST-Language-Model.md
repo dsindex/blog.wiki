@@ -4,8 +4,15 @@
   - [presentation](http://lium3.univ-lemans.fr/mtmarathon2010/lectures/04-irstlm.pdf)
 
 ### build lm
+  - prepare corpus
+```
+doc.txt
+```
   - make dictionary
-  ```
-  /usr/local/irstlm/bin/dict -InputFile=../doc.txt -OutputFile=dict.txt -Freq=yes -sort=no
-  ```
-
+```
+/usr/local/irstlm/bin/dict -InputFile=../doc.txt -OutputFile=dict.txt -Freq=yes -sort=no
+```
+  - split dictionary
+```
+/usr/local/irstlm/bin/split-dict.pl --input dict.txt --output dict.txt. --parts 3
+```
