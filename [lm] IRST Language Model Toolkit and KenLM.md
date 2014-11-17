@@ -48,4 +48,29 @@ doc.txt
 /usr/local/irstlm/bin/merge-sublm.pl --size 3 --sublm lm -lm iarpa_lm.gz
 
 * 개별 process가 생성한 lm들을 한 server에 모으고, 병합한다.
+* gunzip으로 iarpa_lm.gz을 풀면 아래와 같이 ARPA 포맷이다.(사이즈는 3~4배 커짐)
+
+iARPA
+
+\data\
+ngram 1= 2175543
+ngram 2= 7844101
+ngram 3= 10286822
+
+\1-grams:
+-6.965161 평화로추돌사고 -0.301030
+-6.965161 근교호텔 -0.301030
+...
+
+```
+  - transform arpa format to irstlm format
+```
+/usr/local/irstlm/bin/compile-lm iarpa_lm.gz irstlm.lm
+
+* ARPA는 일반적인 ngram 데이터 포맷이므로, 다른 toolkit에서 사용 가능하다.
+* IRST LM에서 사용하는 형태로 변환
+```
+  - quantize LM
+```
+/usr/local/irstlm/bin/quantize iarpa_lm.gz iarpa_qlm
 ```
