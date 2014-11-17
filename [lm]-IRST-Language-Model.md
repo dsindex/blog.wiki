@@ -1,0 +1,4 @@
+- urls
+  - source : http://sourceforge.net/projects/irstlm/
+  - paper : file:///Users/Nandaro/Downloads/interspeech08-federico.pdf
+  - presentation : http://lium3.univ-lemans.fr/mtmarathon2010/lectures/04-irstlm.pdf
