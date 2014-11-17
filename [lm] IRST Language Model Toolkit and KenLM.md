@@ -44,7 +44,7 @@ doc.txt
 * 개별 process에 job을 할당시킨다.
 ```
   - merge single LMs
-```bash
+```
 /usr/local/irstlm/bin/merge-sublm.pl --size 3 --sublm lm -lm iarpa_lm.gz
 
 * 개별 process가 생성한 lm들을 한 server에 모으고, 병합한다.
