@@ -16,19 +16,19 @@ doc.txt
 * hdfs를 사용하면 여러 서버에서 접근이 용이해진다.
 ```
   - make dictionary
-```
+```bash
 /usr/local/irstlm/bin/dict -InputFile=../doc.txt -OutputFile=dict -Freq=yes -sort=no
 
 * 최초 dictionary는 master server에서 생성
 ```
   - split dictionary
-```
+```bash
 /usr/local/irstlm/bin/split-dict.pl --input dict --output dict. --parts 3
 
 * 사용 가능한 process(or server)의 수만큼 사전을 쪼갠다.
 ```
   - generate ngram (distributable)
-```
+```bash
 /usr/local/irstlm/bin/ngt -InputFile=../doc.txt -FilterDict=dict.000 -NgramSize=3 -OutputFile=ngram.000 -OutputGoogleFormat=yes
 /usr/local/irstlm/bin/ngt -InputFile=../doc.txt -FilterDict=dict.001 -NgramSize=3 -OutputFile=ngram.001 -OutputGoogleFormat=yes
 /usr/local/irstlm/bin/ngt -InputFile=../doc.txt -FilterDict=dict.002 -NgramSize=3 -OutputFile=ngram.002 -OutputGoogleFormat=yes
@@ -36,7 +36,7 @@ doc.txt
 * 개별 process에 job을 할당시킨다.
 ```
   - estimate single LMs (distributable)
-```
+```bash
 /usr/local/irstlm/bin/build-sublm.pl --size 3 --ngrams ngram.000 --sublm lm.000
 /usr/local/irstlm/bin/build-sublm.pl --size 3 --ngrams ngram.001 --sublm lm.001
 /usr/local/irstlm/bin/build-sublm.pl --size 3 --ngrams ngram.002 --sublm lm.002
@@ -44,7 +44,7 @@ doc.txt
 * 개별 process에 job을 할당시킨다.
 ```
   - merge single LMs
-```
+```bash
 /usr/local/irstlm/bin/merge-sublm.pl --size 3 --sublm lm -lm iarpa_lm.gz
 
 * 개별 process가 생성한 lm들을 한 server에 모으고, 병합한다.
@@ -64,14 +64,14 @@ ngram 3= 10286822
 
 ```
   - transform arpa format to irstlm format
-```
+```bash
 /usr/local/irstlm/bin/compile-lm iarpa_lm.gz irstlm.lm
 
 * ARPA는 일반적인 ngram 데이터 포맷이므로, 다른 toolkit에서 사용 가능하다.
 * IRST LM에서 사용하는 형태로 변환
 ```
   - quantize LM
-```
+```bash
 /usr/local/irstlm/bin/quantize-lm iarpa_lm.gz iarpa_qlm
 
 * iarpa_qlm은 ARPA 포맷인데, 사이즈가 대폭줄어든 형태
