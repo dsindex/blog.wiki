@@ -76,7 +76,8 @@ ngram 3= 10286822
 ```bash
 /usr/local/irstlm/bin/quantize-lm iarpa_lm.gz qarpa_lm
 
-* iarpa_qlm은 ARPA 포맷인데, 사이즈가 대폭줄어든 형태
+* qarpa_lm은 ARPA 포맷인데, 사이즈가 대폭줄어든 형태
+* kenlm 등에서 사용할때, quantized lm을 쓰도록 하자.
 ```
   - bash script
 ```bash
