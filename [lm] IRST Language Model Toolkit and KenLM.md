@@ -50,7 +50,7 @@ doc.txt
 /usr/local/irstlm/bin/merge-sublm.pl --size 3 --sublm lm -lm iarpa_lm.gz
 
 * 개별 process가 생성한 lm들을 한 server에 모으고, 병합한다.
-* gunzip으로 iarpa_lm.gz을 풀면 아래와 같이 ARPA 포맷이다.(사이즈는 3~4배 커짐)
+* gunzip으로 iarpa_lm.gz을 풀면 아래와 같이 iARPA 포맷이다.(사이즈는 3~4배 커짐)
 
 iARPA
 
@@ -67,17 +67,15 @@ ngram 3= 10286822
 ```
   - transform arpa format to irstlm format
 ```bash
+# IRST LM에서 사용하는 형태로 변환
 /usr/local/irstlm/bin/compile-lm iarpa_lm.gz irstlm.lm
 
-* ARPA는 일반적인 ngram 데이터 포맷이므로, 다른 toolkit에서 사용 가능하다.
-* IRST LM에서 사용하는 형태로 변환
+# KenLM에서 사용하는 형태로 변환
+/usr/local/irstlm/bin/compile-lm --text=yes iarpa_lm iarpa_lm.arpa
 ```
   - quantize LM
 ```bash
 /usr/local/irstlm/bin/quantize-lm iarpa_lm.gz qarpa_lm
-
-* qarpa_lm은 ARPA 포맷인데, 사이즈가 대폭줄어든 형태
-* kenlm 등에서 사용할때, quantized lm을 쓰도록 하자.
 ```
   - bash script
 ```bash
@@ -98,8 +96,9 @@ DOC=../doc.txt
 DICT=${CDIR}/dict
 NGRAM=${CDIR}/ngram
 LM=${CDIR}/lm
-ARPA=${CDIR}/iarpa_lm.gz
-QARPA=${CDIR}/qarpa_lm
+iARPA=${CDIR}/iarpa_lm.gz
+qARPA=${CDIR}/qarpa_lm
+ARPA=${CDIR}/arpa_lm
 SPLIT=3
 NGRAM_SIZE=3
 
@@ -119,16 +118,20 @@ do
     ${IRSTLM}/build-sublm.pl --size ${NGRAM_SIZE} --ngrams ${subngram} --sublm ${LM}.${extension}
 done
 
-${IRSTLM}/merge-sublm.pl --size ${SPLIT} --sublm ${LM} -lm ${ARPA}
-${IRSTLM}/quantize-lm ${ARPA} ${QARPA}
+${IRSTLM}/merge-sublm.pl --size ${SPLIT} --sublm ${LM} -lm ${iARPA}
+
+# optional
+${IRSTLM}/quantize-lm ${iARPA} ${qARPA}
+
+gunzip ${iARPA}
+${IRSTLM}/compile-lm --text=yes ${iARPA} ${ARPA}
 
 ```
 
 ### search language model with KenLM
-
   - build binary
 ```bash
 KENLM=../package/kenlm/bin
 
-${KENLM}/build_binary -s -w mmap ../irstlm/qarpa_lm qarpa_lm.mmap
+${KENLM}/build_binary -s -i -w mmap ../irstlm/arpa_lm arpa_lm.mmap
 ```
