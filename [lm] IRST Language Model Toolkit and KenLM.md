@@ -136,7 +136,7 @@ ${IRSTLM}/compile-lm --text=yes ${iARPA} ${ARPA}
 # IRST LM에서 생성된 ARPA 파일을 가지고 빌드한다.
 
 KENLM=../package/kenlm/bin
-${KENLM}/build_binary -s -i -w mmap ../irstlm/arpa_lm arpa_lm.mmap
+${KENLM}/build_binary -s -i -w mmap arpa_lm arpa_lm.mmap
 ```
   - query
 ```bash
