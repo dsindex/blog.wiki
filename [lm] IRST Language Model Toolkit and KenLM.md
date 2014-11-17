@@ -76,3 +76,43 @@ ngram 3= 10286822
 
 * iarpa_qlm은 ARPA 포맷인데, 사이즈가 대폭줄어든 형태
 ```
+  - bash script
+```bash
+#!/bin/bash
+
+set -o errexit
+
+export LC_ALL=ko_KR.UTF-8
+export LANG=ko_KR.UTF-8
+
+# directory
+## current dir of this script
+CDIR=$(readlink -f $(dirname $(readlink -f ${BASH_SOURCE[0]})))
+PDIR=$(readlink -f $(dirname $(readlink -f ${BASH_SOURCE[0]}))/..)
+
+IRSTLM=/usr/local/irstlm/bin
+DOC=../doc.txt
+DICT=${CDIR}/dict
+NGRAM=${CDIR}/ngram
+LM=${CDIR}/lm
+SPLIT=3
+NGRAM_SIZE=3
+
+${IRSTLM}/dict -InputFile=${DOC} -OutputFile=${DICT} -Freq=yes -sort=no
+${IRSTLM}/split-dict.pl --input ${DICT} --output ${DICT}. --parts ${SPLIT}
+for subdict in `ls ${DICT}.*`
+do
+    filename=$(basename "$subdict")
+    extension="${filename##*.}"
+    ${IRSTLM}/ngt -InputFile=${DOC} -FilterDict=${filename} -NgramSize=${NGRAM_SIZE} -OutputFile=${NGRAM}.${extension} -OutputGoogleFormat=yes
+done
+
+for subngram in `ls ${NGRAM}.*`
+do
+    filename=$(basename "$subngram")
+    extension="${filename##*.}"
+    ${IRSTLM}/build-sublm.pl --size ${NGRAM_SIZE} --ngrams ${subngram} --sublm ${LM}.${extension}
+done
+
+
+```
