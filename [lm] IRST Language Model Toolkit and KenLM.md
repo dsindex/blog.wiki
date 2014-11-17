@@ -14,6 +14,8 @@
 doc.txt
 
 * hdfs를 사용하면 여러 서버에서 접근이 용이해진다.
+* corpus를 전처리해서, 불필요한 토큰은 삭제하거나 태그로 치환하면 사이즈를 줄일 수 있다.
+  ** application에 따라 다르게 처리
 ```
   - make dictionary
 ```bash
