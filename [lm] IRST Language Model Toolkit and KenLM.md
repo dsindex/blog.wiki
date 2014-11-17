@@ -72,5 +72,7 @@ ngram 3= 10286822
 ```
   - quantize LM
 ```
-/usr/local/irstlm/bin/quantize iarpa_lm.gz iarpa_qlm
+/usr/local/irstlm/bin/quantize-lm iarpa_lm.gz iarpa_qlm
+
+* iarpa_qlm은 ARPA 포맷인데, 사이즈가 대폭줄어든 형태
 ```
