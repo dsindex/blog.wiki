@@ -7,6 +7,8 @@
     - [site](https://kheafield.com/code/kenlm/)
     - [source](https://github.com/kpu/kenlm)
     - [paper](http://www.kheafield.com/professional/avenue/kenlm.pdf)
+  - [Other LMs, p232~](http://www.statmt.org/moses/manual/manual.pdf)
+    - RandLM 등의 사용법을 볼 수 있음
 
 ### build language model with IRSTLM
   - prepare corpus
