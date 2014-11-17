@@ -74,7 +74,7 @@ ngram 3= 10286822
 ```
   - quantize LM
 ```bash
-/usr/local/irstlm/bin/quantize-lm iarpa_lm.gz iarpa_qlm
+/usr/local/irstlm/bin/quantize-lm iarpa_lm.gz qarpa_lm
 
 * iarpa_qlm은 ARPA 포맷인데, 사이즈가 대폭줄어든 형태
 ```
@@ -97,6 +97,8 @@ DOC=../doc.txt
 DICT=${CDIR}/dict
 NGRAM=${CDIR}/ngram
 LM=${CDIR}/lm
+ARPA=${CDIR}/iarpa_lm.gz
+QARPA=${CDIR}/qarpa_lm
 SPLIT=3
 NGRAM_SIZE=3
 
@@ -116,5 +118,7 @@ do
     ${IRSTLM}/build-sublm.pl --size ${NGRAM_SIZE} --ngrams ${subngram} --sublm ${LM}.${extension}
 done
 
+${IRSTLM}/merge-sublm.pl --size ${SPLIT} --sublm ${LM} -lm ${ARPA}
+${IRSTLM}/quantize-lm ${ARPA} ${QARPA}
 
 ```
