@@ -6,6 +6,12 @@
   - [python binding](https://github.com/dw/py-lmdb/)
   - [python binding documentation](http://lmdb.readthedocs.org/en/release/)
 
+### Motivation
+  - 현재까지 테스트해본 Berkeley DB, LevelDB 등은 random search의 경우 disk i/o가 bottle neck
+  - random search 속도를 높이려면 데이터가 전부 메모리에 올라가는 것이 best
+  - 불가능하다면, memory map을 사용하는 라이브러리가 있는지 찾아보자. 
+  - 이런 과정에서 발견한 것이 LMDB 
+
 ### Test
   - make db
     - 입력파일의 사이즈가 15G이므로 map_size를 아주 크게 잡아야한다.
