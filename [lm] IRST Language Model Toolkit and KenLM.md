@@ -158,3 +158,35 @@ DEBUG_LEVEL:1 dictionary size overflows code range 16777214
 
 ### build language model with Hadoop
   - [bigfatlm](https://github.com/jhclark/bigfatlm)
+  - hadoop version에 따라 아래와 같이 수정 필요
+```bash
+function hrm {
+    file=$1
+    if [ $haveHadoop ]; then
+        set +e
+        if hadoop fs -test -e $file; then
+            hadoop fs -rm -r -skipTrash $file
+        fi
+    fi
+    rm -rf $file
+}
+
+function hmkdir {
+    dir=$1
+    mkdir -p $dir
+    if [ $haveHadoop ]; then
+        if ! hadoop fs -test -d $dir; then
+            hadoop fs -mkdir $dir
+        fi
+    fi
+}
+```
+  - ant로 빌드하는데 아래와 같은 메시지가 나오면서 실패
+```
+....
+[get] Error getting http://repo1.maven.org/maven2/org/apache/ivy/ivy/2.1.0/ivy-2.1.0.jar to /data4/hanadmin/develop/package/bigfatlm/ivy/ivy.jar
+
+BUILD FAILED
+..../package/bigfatlm/build.xml:21: java.net.ConnectException: Connection timed out
+```
+  - 관리된지 오래된 git이라서 문제가 있다. 따라서, large scale LM을 빌드하려면 직접 구현하도록 하자.
