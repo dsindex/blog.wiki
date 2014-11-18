@@ -1,10 +1,12 @@
 ### [Berkeley DB](https://github.com/dsindex/blog/wiki/%5Bpython%5D-Berkeley-DB)에 이어서 LevelDB 테스트
 
-### LevelDB
+### references
   - https://github.com/dsindex/leveldb
   - http://htmlpreview.github.io/?https://github.com/google/leveldb/blob/master/doc/index.html
   - https://www.igvita.com/2012/02/06/sstable-and-log-structured-storage-leveldb/
   - https://code.google.com/p/py-leveldb/
+
+### test
   - make db
     - 시간 : 12412s, write speed = 47831 line / sec
     - db files
