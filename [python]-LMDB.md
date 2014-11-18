@@ -59,4 +59,4 @@
     ```
     sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
     ``` 
-    - 시간 : 
+    - 시간 : 174s = 574 line / sec
