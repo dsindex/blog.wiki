@@ -60,3 +60,11 @@
     sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
     ``` 
     - 시간 : 174s = 574 line / sec
+  - 위에서 언급한것처럼 'mdb.c'의 'MAP_SHARED' 플래그를 수정해서 컴파일한 상태에서 테스트
+    - python wrapper의 경우는 pip이 아니라 소스를 직접 받아서 수정해야함
+    - make db : 차이없음
+    - search db
+      - 시간 : 
+      - 메모리 사용량
+      ```
+      ```
