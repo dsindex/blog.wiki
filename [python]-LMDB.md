@@ -7,3 +7,8 @@
   - [python binding documentation](http://lmdb.readthedocs.org/en/release/)
 
 ### Test
+  - make db
+    - 시간 : 
+    - db files
+  - search db
+    - 시간 : 
