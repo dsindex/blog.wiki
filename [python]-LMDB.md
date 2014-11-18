@@ -5,6 +5,7 @@
   - [source](https://gitorious.org/mdb/mdb/source/9a8eb95674c7b500cfe5f44d03493ff76c9fc0c1:)
   - [python binding](https://github.com/dw/py-lmdb/)
   - [python binding documentation](http://lmdb.readthedocs.org/en/release/)
+  - [append only btree](http://www.bzero.se/ldapd/btree.html)
 
 ### Motivation
   - 현재까지 테스트해본 Berkeley DB, LevelDB 등은 random search의 경우 disk i/o가 bottle neck
