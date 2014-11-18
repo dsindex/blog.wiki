@@ -41,6 +41,7 @@
        
       mmap은 'MAP_PRIVATE | MAP_POPULATE' 옵션이 아닌 이상 'read-ahead'를 지원하지 않는다. 
       그런데 소스가 저렇게 되어 있으므로, 소스를 수정하지 않는 이상 힘들다.
+      참고 : http://techoverflow.net/blog/2013/08/21/a-simple-mmap-readonly-example/
       ```
       - 수정없이
         - 입력파일은 bigram 데이터이고 빈도수를 가지고 있다. 이 빈도수가 클수록 앞으로 들어올 확률이 높다는 의미. 따라서, 프로세스를 띄운 상태에서 적당한 빈도수 이상의 bigram을 query로 날려서, 강제로 memory에 적재시키는 방법도 유용하다. 
