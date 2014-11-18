@@ -18,5 +18,7 @@
     - map_size = 24*(1024**3) = 24G
     - 시간 : 
     - db files
+    ```
+    ```
   - search db
     - 시간 : 
