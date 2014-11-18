@@ -1,4 +1,4 @@
-### [LevelDB](https://github.com/dsindex/blog/wiki/%5Bpython%5D-LevelDB)에 이어서
+### [LevelDB](https://github.com/dsindex/blog/wiki/%5Bpython%5D-LevelDB)에 이어서 LMDB 테스트
 
 ### reference
   - [site](http://symas.com/mdb/)
