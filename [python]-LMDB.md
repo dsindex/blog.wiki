@@ -25,5 +25,8 @@
     ```
     20G 2014-11-18 15:49 meta.db
     ```
-  - search db
-    - 시간 : 
+  - search db(random)
+    - 시간 : 154s = 649 line / sec
+    - 역시 Berkeley DB, LevelDB와 마찬가지로 cache를 지운 상태에서는 느리다. 
+    - 하지만, LMDB는 mmap을 사용하므로 대용량 처리를 할때 매우 효과적인다. 물론, 메모리사이즈가 24G까지 올라갈수 있음. 이때 maximum performance
+    - Environment() 혹은 open_db() 타임에 전체 db를 memory에 적재하는 것은 구조상 불가능하다. 만약 이런 needs가 있다면 어떻게 할것인가? 
