@@ -8,6 +8,8 @@
 
 ### Test
   - make db
+    - 입력파일의 사이즈가 15G이므로 map_size를 아주 크게 잡아야한다.
+    - map_size = 24*(1024**3) = 24G
     - 시간 : 
     - db files
   - search db
