@@ -49,4 +49,14 @@
 
 ### Test in c
   - make db
+    - 시간 : 648s = 916170 line / sec
+    - db files
+    ```
+    21G 2014-11-18 23:08 meta_c.db
+    ```
   - search db(random)
+    - os cache 삭제
+    ```
+    sudo sh -c "sync; echo 3 > /proc/sys/vm/drop_caches"
+    ``` 
+    - 시간 : 
