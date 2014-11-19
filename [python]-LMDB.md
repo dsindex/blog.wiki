@@ -3,18 +3,31 @@
 ### References
   - [site](http://symas.com/mdb/)
   - [source](https://gitorious.org/mdb/mdb/source/9a8eb95674c7b500cfe5f44d03493ff76c9fc0c1:)
-    - download & install
+    - install
     ```
     git clone https://gitorious.org/mdb/mdb.git
     cd mdb; make; sudo make install
     ```
   - [python binding](https://github.com/dw/py-lmdb/)
-    - 'pip'으로 설치하면 default lmdb source가 binding된다. 만약, 다른 버전을 설치하려면 
+    - install
+    ```
+    pip install lmdb
+    혹은
+    git clone https://github.com/dw/py-lmdb.git
+    cd py-lmdb; python2.7 setup.py install
+    ```
+    - 'pip'으로 설치하거나 git으로 받아서 setup하면 lib 디렉토리 밑에 있는 default source가 binding된다. 만약, 다른 버전을 설치하려면 아래와 같이 처리
     ```
     For convenience, a supported version of LMDB is bundled with the binding 
     and built statically by default. If your system distribution includes LMDB,
     set the LMDB_FORCE_SYSTEM environment variable, and optionally LMDB_INCLUDEDIR 
     and LMDB_LIBDIR prior to invoking setup.py.
+    
+    즉, git으로 받은 소스에서
+    
+    su - 
+    export LMDB_FORCE_SYSTEM=1
+    python2.7 setup.py install
     ...
     
     ```
