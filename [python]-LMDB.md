@@ -14,7 +14,7 @@
     pip install lmdb
 
     setup하면 lib 디렉토리 밑에 있는 default source가 binding된다.
-    만약, 다른 버전을 설치하려면 아래와 같이 처리하라고 한다. 하지만, cffi 때문에 계속 실패한다. 
+    만약, 다른 버전을 설치하려면 아래와 같이 처리 
 
     export LMDB_FORCE_SYSTEM=1
     pip install lmdb
