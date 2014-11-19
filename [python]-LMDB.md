@@ -94,3 +94,9 @@
     24.0g 6.8g 6.8g D  7.6 14.3   0:04.30 search_lmdb
     ...
     ```
+
+### Code
+  - [make_lmdb.py](https://github.com/dsindex/blog/blob/master/make_lmdb.py)
+  - [search_lmdb.py](https://github.com/dsindex/blog/blob/master/search_lmdb.py)
+  - [make_lmdb.c](https://github.com/dsindex/blog/blob/master/make_lmdb.c)
+  - [search_lmdb.c](https://github.com/dsindex/blog/blob/master/search_lmdb.c)
