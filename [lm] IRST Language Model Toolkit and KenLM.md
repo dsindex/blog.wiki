@@ -1,4 +1,4 @@
-### references
+### References
   - IRST LM
     - [source](http://sourceforge.net/projects/irstlm/)
     - [paper](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&ved=0CC4QFjAC&url=https%3A%2F%2Fhermessvn.fbk.eu%2Fsvn%2Fhermes%2Fopen%2Ffederico%2Fpapers%2Finterspeech08-federico.pdf&ei=yU5pVPmfDMeUuATd6oDoAg&usg=AFQjCNEzJtJF-9rMuAOXDzZeD7LqQm2_Iw&sig2=qReGYX_JUvQBjpcE_yR1nw&bvm=bv.79142246,d.c2E&cad=rjt)
@@ -10,7 +10,7 @@
   - [Other LMs, p232~](http://www.statmt.org/moses/manual/manual.pdf)
     - RandLM 등의 사용법을 볼 수 있음
 
-### build language model with IRSTLM
+### Build language model with IRSTLM
   - prepare corpus
 ```
 doc.txt
@@ -79,58 +79,11 @@ ngram 3= 10286822
 ```bash
 /usr/local/irstlm/bin/quantize-lm iarpa_lm.gz qarpa_lm
 ```
-  - bash script
-```bash
-#!/bin/bash
 
-set -o errexit
+### Code
+  - [build_lm.sh](https://github.com/dsindex/blog/blob/master/build_lm.sh)
 
-export LC_ALL=ko_KR.UTF-8
-export LANG=ko_KR.UTF-8
-
-# directory
-## current dir of this script
-CDIR=$(readlink -f $(dirname $(readlink -f ${BASH_SOURCE[0]})))
-PDIR=$(readlink -f $(dirname $(readlink -f ${BASH_SOURCE[0]}))/..)
-
-IRSTLM=/usr/local/irstlm/bin
-DOC=../doc.txt
-DICT=${CDIR}/dict
-NGRAM=${CDIR}/ngram
-LM=${CDIR}/lm
-iARPA=${CDIR}/iarpa_lm.gz
-qARPA=${CDIR}/qarpa_lm
-ARPA=${CDIR}/arpa_lm
-SPLIT=3
-NGRAM_SIZE=3
-
-${IRSTLM}/dict -InputFile=${DOC} -OutputFile=${DICT} -Freq=yes -sort=no
-${IRSTLM}/split-dict.pl --input ${DICT} --output ${DICT}. --parts ${SPLIT}
-for subdict in `ls ${DICT}.*`
-do
-    filename=$(basename "$subdict")
-    extension="${filename##*.}"
-    ${IRSTLM}/ngt -InputFile=${DOC} -FilterDict=${filename} -NgramSize=${NGRAM_SIZE} -OutputFile=${NGRAM}.${extension} -OutputGoogleFormat=yes
-done
-
-for subngram in `ls ${NGRAM}.*`
-do
-    filename=$(basename "$subngram")
-    extension="${filename##*.}"
-    ${IRSTLM}/build-sublm.pl --size ${NGRAM_SIZE} --ngrams ${subngram} --sublm ${LM}.${extension}
-done
-
-${IRSTLM}/merge-sublm.pl --size ${SPLIT} --sublm ${LM} -lm ${iARPA}
-
-# optional
-${IRSTLM}/quantize-lm ${iARPA} ${qARPA}
-
-gunzip ${iARPA}
-${IRSTLM}/compile-lm --text=yes ${iARPA} ${ARPA}
-
-```
-
-### search language model with KenLM 
+### Search language model with KenLM 
   - build binary
 ```bash
 # IRST LM에서 생성된 ARPA 파일을 가지고 빌드한다.
@@ -148,7 +101,7 @@ ${KENLM}/query -s arpa_lm.mmap
 ....
 ```
 
-### weakness of IRSTLM
+### Weakness of IRSTLM
   - 15G 정도 news corpus를 가지고 학습하는 경우, 아래와 같은 에러가 난다
 ```
 DEBUG_LEVEL:1 dictionary size overflows code range 16777214
@@ -156,7 +109,7 @@ DEBUG_LEVEL:1 dictionary size overflows code range 16777214
   - [language models](http://www.umiacs.umd.edu/~jbg/teaching/INFM_718_2011/lecture_6.pdf)에서 map-reduce를 사용(with stupid back-off)하는 방법이 설명되어 있는데, 데이터의 규모가 커지면 복잡한 방법보다는 심플한 방법이 더 효율적이라는 결론
   - 따라서, 대용량 corpus로부터 LM을 학습할때는 MR을 이용한 직접 구현을 추천
 
-### build language model with Hadoop
+### Build language model with Hadoop
   - [bigfatlm](https://github.com/jhclark/bigfatlm)
   - hadoop version에 따라 아래와 같이 수정 필요
 ```bash
