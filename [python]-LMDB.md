@@ -14,7 +14,7 @@
     pip install lmdb
 
     setup하면 lib 디렉토리 밑에 있는 default source가 binding된다.
-    만약, 다른 버전을 설치하려면 아래와 같이 처리
+    만약, 다른 버전을 설치하려면 아래와 같이 처리하라고 한다. 하지만, cffi 때문에 계속 실패한다. 
 
     export LMDB_FORCE_SYSTEM=1
     pip install lmdb
@@ -77,7 +77,7 @@
     - 시간 : 174s = 574 line / sec
   - 위에서 언급한것처럼 'mdb.c'의 'MAP_SHARED' 플래그를 수정해서 컴파일한 상태에서 테스트
     - make db : 차이없음
-    - search db
+    - search db(random)
       - 시간 : 1s = 100000 line / sec
       - 로딩 시간 : 10m
       - 메모리 사용량
@@ -85,3 +85,14 @@
       21 giga
       ```
   - 시스템 memory가 충분하다면, 'mdb.c'를 수정해서 위와 같은 방법으로 사용하는 것도 좋을 것 같다. 로딩시간이 10분 정도라서 느리긴 하지만, 일단 한번 메모리에 로딩되면 LM을 사용하는 모듈 performance도 크게 향상될수 있기 때문이다. 자주 업데이트되는 자원도 아니고~ 
+
+### Test in python again
+  - 앞서 mdb.c를 수정한 버전을 python에서도 사용하고 싶은데, pip으로 설치해서 system에 설치된 lmdb를 참조하게 하는 것이 잘 안된다. 
+  - 편법을 소개하면
+  ```
+  1. lmdb-0.84.tar.gz (https://pypi.python.org/pypi/lmdb) 다운로드
+  2. lib/mdb.c 수정
+  3. python2.7 setup.py install
+  ```
+  - make db
+  - search db(random)
