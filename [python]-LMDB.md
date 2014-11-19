@@ -12,7 +12,9 @@
     - install
     ```
     pip install lmdb
+
     혹은
+
     git clone https://github.com/dw/py-lmdb.git
     cd py-lmdb; python2.7 setup.py install
     ```
