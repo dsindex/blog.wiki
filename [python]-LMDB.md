@@ -6,7 +6,10 @@
   - [python binding](https://github.com/dw/py-lmdb/)
     - 'pip'으로 설치하면 default lmdb source가 binding된다. 만약, 다른 버전을 설치하려면 
     ```
-    For convenience, a supported version of LMDB is bundled with the binding and built statically by default. If your system distribution includes LMDB, set the LMDB_FORCE_SYSTEM environment variable, and optionally LMDB_INCLUDEDIR and LMDB_LIBDIR prior to invoking setup.py.
+    For convenience, a supported version of LMDB is bundled with the binding 
+    and built statically by default. If your system distribution includes LMDB,
+    set the LMDB_FORCE_SYSTEM environment variable, and optionally LMDB_INCLUDEDIR 
+    and LMDB_LIBDIR prior to invoking setup.py.
     ```
   - [python binding documentation](http://lmdb.readthedocs.org/en/release/)
   - [append only btree](http://www.bzero.se/ldapd/btree.html)
@@ -65,7 +68,6 @@
     ``` 
     - 시간 : 174s = 574 line / sec
   - 위에서 언급한것처럼 'mdb.c'의 'MAP_SHARED' 플래그를 수정해서 컴파일한 상태에서 테스트
-    - python wrapper의 경우는 pip이 아니라 소스를 직접 받아서 수정해야함
     - make db : 차이없음
     - search db
       - 시간 : 1s = 100000 line / sec
