@@ -81,6 +81,7 @@ ngram 3= 10286822
 ```
 
 ### Code
+  - [env.sh](https://github.com/dsindex/blog/blob/master/env.sh)
   - [build_lm.sh](https://github.com/dsindex/blog/blob/master/build_lm.sh)
 
 ### Search language model with KenLM 
