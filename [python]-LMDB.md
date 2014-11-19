@@ -85,14 +85,3 @@
       21 giga
       ```
   - 시스템 memory가 충분하다면, 'mdb.c'를 수정해서 위와 같은 방법으로 사용하는 것도 좋을 것 같다. 로딩시간이 10분 정도라서 느리긴 하지만, 일단 한번 메모리에 로딩되면 LM을 사용하는 모듈 performance도 크게 향상될수 있기 때문이다. 자주 업데이트되는 자원도 아니고~ 
-
-### Test in python again
-  - 앞서 mdb.c를 수정한 버전을 python에서도 사용하고 싶은데, pip으로 설치해서 system에 설치된 lmdb를 참조하게 하는 것이 잘 안된다. 
-  - 편법을 소개하면
-  ```
-  1. lmdb-0.84.tar.gz (https://pypi.python.org/pypi/lmdb) 다운로드
-  2. lib/mdb.c 수정
-  3. python2.7 setup.py install
-  ```
-  - make db
-  - search db(random)
