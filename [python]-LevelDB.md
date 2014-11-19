@@ -31,3 +31,7 @@
       단, db를 열고 LOCK 파일을 삭제하기전에 다른 process가 접근하는 경우만 제어하면된다. 
       ```
       - tornado server에서 multi process를 실행시키는 경우는 Application의 <code>__init__(self)</code> 에서 해당 코드를 추가하면 된다. 약간의 sleep(1) 명령으로 delay를 주면 될듯. 
+
+### Code
+  - [make_leveldb.py](https://github.com/dsindex/blog/blob/master/make_leveldb.py)
+  - [search_leveldb.py](https://github.com/dsindex/blog/blob/master/search_leveldb.py)
