@@ -13,25 +13,11 @@
     ```
     pip install lmdb
 
-    혹은
+    setup하면 lib 디렉토리 밑에 있는 default source가 binding된다.
+    만약, 다른 버전을 설치하려면 아래와 같이 처리
 
-    git clone https://github.com/dw/py-lmdb.git
-    cd py-lmdb; python2.7 setup.py install
-    ```
-    - 'pip'으로 설치하거나 git으로 받아서 setup하면 lib 디렉토리 밑에 있는 default source가 binding된다. 만약, 다른 버전을 설치하려면 아래와 같이 처리
-    ```
-    For convenience, a supported version of LMDB is bundled with the binding 
-    and built statically by default. If your system distribution includes LMDB,
-    set the LMDB_FORCE_SYSTEM environment variable, and optionally LMDB_INCLUDEDIR 
-    and LMDB_LIBDIR prior to invoking setup.py.
-    
-    즉, git으로 받은 소스에서
-    
-    su - 
     export LMDB_FORCE_SYSTEM=1
-    python2.7 setup.py install
-    ...
-    
+    pip install lmdb
     ```
   - [python binding documentation](http://lmdb.readthedocs.org/en/release/)
   - [append only btree](http://www.bzero.se/ldapd/btree.html)
