@@ -36,6 +36,21 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     
 4. Gensim
   - how to install
+    - install python2.7 (for example)
+    ```
+    wget --no-check-certificate http://www.python.org/ftp/python/2.7.3/Python-2.7.3.tar.bz2
+    tar xf Python-2.7.3.tar.bz2
+    cd Python-2.7.3
+    ./configure --prefix=/usr/local
+    make && make altinstall
+    wget --no-check-certificate http://pypi.python.org/packages/2.7/s/setuptools/setuptools-0.6c11-py2.7.egg#md5=fe1f997bc722265116870bc7919059ea
+    chmod +x setuptools-0.6c11-py2.7.egg
+    ./setuptools-0.6c11-py2.7.egg --prefix=/usr/local
+    wget --no-check-certificate https://pypi.python.org/packages/source/p/pip/pip-1.3.1.tar.gz
+    tar xfz pip-1.3.1.tar.gz
+    cd pip-1.3.1
+    python2.7 setup.py install    
+    ```
     - [install blas,atlas,lapack] (https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
     - install numpy,scipy
     ```
