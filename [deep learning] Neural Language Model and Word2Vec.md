@@ -39,4 +39,6 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     - document(raw corpus) to corpus(market matrix format)
   - [transform](https://github.com/dsindex/blog/blob/master/transform.py)
     - corpus to tfidf, lsi, lda model
+  - [similarity](https://github.com/dsindex/blog/blob/master/similarity.py)
+    - compute similarity matrix and query to get similarity
 
