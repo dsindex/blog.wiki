@@ -36,14 +36,14 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     
 4. Gensim
   - how to install
-    - [install gensim](http://radimrehurek.com/gensim/install.html)
+    - [install blas,atlas,lapack] (https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
+    - install numpy,scipy
     ```
-    * remember this *
     yum install numpy
-    pip install numpy 
+    pip install numpy
     pip install scipy
     ```
-    - [install blas,atlas,lapack] (https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
+    - [install gensim](http://radimrehurek.com/gensim/install.html)
   - [document to corpus](https://github.com/dsindex/blog/blob/master/document_to_corpus.py)
     - document(raw corpus) to corpus(market matrix format)
   - [transform](https://github.com/dsindex/blog/blob/master/transform.py)
