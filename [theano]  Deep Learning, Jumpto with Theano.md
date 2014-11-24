@@ -29,12 +29,9 @@
 
 ```
 yum install blas-3.2.1-4.el6.x86_64  atlas-3.8.4-2.el6.x86_64 lapack-3.2.1-4.el6.x86_64  
+yum install blas-devel-3.2.1-4.el6.x86_64.rpm atlas-devel-3.8.4-2.el6.x86_64.rpm lapack-devel-3.2.1-4.el6.x86_64.rpm
 
-yum으로 안받아지는 경우 직접 설치 : blas-devel, atlas-devel, lapack-devel
- 
-atlas-devel-3.8.4-2.el6.x86_64.rpm  
-blas-devel-3.2.1-4.el6.x86_64.rpm 
-lapack-devel-3.2.1-4.el6.x86_64.rpm
+yum으로 안받아지는 경우 직접 설치
 ```
 
 * install nose
