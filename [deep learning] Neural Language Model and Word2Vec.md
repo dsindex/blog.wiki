@@ -34,4 +34,7 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     - [paragraph in c](https://github.com/zseymour/phrase2vec)
     - [paragraph vector in python](http://radimrehurek.com/gensim/models/doc2vec.html)
     
+4. Gensim
+  - [document to corpus](https://github.com/dsindex/blog/blob/master/document_to_corpus.py)
+  - [transform](https://github.com/dsindex/blog/blob/master/transform.py)
 
