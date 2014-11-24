@@ -36,5 +36,7 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     
 4. Gensim
   - [document to corpus](https://github.com/dsindex/blog/blob/master/document_to_corpus.py)
+    - document(raw corpus) to corpus(market matrix format)
   - [transform](https://github.com/dsindex/blog/blob/master/transform.py)
+    - corpus to tfidf, lsi, lda model
 
