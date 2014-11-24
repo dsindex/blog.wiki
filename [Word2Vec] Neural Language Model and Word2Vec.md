@@ -35,6 +35,7 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     - [paragraph vector in python](http://radimrehurek.com/gensim/models/doc2vec.html)
     
 4. Gensim
+  - [how to install BLAS and etc](https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
   - [document to corpus](https://github.com/dsindex/blog/blob/master/document_to_corpus.py)
     - document(raw corpus) to corpus(market matrix format)
   - [transform](https://github.com/dsindex/blog/blob/master/transform.py)
