@@ -39,7 +39,7 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     - [install gensim](http://radimrehurek.com/gensim/install.html)
     ```
     * remember this *
-    yum install numpy scipy
+    yum install numpy
     pip install numpy 
     pip install scipy
     ```
