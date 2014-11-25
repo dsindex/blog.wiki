@@ -59,10 +59,9 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     pip install scipy
     ```
     - [install gensim](http://radimrehurek.com/gensim/install.html)
-  - [document to corpus](https://github.com/dsindex/blog/blob/master/document_to_corpus.py)
-    - document(raw corpus) to corpus(market matrix format)
-  - [transform](https://github.com/dsindex/blog/blob/master/transform.py)
-    - corpus to tfidf, lsi, lda model
-  - [similarity](https://github.com/dsindex/blog/blob/master/similarity.py)
-    - compute similarity matrix and query to get similarity
-
+  - test sources
+    - [document_to_corpus.py](https://github.com/dsindex/blog/blob/master/document_to_corpus.py)
+    - [transform.py](https://github.com/dsindex/blog/blob/master/transform.py)
+    - [similarity.py](https://github.com/dsindex/blog/blob/master/similarity.py)
+    - [dist_lsi.py](https://github.com/dsindex/blog/blob/master/dist_lsi.py)
+    - [dist_lda.py](https://github.com/dsindex/blog/blob/master/dist_lda.py)
