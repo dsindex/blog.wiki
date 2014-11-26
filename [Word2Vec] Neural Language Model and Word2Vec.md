@@ -60,6 +60,10 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     ```
     - [install gensim](http://radimrehurek.com/gensim/install.html)
       - [recent version included word2vec,doc2vec](https://github.com/piskvorky/gensim/)
+    - install cython
+    ```
+    pip instal cython
+    ```
   - test sources
     - [document_to_corpus.py](https://github.com/dsindex/blog/blob/master/document_to_corpus.py)
     - [transform.py](https://github.com/dsindex/blog/blob/master/transform.py)
