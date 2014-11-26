@@ -47,7 +47,7 @@
     - multi processing/threading 환경에서 아주 효과적이다.
     - Environment() 혹은 open_db() 타임에 전체 db를 memory에 적재하는 것은 구조상 불가능하다. 만약 이런 needs가 있다면 어떻게 할것인가?
       - c에서
-      ```
+      ```c
       mdb.c 파일을 열어보면 아래와 같이 되어 있다.
 
       env->me_map = mmap(addr, env->me_mapsize, prot, MAP_SHARED, env->me_fd, 0);
