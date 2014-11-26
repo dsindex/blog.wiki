@@ -57,6 +57,22 @@
       mmap은 'MAP_PRIVATE | MAP_POPULATE' 옵션이 아닌 이상 'read-ahead'를 지원하지 않는다. 
       그런데 소스가 저렇게 되어 있으므로, 소스를 수정하지 않는 이상 힘들다.
       참고 : http://techoverflow.net/blog/2013/08/21/a-simple-mmap-readonly-example/
+      따라서, mmap flags를 수정해서 한번에 메모리에 올리는 것도 가능하다. 
+
+      또다른 방법으로는 아래 링크에 설명된 것 처럼, mmap 영역 전체를 page 단위로 점프하면서 첫번째 바이트만
+      읽는 방법도 있음
+      http://stackoverflow.com/a/752269
+
+      void load_mmap(char *mmapPtr) {
+          // We'll load 10MB of data from mmap
+          int offset = 0;
+          for(int offset = 0; offset < 10 * 1024 * 1024; offset += 4 * 1024) {
+              char *p = mmapPtr + offset;
+              // deref pointer to force mmap load
+              char c = *p;
+          }
+      }
+      
       ```
       - 수정없이
         - 입력파일은 bigram 데이터이고 빈도수를 가지고 있다. 이 빈도수가 클수록 앞으로 들어올 확률이 높다는 의미. 따라서, 프로세스를 띄운 상태에서 적당한 빈도수 이상의 bigram을 query로 날려서, 강제로 memory에 적재시키는 방법도 유용하다. 
