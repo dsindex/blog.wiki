@@ -73,5 +73,6 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     - [build_word2vec.py](https://github.com/dsindex/blog/blob/master/build_word2vec.py)
     - [search_word2vec.py](https://github.com/dsindex/blog/blob/master/search_word2vec.py)
   - distributed word2vec
-    - see [DeepDist](https://github.com/dirkneumann/deepdist) using Spark and Gensim
-    - DeepDist implements data and model parallelism
+    - [DeepDist](https://github.com/dirkneumann/deepdist) using Spark and Gensim
+      - DeepDist implements data and model parallelism
+    - [word2vec in spark mllib](https://github.com/apache/spark/blob/master/examples/src/main/python/mllib/word2vec.py)
