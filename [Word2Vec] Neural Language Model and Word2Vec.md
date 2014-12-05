@@ -32,8 +32,9 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     - [word2vec in cuda](https://github.com/whatupbiatch/cuda-word2vec)
   - [paragraph vector](http://cs.stanford.edu/~quocle/paragraph_vector.pdf)
     - [paragraph in c](https://github.com/zseymour/phrase2vec)
-    - [paragraph vector in python](http://radimrehurek.com/gensim/models/doc2vec.html)
-    
+    - [doc2vec](http://radimrehurek.com/gensim/models/doc2vec.html)
+    - [sentence2vec](https://github.com/klb3713/sentence2vec)    
+
 4. Gensim
   - how to install
     - install python2.7 (for example)
