@@ -1,5 +1,5 @@
 - [word count example](https://github.com/dsindex/blog/blob/master/wordcount_spark.py)
-  - execute example
+  - execute
   ```
   spark-submit --master yarn-client --driver-memory 1g --executor-memory 2g --executor-cores 2 --num-executors 5 wordcount.py -f file_on_hdfs
   ```
