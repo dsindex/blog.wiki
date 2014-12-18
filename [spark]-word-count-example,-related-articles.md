@@ -7,7 +7,7 @@
     - ResourceManager 웹 UI -> nodes
       - ex) http://resource_manager_host:8088/cluster/nodes
     - Active Nodes : 21
-    - Nodes(Containers == 1) : 6
+    - Containers Running : 6
       - 1 for driver
       - 5 for executor
     - For each Node
