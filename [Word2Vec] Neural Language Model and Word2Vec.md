@@ -14,6 +14,7 @@
   - [Word Embedding](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
   - [A Neural Probabilistic Language Model](http://jmlr.org/papers/volume3/bengio03a/bengio03a.pdf)
     - [NPML toolkit](http://nlg.isi.edu/software/nplm/)
+      - [git](https://github.com/kpu/nplm)
   - [NEURAL NETWORK BASED LANGUAGE MODELS FOR HIGHLY INFLECTIVE
 LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2009_nnlm_4.pdf)
   - [Hierarchical Probabilistic Neural Network Language Model](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.9794&rep=rep1&type=pdf)
