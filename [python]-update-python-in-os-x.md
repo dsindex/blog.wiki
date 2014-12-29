@@ -1,0 +1,1 @@
+[see this article](http://wolfpaulus.com/jounal/mac/installing_python_osx/)
