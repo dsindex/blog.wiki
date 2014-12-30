@@ -44,13 +44,11 @@
   - 뭔가 이상하다. 어째서 버전이 다를까? 
   - 그래서 python 2.7.9 버전을 새롭게 설치해봤다. 설치 방법은 좀 까다롭긴 하지만 못할 정도는 아니다. 
     http://wolfpaulus.com/jounal/mac/installing_python_osx/
+    설치 방법에 따라 설치한 다음 최종적으로 아래와 같이 연결 복구
+    sudo ln -s /System/Library/Frameworks/Python.framework/Versions/2.7 /Library/Frameworks/Python.framework/Versions/2.7
   - 설치 이후 python c extention을 import하면 정상동작
     libpacx.dylib:
 	/Users/Nandaro/Desktop/develop/ac_x/trunk/install/lib/libpacx.dylib (compatibility version 0.0.0, current version 0.0.0)
 	/Library/Frameworks/Python.framework/Versions/2.7/Python (compatibility version 2.7.0, current version 2.7.0)
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1213.0.0)
-  - 그렇지만 위 otool -L 결과에서 
-    ls: /Library/Frameworks/Python.framework/Versions/2.7/Python: No such file or directory
-    해당 파일이 없다고 하는 것은 설치 단계에서 '/Library/...'를 '/System/Library/...'로 변경했기 때문인데
-    그럼에도 불구하고 실행에는 별 문제가 없음
 ```
