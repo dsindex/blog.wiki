@@ -29,11 +29,20 @@
     ....
 ```
 - 혹시나 해서 ctypes를 사용해 봤지만
-```
+```python
   import ctypes
   pacx = ctypes.cdll.LoadLibrary(".libs/libpacx.dylib")
   ...
   aho = pacx.Index() 
   <-- 이 부분에서 'AttributeError: dlsym(0x100355480, Index): symbol not found' 오류가 발생
       어째서 symbol을 못찾는걸까? 
+```
+- 드디어 찾은 해결책
+```python
+  - 문제의 힌트는 otool -L 결과에 있었다. 
+    /System/Library/Frameworks/Python.framework/Versions/2.7/Python (compatibility version 2.7.0, current version 2.7.6)
+  - 뭔가 이상하다. 어째서 버전이 다를까? 
+  - 그래서 python 2.7.9 버전을 새롭게 설치해봤다. 설치 방법은 좀 까다롭긴 하지만 못할 정도는 아니다. 
+    http://wolfpaulus.com/jounal/mac/installing_python_osx/
+  - 설치 이후 python c extention을 import하면 정상동작
 ```
