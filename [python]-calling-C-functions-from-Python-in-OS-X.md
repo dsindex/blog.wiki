@@ -49,4 +49,8 @@
 	/Users/Nandaro/Desktop/develop/ac_x/trunk/install/lib/libpacx.dylib (compatibility version 0.0.0, current version 0.0.0)
 	/Library/Frameworks/Python.framework/Versions/2.7/Python (compatibility version 2.7.0, current version 2.7.0)
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1213.0.0)
+  - 그렇지만 위 otool -L 결과에서 
+    ls: /Library/Frameworks/Python.framework/Versions/2.7/Python: No such file or directory
+    해당 파일이 없다고 하는 것은 설치 단계에서 '/Library/...'를 '/System/Library/...'로 변경했기 때문인데
+    그럼에도 불구하고 실행에는 별 문제가 없음
 ```
