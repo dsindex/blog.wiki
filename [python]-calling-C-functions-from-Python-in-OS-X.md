@@ -45,4 +45,8 @@
   - 그래서 python 2.7.9 버전을 새롭게 설치해봤다. 설치 방법은 좀 까다롭긴 하지만 못할 정도는 아니다. 
     http://wolfpaulus.com/jounal/mac/installing_python_osx/
   - 설치 이후 python c extention을 import하면 정상동작
+    libpacx.dylib:
+	/Users/Nandaro/Desktop/develop/ac_x/trunk/install/lib/libpacx.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/Library/Frameworks/Python.framework/Versions/2.7/Python (compatibility version 2.7.0, current version 2.7.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1213.0.0)
 ```
