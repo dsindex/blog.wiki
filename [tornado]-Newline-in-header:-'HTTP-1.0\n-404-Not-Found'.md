@@ -1,5 +1,7 @@
 - 4.0.2 버전에서 제목과 같은 exception이 발생해서 3.2 버전으로 downgrade해봤다. 
   - 문제는 없어짐
   - 대신 QPS는 2900에서 2200으로 좀 떨어진다. 그 사이 많은 튜닝이 있었던 모양이다.
+    - 테스트 쿼리셋을 바꾸면 8000에서 5000으로 떨어지는 경우도 생긴다.
+    - performance 차이가 매우 큼
 - [related code in tornado](http://tornado.readthedocs.org/en/latest/_modules/tornado/http1connection.html)
 - [issue report](https://github.com/tornadoweb/tornado/issues/1297)
