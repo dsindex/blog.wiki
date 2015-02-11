@@ -1,0 +1,11 @@
+- [reference 1](http://devsw.tistory.com/142)
+- [reference 2](http://www.joinc.co.kr/modules/moniwiki/wiki.php/article/%BA%F1%B5%BF%B1%E2_%C0%D4%C3%E2%B7%C2)
+- 개념이 매우 헷갈리기 때문에 정리가 필요하다. 
+- 이러한 용어들은 결국 application과 kernel 사이의 문제다. 
+- `blocking`
+  - reference 1의 그림을 보는 것이 가장 빠르겠지만, application의 function(`system call`) 호출 시점부터 return될때까지 application이 blocking. application은 다른 일을 할수가 없다. 하지만, application 입장에서 여러개의 function들을 호출해야할 경우, 순차적으로 호출만하면 되기 때문에 관리가 용이하다. 또한, application과 kernel 입장에서 서로간의 task가 동기화되었다고 할 수 있다.
+  - 예) 119에 전화했다고 하자. 우리는 상대방이 받을 때까지 전화를 끊을 수 없다.(비유가 좀 그렇긴 하지만) 전화를 끊었다면 원하는 행위(정보 전달이나 수령)를 완료했다는 의미이다. 그리고 우리와 상담원 입장에서 서로간의 일이 종료되어 그 다음 단계로 넘어가면 된다.
+- `non-blocking`
+  - blocking의 단점은 function call 시점부터 application이 아무일도 하지 못한다는 것이다. non-blocking은 function 호출시 kernel에서 data가 준비되었는지 확인한다. 없다면 적절한 errono(혹은 exception)를 리턴한다. 있다면 0을 리턴하고 application은 data를 읽으면 된다. 여기서, data가 준비되었는지 지속적으로 확인(while loop)하는 책임은 application에게 있는데, linux 계열에서는 `select`,`poll` 등을 사용한다. 
+  - 예) 상품 주문을 위해서 쇼핑몰에 전화를 해야한다고 하자. 상담원이 전화를 받지 않으면 받을 때까지 기다릴 필요는 없다. 안받으면 일단 끊고 얼마 후 다시 전화를 거는 행위를 반복한다.(꼭 사야하니까) 전화걸기 전 사이사이에 우리는 다른 일도 할 수 있다. 그러다가 상담원이 전화를 받으면 원하는 주문을 하면 된다. 전화를 끊었다면 원하는 행위를 완료했다는 의미이다. 그리고 우리와 상담원 입장에서 서로간의 일이 종료되어 그 다음 단계로 넘어가면 된다.
+- `synchronous`
