@@ -1,9 +1,9 @@
-* h3. GIL(Global Interpreter Lock)
+### GIL(Global Interpreter Lock)
   - [Understanding GIL](http://www.dabeaz.com/python/UnderstandingGIL.pdf)
     - [Interactive Python Thread Visualization](http://www.dabeaz.com/GIL/gilvis/index.html)
   - [파이썬 GIL 깊숙히!(상)](http://openlook.org/wp/cb-1136/)
 
-* h3. Releasing GIL in C extensions
+### Releasing GIL in C extensions
   - [reference 1](https://www.safaribooksonline.com/library/view/python-cookbook-3rd/9781449357337/ch15s07.html)
   - [reference 2](https://docs.python.org/2/c-api/init.html#thread-state-and-the-global-interpreter-lock)
 
