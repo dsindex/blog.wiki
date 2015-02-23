@@ -5,3 +5,4 @@
 - 이러한 용어들은 결국 application과 kernel 사이의 문제다.
 - reference 1을 읽으면 잠시 고민이 생기다가 reference 2을 읽으면 해결될 것이다. 
 - node.js, nginx 같은 `event-driven` architecture에 대한 설명은 [이것](http://berb.github.io/diploma-thesis/original/042_serverarch.html)을 참조.
+- [asyncronous programming in Tornado](http://stackoverflow.com/questions/13051591/tornado-blocking-asynchronous-requests)
