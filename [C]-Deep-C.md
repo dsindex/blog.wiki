@@ -9,3 +9,16 @@ int main()
 ```
 - answer 1
   - '#include <stdio.h>'가 없어도 C 컴파일러는 compile,link 가능. 하지만 C++의 경우는 모든 함수에 대한 명시적 원형을 요구하기 때문에 reject
+  - C 컴파일러는 묵시적으로 printf()를 선언해서 끼워넣는데, standard library와 링킹할때 printf를 찾고 그 이름이 같기 때문에 실행가능한 것이다.
+  - 물론 warning이 있을 수 있음
+  ```bash
+  gcc 4.4.6
+  test.c: In function ‘main’:
+  test.c:4: warning: implicit declaration of function ‘printf’
+  test.c:4: warning: incompatible implicit declaration of built-in function ‘printf’
+  test.c:5: warning: control reaches end of non-void function
+  ```
+  - return 값이 명시적으로 존재하지 않지만, C99의 경우 보통 runtime environment에서 'success'를 표시하는 값으로 리턴. ANSI C의 경우는 undefined. 보통 return은 register에 있는 값을 리턴하는데, printf의 리턴값은 화면에 찍은 문자의 개수이므로 register에 '3'이 남고 이것이 리턴되도 놀랄일은 아니다.
+  ```c
+  printf("%d\n",printf("%d\n",a));
+  ```
