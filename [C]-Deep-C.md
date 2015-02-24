@@ -121,7 +121,7 @@ int main(void)
 - answer 5
   - '1 2 3'
   - 1번만 초기화되고 그 값이 0이므로
-  - 'static'은 여기서 scope가 현재 파일에서만 global임을 명시한다.
+  - 'static'은 여기서 scope가 현재 파일에서만 가능하다는 것을 명시한다. 외부 파일에서는 참조할 수 없음.
 
 ***
 
@@ -147,7 +147,7 @@ int main(void)
 - answer 6
   - '1 2 3'
   - global variable은 0으로 초기화된다.(static과 무관하게)
-  - static을 제거했으므로, scope는 현재 파일을 포함해서 다른 file도 접근가능하다.(linker visibility)
+  - static을 제거했으므로, scope는 현재 파일을 포함해서 다른 파일도 접근가능하다.(linker visibility)
 
 ***
 
