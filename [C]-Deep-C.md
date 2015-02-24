@@ -44,3 +44,24 @@ int main(void)
 ```
 - answer 2
   - '4,5,6'
+  - function 내부의 static variable 'a'는 딱 한번 초기화된다(initialized). 따라서, 해당 이름으로 다시 참조되는 경우, 이전에 할당된 값이 있으므로 그것을 1 증가시킴. 또한 'a'의 scope는 foo()의 내부로 한정된다. main()에서는 볼 수 없음. 
+
+- question 3
+```c
+#include <stdio.h>
+void foo(void)
+{
+    static int a;
+    ++a;
+    printf("%d\n",a);
+}
+
+int main(void)
+{
+    foo();
+    foo();
+    foo();
+}
+```
+- answer 3
+  - '1,2,3'
