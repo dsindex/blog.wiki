@@ -1,4 +1,5 @@
 - [Deep C](http://www.slideshare.net/gigabite1/deep-c-programming)
+
 - question 1
 ```c
 int main()
@@ -23,3 +24,23 @@ int main()
   printf("%d\n",printf("%d\n",a));
   ```
   - 'int main()'은 'int main(void)'로 기술하는 것이 standard(즉, argument가 없음). 'int main()'은 몇개의 argument가 와도 상관없다는 의미. 하지만, 큰 문제는 없다.
+
+- question 2
+```c
+#include <stdio.h>
+void foo(void)
+{
+    static int a = 3;
+    ++a;
+    printf("%d\n",a);
+}
+
+int main(void)
+{
+    foo();
+    foo();
+    foo();
+}
+```
+- answer 2
+  - '4,5,6'
