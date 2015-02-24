@@ -65,3 +65,130 @@ int main(void)
 ```
 - answer 3
   - '1,2,3'
+  - static variable은 0으로 초기화된다.(딱 한번이지만)
+
+- question 4
+```c
+#include <stdio.h>
+void foo(void)
+{
+    int a;
+    ++a;
+    printf("%d\n",a);
+}
+
+int main(void)
+{
+    foo();
+    foo();
+    foo();
+}
+```
+- answer 4
+  - 'three consecutive values', ex) '1 2 3'
+  - stack에 할당될때 동일한 memory location일 가능성이 크다. 따라서, 최초 0인 경우 처음 foo()에서 1, 다음 호출에서 같은 메모리 위치를 잡으면 garbage value인 '1'을 1 증가시켜서 '2'가 나오고, 그 다음 '3'이 나옴(optimization 옵션을 주고 컴파일하면 달라짐)
+  - auto variable이 초기화 되지 않은 이유는 단순히 속도를 빠르게하는 최적화 컨셉이 녹아있는 것일 뿐.
+
+- question 5
+```c
+#include <stdio.h>
+
+static int a;
+
+void foo(void)
+{
+    ++a;
+    printf("%d\n",a);
+}
+
+int main(void)
+{
+    foo();
+    foo();
+    foo();
+}
+```
+- answer 5
+  - '1 2 3'
+  - 1번만 초기화되고 그 값이 0이므로
+  - 'static'은 여기서 scope가 현재 파일에서만 global임을 명시한다.
+
+- question 6
+```c
+#include <stdio.h>
+
+int a;
+
+void foo(void)
+{
+    ++a;
+    printf("%d\n",a);
+}
+
+int main(void)
+{
+    foo();
+    foo();
+    foo();
+}
+```
+- answer 6
+  - '1 2 3'
+  - global variable은 0으로 초기화된다.(static과 무관하게)
+  - static을 제거했으므로, scope는 현재 파일을 포함해서 다른 file도 접근가능하다.(linker visibility)
+
+- question 7
+```c
+#include <stdio.h>
+
+void foo(void)
+{
+    int a;
+    printf("%d\n",a);
+}
+
+void bar(void)
+{
+    int a = 42;
+}
+
+int main(void)
+{
+    bar();
+    foo();
+}
+
+$ cc test.c && ./a.out
+$ 42
+
+why?
+```
+- answer 7
+  - 컴파일러는 name pool을 가지고 있는데, bar()에 의해서 할당된 'a'가 foo()에서도 사용하면 재사용한다. 만약, 이름을 'b'로 바꾸면 결과가 다를 것임
+  - optimize 옵션을 주는 경우는 garbage
+
+- question 8
+```c
+#include <stdio.h>
+
+void foo(void)
+{
+    int a = 41;
+    a = a++;
+    printf("%d\n",a);
+}
+
+int main(void)
+{
+    foo();
+}
+```
+- answer 8
+  - 'undefined'
+  - cc -Wall test.c && ./a.out
+  ```
+  test.c:6: warning: operation on ‘a’ may be undefined
+  ```
+  - C의 규칙중 하나는 sequence point 사이에서 variable의 update는 반드시 1번만 있어야 한다는 것(rule for sequencing)
+  - [sequence points](http://stackoverflow.com/a/4176333)
+
