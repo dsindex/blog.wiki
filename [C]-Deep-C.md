@@ -192,3 +192,19 @@ int main(void)
   - C의 규칙중 하나는 sequence point 사이에서 variable의 update는 반드시 1번만 있어야 한다는 것(rule for sequencing)
   - [sequence points](http://stackoverflow.com/a/4176333)
 
+- question 9
+```c
+#include <stdio.h>
+
+int b(void) { puts("3"); return 3; }
+int c(void) { puts("4"); return 4; }
+
+int main(void)
+{
+    int a = b() + c();
+    printf("%d\n",a);
+}
+```
+- answer 9
+  - evaluation order is 'unspecified' not 'undefined'
+  - 컴파일러는 evaluation order를 최적화 관점에서 선택한다. 따라서 '3 4 7' or '4 3 7'
