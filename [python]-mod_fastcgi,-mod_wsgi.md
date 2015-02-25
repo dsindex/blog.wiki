@@ -1,4 +1,7 @@
 - [HOWTO Use Python in the web](https://docs.python.org/2/howto/webservers.html)
-- [Apache, FastCGI and Python](http://www.electricmonk.nl/docs/apache_fastcgi_python/apache_fastcgi_python.html)
-- [Why are you using embedded mode of mod_wsgi?](http://blog.dscpl.com.au/2012/10/why-are-you-using-embedded-mode-of.html)
-- [Python C Extensions And mod_wsgi](http://emptysqua.re/blog/python-c-extensions-and-mod-wsgi/)
+- FastCGI
+  - [Apache, FastCGI and Python](http://www.electricmonk.nl/docs/apache_fastcgi_python/apache_fastcgi_python.html)
+    - [WebOP, middleware](http://docs.webob.org/en/latest/reference.html)
+- mod_wsgi
+  - [Why are you using embedded mode of mod_wsgi?](http://blog.dscpl.com.au/2012/10/why-are-you-using-embedded-mode-of.html)
+  - [Python C Extensions And mod_wsgi](http://emptysqua.re/blog/python-c-extensions-and-mod-wsgi/)
