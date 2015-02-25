@@ -5,9 +5,11 @@
     - mod_fastcgi가 하는 일은 위 URL에서 나오는 아래 그림을 보면 이해할 수 있다
 ![그림1](http://www.electricmonk.nl/docs/apache_fastcgi_python/flow_fastcgi.png)
     - 'Listen on socket','Read request from socket','Response'는 전부 User script의 영역이다.
-    - 즉, `import fcgi`를 이용해 처리. 이때 여러가지 편의기능을 제공하는 WebOP과 같은 middelware를 사용할 수 있다. 물론 `import cgi`를 사용해서 직접 작성하는 것도 가능하다. 
+      - 즉, `import fcgi`를 이용해 처리. 이때 여러가지 편의기능을 제공하는 WebOP과 같은 middelware를 사용할 수 있다. 물론 `import cgi`를 사용해서 직접 작성하는 것도 가능하다. 
+      - `fcgi.WSGIServer(app, bindAddress = '/tmp/fcgi.sock').run()`이 코드는 WSGI spec을 지원하는 서버를 구동하는 것인데, 여기서도 알 수 있듯이 WSCGI는 spec일 뿐이다. 
 
 - mod_wsgi
-  - [Why are you using embedded mode of mod_wsgi?](http://blog.dscpl.com.au/2012/10/why-are-you-using-embedded-mode-of.html)
   - [Quick Configuration Guide](https://code.google.com/p/modwsgi/wiki/QuickConfigurationGuide)
+    - mod_wsgi는 `mod_fastcgi+import fcgi`가 하는 일을 동시에 지원한다. 물론 middleware는 아무거나 사용해도 상관없지만... 
+  - [Why are you using embedded mode of mod_wsgi?](http://blog.dscpl.com.au/2012/10/why-are-you-using-embedded-mode-of.html)
   - [Python C Extensions And mod_wsgi](http://emptysqua.re/blog/python-c-extensions-and-mod-wsgi/)
