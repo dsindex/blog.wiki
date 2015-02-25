@@ -11,5 +11,6 @@
 - mod_wsgi
   - [Quick Configuration Guide](https://code.google.com/p/modwsgi/wiki/QuickConfigurationGuide)
     - mod_wsgi는 `mod_fastcgi+import fcgi`가 하는 일을 동시에 지원한다. 물론 middleware는 아무거나 사용해도 상관없지만... 
+    - daemon mode로 실행시키면 위 그림에서 나오는 mod_fastcgi의 구동 방식과 거의 비슷하게 동작할것으로 예상된다.
   - [Why are you using embedded mode of mod_wsgi?](http://blog.dscpl.com.au/2012/10/why-are-you-using-embedded-mode-of.html)
   - [Python C Extensions And mod_wsgi](http://emptysqua.re/blog/python-c-extensions-and-mod-wsgi/)
