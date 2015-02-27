@@ -1,0 +1,1 @@
+- see [python-make-a-list-generator-json-serializable](http://stackoverflow.com/questions/21663800/python-make-a-list-generator-json-serializable)
