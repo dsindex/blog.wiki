@@ -189,7 +189,11 @@ def fetch_url(entry) :
 
 def fetch_parallel(urls_to_load) :
     p = Pool(20)
-    p.map(fetch_url, urls_to_load)
+    results = p.map(fetch_url, urls_to_load)
+    p.close()
+    p.join()
+    for result in results :
+        if result : print result
 
 if __name__ == '__main__' :
 
