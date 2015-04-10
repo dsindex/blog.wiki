@@ -54,7 +54,8 @@ V(2,K) = P(x2 | y2=K) * max { a(i, 2) * V(1,K) } for all i=1...K
 1. 시간 T에서 가장 높은 확률값을 갖는 V(T,2)를 선택한다. 
   - 예를 들어, state yT=2에서 가장 높은 확률값을 가진다고 하자. (설명의 편의를 위해서) 
 2. V(T,2)를 계산할 때 max 연산을 했는데, 최대가 되는 index i값도 별도로 저장해 둬야한다. 
-  - 이것이 path node이다. 
+  - 이것이 `path node`이다. 
+  - path node는 path probability에서 destination의 output 확률을 제거하고, 그 확률이 최대가 되는 이전 상태이다. 현재 어떤 output이 있는 지 고려하지 않고 계산한다.
 3. V(T,2)의 path node가 j라면 해당하는 이전 시간 T-1로  backtracking한다. 
 4. V(T-1, j)의 path node가 4라면 해당하는 이전 시간 T-2로  backtracking한다. 
 5. 이런식으로 시간 1까지 backtracking하면 most probable state sequence가 계산된다. 
@@ -66,17 +67,18 @@ V(2,K) = P(x2 | y2=K) * max { a(i, 2) * V(1,K) } for all i=1...K
   - stack의 entry는 이러한 state 관련 정보를 구조체로 담고 있어야 한다. 예를 들어서,  
   ```c
   typedef struct {
+    unsigned int index;
     state_t state;
     unsigned int next;
     unsigned int child;
     float transition_prob;
     float emission_prob;
     float path_prob;
-    state_t* path_node;
-    state_t* bt; // back-tracking pointer according to V
+    float path_node_prob; // emission을 고려하지 않음
+    unsigned int path_node; // back-tracking에 사용된다 
   } stack_entry_t;
   ``` 
-  - 어떤 문제에서는 'start ~ end state'까지 길이가 다르게 표현되는 경우도 있다.(compressed)  
+  - 어떤 문제에서는 'start state ~ end state'까지 경로길이가 다르게 표현되는 경우도 있다.(compressed)  
 
 * 그림출처
   1. http://www.cs.cmu.edu/~epxing/Class/10701-10s/recitation/recitation6.pdf  
