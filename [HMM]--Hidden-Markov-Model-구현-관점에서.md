@@ -67,6 +67,8 @@ V(2,K) = P(x2 | y2=K) * max { a(i, 2) * V(1,K) } for all i=1...K
   ```c
   typedef struct {
     state_t state;
+    unsigned int next;
+    unsigned int child;
     float transition_prob;
     float emission_prob;
     float path_prob;
