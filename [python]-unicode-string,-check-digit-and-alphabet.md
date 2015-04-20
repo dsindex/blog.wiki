@@ -18,3 +18,15 @@ for ch in string :
 
 <참고>   
 re를 이용해서 `regular expression matching`을 수행할때, 패턴매칭할 대상 string이 unicode로 인코딩되었다면 compile할 대상 패턴도 unicode로 변환해줘야한다. 그리고 compile할때 옵션으로 `re.UNICODE`를 부여
+
+영어/숫자/기호 문자 검사
+```python
+
+def is_alnumsymbol(chr_u) :
+    if chr_u in DIGITS : return True
+    if chr_u in ALPHABETS : return True
+    # see http://www.unicode.org/reports/tr44/#GC_Values_Table
+    if category(chr_u)[0] == 'S' or category(chr_u)[0] == 'P' : return True
+    return False
+
+```
