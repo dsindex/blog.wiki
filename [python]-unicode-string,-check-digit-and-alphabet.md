@@ -30,3 +30,16 @@ def is_alnumsymbol(chr_u) :
     return False
 
 ```
+
+한글 문자 검사
+```python
+def is_korean_chr(chr_u) :
+    '''
+    check if korean characters
+    see http://www.unicode.org/reports/tr44/#GC_Values_Table
+    '''
+    category = unicodedata.category
+    if category(chr_u)[0:2] == 'Lo' : # other characters
+        if 'HANGUL' in unicodedata.name(chr_u) : return True
+    return False
+```
