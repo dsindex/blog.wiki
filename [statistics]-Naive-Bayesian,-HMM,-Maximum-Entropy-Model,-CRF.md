@@ -128,8 +128,6 @@ Maximum Entropy Model은 p(y | x)를 이용하기 때문에, discriminative mode
 
 m개의 Lagrange multiplier(즉, lambda vector)를 training하는 방법은 생략하겠다. 학습만 되면 inference는 매우 간단하게 적용될 수 있다. 
 
-### Graphical Model
+### CRF(Conditional Random Fields)
 
-CRF에 대해 진행하기 전에,  우선 그래프 모델에 대해서 알아보고 넘어가자. 확률 모델의 확률 분포는 그래프 형태로 표현할 수도 있기 때문에,  확률 모델을 종종 '확률 그래프 모델'이라고도 부른다. 
-
-..... to be continued 
+CRF에 대해서는 [이 튜토리얼](http://people.cs.umass.edu/~mccallum/papers/crf-tutorial.pdf)로 대신하자. 
