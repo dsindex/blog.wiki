@@ -9,4 +9,4 @@
   - "A `thread-safe` function can be invoked simultaneously by multiple threads, even if each invocation references or provides the same data or input, as all access is serialized."
   - tread-safty는 여러개의 thread가 동시에 function을 실행시켜도 동기화 문제가 없다는 개념이다. 
   - "a thread-safe function that achieves safety through a mutex is `potentially not reentrant`, as the interruption could deadlock on the already-acquired mutex."
-  - function이 mutext 등을 통해서 동기화하기 때문에 thread-safe하다고 해도, 잠재적으로 reentrant하지는 않다
+  - function이 mutex 등을 통해서 동기화하기 때문에 thread-safe하다고 해도, 잠재적으로 reentrant하지는 않다
