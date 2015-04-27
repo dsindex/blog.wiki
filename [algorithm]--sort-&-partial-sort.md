@@ -39,7 +39,6 @@
 ### 2. [heap sort](http://en.wikipedia.org/wiki/Heapsort)
 
 - heap sort의 핵심은 ``heapify``, ``shiftDown``(or ``shiftUp``) [animation](http://en.wikipedia.org/wiki/Heapsort#mediaviewer/File:Heapsort-example.gif)을 보면 금방 이해할 수 있다.   
-- [min-max heap에 대한 그림 설명](http://blog.nextcube.pe.kr/191)   
 - [shiftDown과 shiftUp의 time complexity에 대해서](http://stackoverflow.com/questions/13025163/why-siftdown-is-better-than-siftup-in-heapify)    
 - worst/average time complexity  
 
