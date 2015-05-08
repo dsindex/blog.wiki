@@ -38,15 +38,15 @@
     - how to test
     ```
     export export PYLEARN2_DATA_PATH=$(your_home)/pylearn2/data
-    cd pylearn2/pylearn2/scripts/datasets
+    cd ~/pylearn2/pylearn2/scripts/datasets
     python download_mnist.py
-    cd pylearn2/pylearn2/scripts/tutorials/softmax_regression/tests
+    cd ~/pylearn2/pylearn2/scripts/tutorials/softmax_regression/tests
     python test_softmaxreg.py
-    cd pylearn2/pylearn2/scripts/tutorials/multilayer_perceptron/tests
+    cd ~/pylearn2/pylearn2/scripts/tutorials/multilayer_perceptron/tests
     python test_mlp.py
-    cd pylearn2/pylearn2/scripts/tutorials/stacked_autoencoders/tests
+    cd ~/pylearn2/pylearn2/scripts/tutorials/stacked_autoencoders/tests
     python test_dae.py
-    cd /hanmail/develop/pylearn2/pylearn2/scripts/tutorials/convolutional_network/tests
+    cd ~/pylearn2/pylearn2/scripts/tutorials/convolutional_network/tests
     python test_convnet.py
     ```
     - how to use with CSV
@@ -56,8 +56,8 @@
     cd pylearn2-practice
     export PYTHONPATH=$PYTHONPATH:.
     export THEANO_FLAGS=device=cpu
-    python2.7 /hanmail/develop/pylearn2/pylearn2/scripts/train.py adult.yaml
-    python2.7 predict.py softmax_regression_best.pkl adult/test.csv predictions.txt
+    python ~/pylearn2/pylearn2/scripts/train.py adult.yaml
+    python predict.py softmax_regression_best.pkl adult/test.csv predictions.txt
     ```
   - [caffe](http://caffe.berkeleyvision.org/)
 
