@@ -9,7 +9,7 @@
     - `stacked autoencoder`(probably) c implementation 
     - easy to use
   - [deeplearning4j](http://deeplearning4j.org/)
-    - how to install on linux
+    - how to install
     ```
     install java (>= 7)
     install blas
@@ -18,7 +18,7 @@
     cd deeplearning4j
     ./setup.sh
     ```
-    - how to test on linux
+    - how to test
     ```
     git clone https://github.com/deeplearning4j/dl4j-0.0.3.3-examples
     cd dl4j-0.0.3.3-examples
@@ -27,6 +27,22 @@
     java -cp deeplearning4j-examples-0.0.3.3.3-SNAPSHOT.jar org.deeplearning4j.iris.IrisExample
     ```
   - [pylearn2](https://github.com/lisa-lab/pylearn2)
+    - how to install
+    ```
+    install theano
+    install pyYAML
+    git clone https://github.com/lisa-lab/pylearn2.git
+    su -
+    python setup.py develop
+    ```
+    - how to test
+    ```
+    export export PYLEARN2_DATA_PATH=$(your_home)/pylearn2/data
+    cd pylearn2/pylearn2/scripts/datasets
+    python download_mnist.py
+    cd pylearn2/pylearn2/scripts/tutorials/stacked_autoencoders/tests
+    python test_dae.py
+    ```
   - [caffe](http://caffe.berkeleyvision.org/)
 
 - etc
