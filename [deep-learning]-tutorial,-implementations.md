@@ -1,5 +1,8 @@
 - tutorial
   - [best summary](http://www.toptal.com/machine-learning/an-introduction-to-deep-learning-from-perceptrons-to-deep-networks) i'd ever seen
+  - for NLP-ers
+    - [Deep Learning for NLP](http://www.slideshare.net/roelofp/041114-dl-nlpwordembeddings)
+    - [Deep Learning for NLP, stanford](http://nlp.stanford.edu/courses/NAACL2013/NAACL2013-Socher-Manning-DeepLearning.pdf)
 
 - implementations
   - [libdeep](https://github.com/bashrc/libdeep)
@@ -23,8 +26,8 @@
     cd target
     java -cp deeplearning4j-examples-0.0.3.3.3-SNAPSHOT.jar org.deeplearning4j.iris.IrisExample
     ```
-  - [caffe](http://caffe.berkeleyvision.org/)
   - [pylearn2](https://github.com/lisa-lab/pylearn2)
+  - [caffe](http://caffe.berkeleyvision.org/)
 
 - etc
   - [how to set number of hidden neurons](http://stats.stackexchange.com/questions/181/how-to-choose-the-number-of-hidden-layers-and-nodes-in-a-feedforward-neural-netw)
