@@ -40,6 +40,8 @@
     export export PYLEARN2_DATA_PATH=$(your_home)/pylearn2/data
     cd pylearn2/pylearn2/scripts/datasets
     python download_mnist.py
+    cd pylearn2/pylearn2/scripts/tutorials/softmax_regression/tests
+    python test_softmaxreg.py
     cd pylearn2/pylearn2/scripts/tutorials/stacked_autoencoders/tests
     python test_dae.py
     ```
