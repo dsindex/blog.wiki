@@ -19,6 +19,8 @@
     git clone https://github.com/deeplearning4j/dl4j-0.0.3.3-examples
     cd dl4j-0.0.3.3-examples
     mvn clean install -DskipTests
+    cd target
+    java -cp deeplearning4j-examples-0.0.3.3.3-SNAPSHOT.jar org.deeplearning4j.iris.IrisExample
     ```
 
 - etc
