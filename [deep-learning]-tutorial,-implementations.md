@@ -2,7 +2,8 @@
   - [best summary](http://www.toptal.com/machine-learning/an-introduction-to-deep-learning-from-perceptrons-to-deep-networks) i'd ever seen
 
 - implementations
-  - [`stacked autoencoder`(probably) c implementation](https://github.com/bashrc/libdeep) 
+  - [libdeep](https://github.com/bashrc/libdeep)
+    - `stacked autoencoder`(probably) c implementation 
     - easy to use
   - [deeplearning4j](http://deeplearning4j.org/)
     - how to install on linux
