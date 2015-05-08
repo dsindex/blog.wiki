@@ -42,8 +42,12 @@
     python download_mnist.py
     cd pylearn2/pylearn2/scripts/tutorials/softmax_regression/tests
     python test_softmaxreg.py
+    cd pylearn2/pylearn2/scripts/tutorials/multilayer_perceptron/tests
+    python test_mlp.py
     cd pylearn2/pylearn2/scripts/tutorials/stacked_autoencoders/tests
     python test_dae.py
+    cd /hanmail/develop/pylearn2/pylearn2/scripts/tutorials/convolutional_network/tests
+    python test_convnet.py
     ```
   - [caffe](http://caffe.berkeleyvision.org/)
 
