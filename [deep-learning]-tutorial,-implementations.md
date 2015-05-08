@@ -49,10 +49,15 @@
     cd /hanmail/develop/pylearn2/pylearn2/scripts/tutorials/convolutional_network/tests
     python test_convnet.py
     ```
-    - how to use
+    - how to use with CSV
     ```
     see http://fastml.com/pylearn2-in-practice/
     git clone https://github.com/zygmuntz/pylearn2-practice.git
+    cd pylearn2-practice
+    export PYTHONPATH=$PYTHONPATH:.
+    export THEANO_FLAGS=device=cpu
+    python2.7 /hanmail/develop/pylearn2/pylearn2/scripts/train.py adult.yaml
+    python2.7 predict.py softmax_regression_best.pkl adult/test.csv predictions.txt
     ```
   - [caffe](http://caffe.berkeleyvision.org/)
 
