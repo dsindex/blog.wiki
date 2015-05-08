@@ -49,6 +49,11 @@
     cd /hanmail/develop/pylearn2/pylearn2/scripts/tutorials/convolutional_network/tests
     python test_convnet.py
     ```
+    - how to use
+    ```
+    see http://fastml.com/pylearn2-in-practice/
+    git clone https://github.com/zygmuntz/pylearn2-practice.git
+    ```
   - [caffe](http://caffe.berkeleyvision.org/)
 
 - etc
