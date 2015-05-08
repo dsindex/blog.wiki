@@ -22,6 +22,8 @@
     cd target
     java -cp deeplearning4j-examples-0.0.3.3.3-SNAPSHOT.jar org.deeplearning4j.iris.IrisExample
     ```
+  - [caffe](http://caffe.berkeleyvision.org/)
+  - [pylearn2](https://github.com/lisa-lab/pylearn2)
 
 - etc
   - [how to set number of hidden neurons](http://stats.stackexchange.com/questions/181/how-to-choose-the-number-of-hidden-layers-and-nodes-in-a-feedforward-neural-netw)
