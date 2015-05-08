@@ -5,8 +5,20 @@
   - [`stacked autoencoder`(probably) c implementation](https://github.com/bashrc/libdeep) 
     - easy to use
   - [deeplearning4j](http://deeplearning4j.org/)
-    - install on linux
+    - how to install on linux
     ```
+    install java (>= 7)
+    install blas
+    install maven
+    clone https://github.com/deeplearning4j/deeplearning4j
+    cd deeplearning4j
+    ./setup.sh
+    ```
+    - how to test on linux
+    ```
+    git clone https://github.com/deeplearning4j/dl4j-0.0.3.3-examples
+    cd dl4j-0.0.3.3-examples
+    mvn clean install -DskipTests
     ```
 
 - etc
