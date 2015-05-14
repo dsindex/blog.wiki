@@ -3,5 +3,9 @@
   - install java7, maven, graphviz
   - install nodejs, npm 
     : [how to install nodejs, npm](https://gist.github.com/isaacs/579814)
-  
+- run
+```
+cd neo4j-community-2.2.1/bin
+./neo4j start
+```  
 - [try online](http://console.neo4j.org/)
