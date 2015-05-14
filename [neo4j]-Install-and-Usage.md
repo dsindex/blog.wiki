@@ -5,7 +5,13 @@
     : [how to install nodejs, npm](https://gist.github.com/isaacs/579814)
 - run
 ```
-cd neo4j-community-2.2.1/bin
+cd neo4j-community-2.2.1
+cd conf
+vi neo4j-server.properties
+   org.neo4j.server.webserver.address=XXX.XXX.XXX.XXX
+./neo4j start 
+or
 ./neo4j console
+visit http://your_address:7474/
 ```  
 - [try online](http://console.neo4j.org/)
