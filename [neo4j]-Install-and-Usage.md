@@ -8,7 +8,8 @@
 cd neo4j-community-2.2.1
 cd conf
 vi neo4j-server.properties
-   org.neo4j.server.webserver.address=XXX.XXX.XXX.XXX
+   org.neo4j.server.webserver.address=your_address
+cd ../bin
 ./neo4j start 
 or
 ./neo4j console
