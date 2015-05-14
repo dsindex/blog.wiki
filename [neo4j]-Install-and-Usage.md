@@ -1,3 +1,5 @@
 - [neo4j](https://github.com/neo4j/neo4j)
-  - install java7, maven, graphviz, nodejs
+  - install java7, maven, graphviz
+  - install nodejs, npm 
+    : [how to](https://gist.github.com/isaacs/579814)
 - [try online](http://console.neo4j.org/)
