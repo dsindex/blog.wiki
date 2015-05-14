@@ -8,6 +8,6 @@
   ....
   mvn install -DskipBrowser
   or just
-  mvn clean install -DminimalBuild
+  mvn clean install -DminimalBuild -DskipBrowser
   ```
 - [try online](http://console.neo4j.org/)
