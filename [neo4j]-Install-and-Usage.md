@@ -5,5 +5,7 @@
   - if fail on 'build browser'
   ```
   mvn install -DskipBrowser
+  or just
+  mvn clean install -DminimalBuild
   ```
 - [try online](http://console.neo4j.org/)
