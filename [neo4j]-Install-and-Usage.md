@@ -2,4 +2,8 @@
   - install java7, maven, graphviz
   - install nodejs, npm 
     : [how to](https://gist.github.com/isaacs/579814)
+  - if fail on 'build browser'
+  ```
+  mvn install -DskipBrowser
+  ```
 - [try online](http://console.neo4j.org/)
