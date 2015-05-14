@@ -6,6 +6,6 @@
 - run
 ```
 cd neo4j-community-2.2.1/bin
-./neo4j start
+./neo4j console
 ```  
 - [try online](http://console.neo4j.org/)
