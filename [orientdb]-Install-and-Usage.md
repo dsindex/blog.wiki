@@ -7,5 +7,6 @@ cd orientdb-community-2.0.9
 cd bin
 ./server.sh
 ```
-- [getting started](https://www.udemy.com/orientdb-getting-started)
+- [getting started udemy](https://www.udemy.com/orientdb-getting-started)
+- [getting started documentations](http://orientdb.com/docs/last/Tutorial-Introduction-to-the-NoSQL-world.html)
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
