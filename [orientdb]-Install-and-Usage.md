@@ -1,4 +1,5 @@
 - [orientdb](http://orientdb.com/download/)
+- [good instruction blog](http://www.sitepoint.com/a-look-at-orientdb-the-graph-document-nosql/)
 - install
 ```
 download community version say, orientdb-community-2.0.9.tar.gz
