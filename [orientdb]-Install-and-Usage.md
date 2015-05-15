@@ -7,4 +7,5 @@ cd orientdb-community-2.0.9
 cd bin
 ./server.sh
 ```
+- [getting started](https://www.udemy.com/orientdb-getting-started)
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
