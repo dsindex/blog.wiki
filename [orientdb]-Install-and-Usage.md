@@ -26,14 +26,14 @@ cd bin
 <update edge command>
   delete edge WorksAt from #12:3 to #13:2
   create edge WorksAt from #12:3 to #13:0
-  <traverse>
+<traverse>
   traverse * from #12:0 while $depth <= 2
   traverse * from #12:0 while $depth <= 3
   traverse * from #12:5 while $depth <= 1
-  <update all property>
+<update all property>
   update MemberOf set name='소속'
   create property MemberOf.name string
-  <rename edge class name> 
+<rename edge class name> 
   http://stackoverflow.com/questions/26236442/renaming-existing-edge-relationships
   alter class WorksAt name MemberOf
   update V set out_MemberOf = out_WorksAt where out_WorksAt is not null
