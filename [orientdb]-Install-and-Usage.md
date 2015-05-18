@@ -33,6 +33,8 @@ cd bin
 <update all property>
   update MemberOf set name='소속'
   create property MemberOf.name string
+<remove property>
+ update MemberOf remove name
 <rename edge class name> 
   http://stackoverflow.com/questions/26236442/renaming-existing-edge-relationships
   alter class WorksAt name MemberOf
