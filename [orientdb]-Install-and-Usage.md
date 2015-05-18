@@ -17,7 +17,10 @@ cd bin
   create edge WorksAt from (select from Person where name="Bob") to (select from Company where name="네이버")
 <select & expand>
   select * from V where name = '네이버'
-  select * from (select expand(in("CeoOf")) as company_name from Company where name = '다음카카오')
+  select expand(in("CeoOf")) from Company where name = '다음카카오'
+    : CeoOf class type inlink에 연결된 vertex 
+  select expand(in_CeoOf.out) from Company where name = '다음카카오'
+    : CeoOf class type inlink의 out vertex
 <update edge command>
   delete edge WorksAt from #12:3 to #13:2
   create edge WorksAt from #12:3 to #13:0
