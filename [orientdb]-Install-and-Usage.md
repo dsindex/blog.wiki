@@ -21,6 +21,8 @@ cd bin
     : CeoOf class type inlink에 연결된 vertex 
   select expand(in_CeoOf.out) from Company where name = '다음카카오'
     : CeoOf class type inlink의 out vertex
+  select name from (select expand(out_MemberOf.in) from V where name = 'John')
+    : name이 'John'인 vertex의 MemberOf edge와 연결된 vertex의 name
 <update edge command>
   delete edge WorksAt from #12:3 to #13:2
   create edge WorksAt from #12:3 to #13:0
