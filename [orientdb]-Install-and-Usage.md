@@ -10,15 +10,15 @@ cd bin
 ```
 - [getting started udemy](https://www.udemy.com/orientdb-getting-started)
 - [getting started documentations](http://orientdb.com/docs/last/Tutorial-Introduction-to-the-NoSQL-world.html)
-  - [SQL+](http://orientdb.com/docs/last/SQL-Explain.html)
-  - example query
-  ```
-  <create edge via select>
+- [SQL+](http://orientdb.com/docs/last/SQL-Explain.html)
+- example query
+```
+<create edge via select>
   create edge WorksAt from (select from Person where name="Bob") to (select from Company where name="네이버")
-  <select & expand>
+<select & expand>
   select * from V where name = '네이버'
   select * from (select expand(in("CeoOf")) as company_name from Company where name = '다음카카오')
-  <update edge command>
+<update edge command>
   delete edge WorksAt from #12:3 to #13:2
   create edge WorksAt from #12:3 to #13:0
   <traverse>
