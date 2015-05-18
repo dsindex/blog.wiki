@@ -13,6 +13,8 @@ cd bin
   - [SQL+](http://orientdb.com/docs/last/SQL-Explain.html)
   - example query
   ```
+  <create edge via select>
+  create edge WorksAt from (select from Person where name="Bob") to (select from Company where name="네이버")
   <select & expand>
   select * from V where name = '네이버'
   select * from (select expand(in("CeoOf")) as company_name from Company where name = '다음카카오')
@@ -26,8 +28,12 @@ cd bin
   <update all property>
   update MemberOf set name='소속'
   create property MemberOf.name string
-  <rename edge class name>
+  <rename edge class name> 
+  http://stackoverflow.com/questions/26236442/renaming-existing-edge-relationships
   alter class WorksAt name MemberOf
-  
+  update V set out_MemberOf = out_WorksAt where out_WorksAt is not null
+  update V set in_MemberOf = in_WorksAt where in_WorksAt is not null
+  update V remove out_WorksAt where out_WorksAt is not null
+  update V remove in_WorksAt where in_WorksAt is not null
   ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
