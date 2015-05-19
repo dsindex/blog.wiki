@@ -35,12 +35,16 @@ cd bin
   create property MemberOf.name string
 <remove property>
  update MemberOf remove name
-<rename edge class name> 
+<rename edge class name>
   http://stackoverflow.com/questions/26236442/renaming-existing-edge-relationships
   alter class WorksAt name MemberOf
   update V set out_MemberOf = out_WorksAt where out_WorksAt is not null
   update V set in_MemberOf = in_WorksAt where in_WorksAt is not null
   update V remove out_WorksAt where out_WorksAt is not null
   update V remove in_WorksAt where in_WorksAt is not null
-  ```
+<remove vertex>
+  # 연결된 모든 edge, vertext의 out 정보를 전부 삭제해야한다.   
+  delete edge WorksAt from #12:7 to #13:0
+  
+```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
