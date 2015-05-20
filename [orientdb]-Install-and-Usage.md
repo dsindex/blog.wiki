@@ -44,6 +44,7 @@ cd bin
   update V remove in_WorksAt where in_WorksAt is not null
 <delete vertex>
   delete vertex @rid
+    : vertex와 연결된 edge 및 관련된 모든 정보들이 삭제됨
   
 ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
