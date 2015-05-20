@@ -42,10 +42,8 @@ cd bin
   update V set in_MemberOf = in_WorksAt where in_WorksAt is not null
   update V remove out_WorksAt where out_WorksAt is not null
   update V remove in_WorksAt where in_WorksAt is not null
-<remove vertex>
-  # 연결된 모든 out edge, 해당 edge와 연결된 vertext의 in 정보를 전부 삭제해야한다.
-  # 연결된 모든 in edge, 해당 edge와 연결된 vertext의 out 정보를 전부 삭제해야한다.   
-  ......
+<delete vertex>
+  delete vertex @rid
   
 ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
