@@ -48,3 +48,11 @@ cd bin
   
 ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
+
+- 주의사항
+```
+1. Vertex class를 하나 만들고 record간 연결을 디폴트 'E'로 하는 경우, 
+   select from ClassName where out('E').size() = 0
+   여기에서 out('E')가 먹히지 않는 버그가 있음
+   따라서, 반드시 edge는 별도의 class로 만들어서 적용해야한다. 
+```
