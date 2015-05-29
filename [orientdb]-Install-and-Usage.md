@@ -45,7 +45,8 @@ cd bin
 <delete vertex>
   delete vertex @rid
     : vertex와 연결된 edge 및 관련된 모든 정보들이 삭제됨
-  
+<select leaf node>
+  select * from V where out('Child').size() = 0 
 ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
 
