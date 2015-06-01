@@ -68,6 +68,12 @@ cd bin
   update V remove out_ClassEdge where out_ClassEdge.size() = 0
     : 삭제된 edge의 양쪽에 해당하는 record에 garbage in, out이 존재할 수 있으므로 
     : 찾아서 삭제한다. 
+
+<expand with select edge>
+  select expand(out) from Place_Category where @rid = #23:2
+  select expand(in) from Place_Category where @rid = #23:2
+    : Place_Category 클래스의 record id가 '#23:2'인 edge를 찾고, 그것의 시작, 끝에 해당하는 record를 보는 방법
+
 ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
 
