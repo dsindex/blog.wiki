@@ -61,6 +61,13 @@ cd bin
 <select leaf node>
   select * from V where out('Child').size() = 0 
 
+<remove edge and clean>
+  delete edge @rid
+    : 특정 id인 edge를 삭제한다. 
+  update V remove in_ClassEdge where in_ClassEdge.size() = 0
+  update V remove out_ClassEdge where out_ClassEdge.size() = 0
+    : 삭제된 edge의 양쪽에 해당하는 record에 garbage in, out이 존재할 수 있으므로 
+    : 찾아서 삭제한다. 
 ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
 
