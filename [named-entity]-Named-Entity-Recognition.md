@@ -31,9 +31,22 @@
       <sublink linktype="nav"><anchor>바깥 고리</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EB.B0.94.EA.B9.A5_.EA.B3.A0.EB.A6.AC</link></sublink>
       </links>
       </doc>
-
   kowiki-latest-all-titles.gz
     : wiki 타이틀 목록
   kowiki-latest-all-titles-in-ns0.gz
     : wiki 타이틀 목록(ns0가 좀더 적은 범위)
+  kowiki-latest-category.sql.gz
+    : 분류(category) 데이터를 mysql로 덤프한 결과. 아래와 같은 스키마를 가진다. 
+      CREATE TABLE `category` (
+      `cat_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+      `cat_title` varbinary(255) NOT NULL DEFAULT '',
+      `cat_pages` int(11) NOT NULL DEFAULT '0',
+      `cat_subcats` int(11) NOT NULL DEFAULT '0',
+      `cat_files` int(11) NOT NULL DEFAULT '0',
+      PRIMARY KEY (`cat_id`),
+      UNIQUE KEY `cat_title` (`cat_title`),
+      KEY `cat_pages` (`cat_pages`)
+      )
+    : 예) 'http://ko.wikipedia.org/wiki/분류:대한민국의_보물' 
+
   ```
