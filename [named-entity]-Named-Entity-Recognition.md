@@ -14,7 +14,26 @@
   - files
   ```
   kowiki-latest-abstract.xml
-    : 
+    : 개별 페이지들에 대한 요약 정보, 예를 들어 아래와 같이 생겼다. 
+      <doc>
+      <title>위키백과: 지미 카터</title>
+      <url>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0</url>
+      <abstract>|원래 이름 = James Earl Carter, Jr.</abstract>
+      <links>
+      <sublink linktype="nav"><anchor>생애</anchor> <link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EC.83.9D.EC.95.A0</link></sublink>
+      <sublink linktype="nav"><anchor>정계 입문</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EC.A0.95.EA.B3.84_.EC.9E.85.EB.AC.B8</link></sublink>
+      <sublink linktype="nav"><anchor>대통령 재임</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EB.8C.80.ED.86.B5.EB.A0.B9_.EC.9E.AC.EC.9E.84</link></sublink>
+      <sublink linktype="nav"><anchor>외교 정책</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EC.99.B8.EA.B5.90_.EC.A0.95.EC.B1.85</link></sublink>
+      <sublink linktype="nav"><anchor>대한민국과의 관계</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EB.8C.80.ED.95.9C.EB.AF.BC.EA.B5.AD.EA.B3.BC.EC.9D.98_.EA.B4.80.EA.B3.84</link></sublink>
+      <sublink linktype="nav"><anchor>퇴임 이후</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.ED.87.B4.EC.9E.84_.EC.9D.B4.ED.9B.84</link></sublink>
+      <sublink linktype="nav"><anchor>평가</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.ED.8F.89.EA.B0.80</link>   </sublink>
+      <sublink linktype="nav"><anchor>참고 문헌</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EC.B0.B8.EA.B3.A0_.EB.AC.B8.ED.97.8C</link></sublink>
+      <sublink linktype="nav"><anchor>바깥 고리</anchor><link>http://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8_%EC%B9%B4%ED%84%B0#.EB.B0.94.EA.B9.A5_.EA.B3.A0.EB.A6.AC</link></sublink>
+      </links>
+      </doc>
+
   kowiki-latest-all-titles.gz
-    : wiki 타이틀틀 목록
+    : wiki 타이틀 목록
+  kowiki-latest-all-titles-in-ns0.gz
+    : wiki 타이틀 목록(ns0가 좀더 적은 범위)
   ```
