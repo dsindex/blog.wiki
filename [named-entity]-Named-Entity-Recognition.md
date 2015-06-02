@@ -50,3 +50,7 @@
     : 예) 'http://ko.wikipedia.org/wiki/분류:대한민국의_보물' 
 
   ```
+
+- Mappings Wikipedia to DBpedia
+  - [how to](http://mappings.dbpedia.org/index.php/Main_Page)
+  - wikipage를 만들때부터 DBpedia의 ontology 정보에 맞춰서 infobox를 기술해줘야한다는 의미
