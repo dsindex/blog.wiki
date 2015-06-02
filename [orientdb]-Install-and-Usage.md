@@ -77,6 +77,10 @@ cd bin
   select expand(in) from Place_Category where @rid = #23:2
     : Place_Category 클래스의 record id가 '#23:2'인 edge를 찾고, 그것의 시작, 끝에 해당하는 record를 보는 방법
 
+<select with EMBEDDEDLIST STRING>
+  select from Place where "서귀포시청" in synonyms
+    : EMBEDDEDLIST STRING type인 synonyms에 '서귀포시청'이 있는 record를 출력
+
 ```
 - [api](http://orientdb.com/docs/last/orientdb.wiki/Programming-Language-Bindings.html)
 
