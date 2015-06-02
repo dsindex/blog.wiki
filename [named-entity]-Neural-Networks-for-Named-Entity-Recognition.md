@@ -1,0 +1,2 @@
+- [stanford lecutre note, neural networks for ner](http://nlp.stanford.edu/~socherr/pa4_ner.pdf)
+  - [stanfor lecture note, supervised learning](http://cs229.stanford.edu/notes/cs229-notes1.pdf)
