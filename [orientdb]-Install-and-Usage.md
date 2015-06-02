@@ -24,6 +24,9 @@ cd bin
     : CeoOf class type inlink의 out vertex
   select name from (select expand(out_MemberOf.in) from V where name = 'John')
     : name이 'John'인 vertex의 MemberOf edge와 연결된 vertex의 name
+  select out_Place_Coordinate.in.y from Place where name='제주특별자치도청'
+    : 이름이 '제주특별자치도청'인 Place record의 Place_Coordindate type의 out edge를 따라가서
+    : 해당 record의 y property를 출력
 
 <update edge command>
   delete edge WorksAt from #12:3 to #13:2
