@@ -11,6 +11,7 @@ cd bin
 - [getting started udemy](https://www.udemy.com/orientdb-getting-started)
 - [getting started documentations](http://orientdb.com/docs/last/Tutorial-Introduction-to-the-NoSQL-world.html)
 - [SQL+](http://orientdb.com/docs/last/SQL-Explain.html)
+- [python driver](https://github.com/orientechnologies/pyorient)
 - example query
 ```
 <create edge via select>
