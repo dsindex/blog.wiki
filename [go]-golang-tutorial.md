@@ -1,4 +1,5 @@
 - [download and install](https://golang.org/dl/)
 - [tutorial](https://golang.org/doc/)
 - [install vim-go](https://github.com/fatih/vim-go)
-- [sample code](https://github.com/dsindex/blog/blob/master/hello.go)
+- [sample test code](https://github.com/dsindex/blog/blob/master/hello.go)
+- [web framework beego](http://beego.me/quickstart)
