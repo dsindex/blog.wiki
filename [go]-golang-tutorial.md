@@ -6,3 +6,4 @@
 - [sample test code](https://github.com/dsindex/blog/blob/master/hello.go)
 - [web framework beego](http://beego.me/quickstart)
 - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
+  - [pass c structure to go](http://stackoverflow.com/questions/28925179/cgo-how-to-pass-struct-array-from-c-to-go)
