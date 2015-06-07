@@ -5,3 +5,4 @@
   - [install vim-go](https://github.com/fatih/vim-go)
 - [sample test code](https://github.com/dsindex/blog/blob/master/hello.go)
 - [web framework beego](http://beego.me/quickstart)
+- [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
