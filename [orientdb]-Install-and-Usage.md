@@ -28,6 +28,8 @@ cd bin
   select out_Place_Coordinate.in.y from Place where name='제주특별자치도청'
     : 이름이 '제주특별자치도청'인 Place record의 Place_Coordindate type의 out edge를 따라가서
     : 해당 record의 y property를 출력
+  select expand(out_Address_Place.in) from ( select expand(out_Place_Address.in) from Place where "제주시 시청" in synonyms )
+    : edge를 한번 더 따라가면서 출력
 
 <update edge command>
   delete edge WorksAt from #12:3 to #13:2
