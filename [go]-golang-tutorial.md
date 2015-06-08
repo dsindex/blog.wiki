@@ -3,6 +3,7 @@
   - [golang 시작하기](http://www.joinc.co.kr/modules/moniwiki/wiki.php/man/12/golang/Start)
   - [go package 만들기](http://www.pyrasis.com/book/GoForTheReallyImpatient/Unit39)
   - [install vim-go](https://github.com/fatih/vim-go)
+  - [set finalizer](https://gist.github.com/deltamobile/6511901)
 - [sample test code](https://github.com/dsindex/blog/blob/master/hello.go)
 - [web framework beego](http://beego.me/quickstart)
 - [cgo](https://golang.org/cmd/cgo/)
