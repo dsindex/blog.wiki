@@ -8,8 +8,10 @@ cd orientdb-community-2.0.9
 cd bin
 ./server.sh
 ```
-- [getting started udemy](https://www.udemy.com/orientdb-getting-started)
-- [getting started documentations](http://orientdb.com/docs/last/Tutorial-Introduction-to-the-NoSQL-world.html)
+- tutorial
+  - [getting started udemy](https://www.udemy.com/orientdb-getting-started)
+  - [another tutorial](http://pettergraff.blogspot.kr/2014/01/getting-started-with-orientdb.html)
+  - [getting started documentations](http://orientdb.com/docs/last/Tutorial-Introduction-to-the-NoSQL-world.html)
 - [SQL+](http://orientdb.com/docs/last/SQL-Explain.html)
 - [python driver](https://github.com/orientechnologies/pyorient)
 - example query
