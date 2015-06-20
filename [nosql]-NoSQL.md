@@ -13,3 +13,4 @@
   - [OrientDB](http://orientdb.com/orientdb/)
   - [Titan](http://thinkaurelius.github.io/titan/)
   - [S2Graph](https://github.com/daumkakao/s2graph)
+    - [발표자료 1](http://www.slideshare.net/HBaseCon/use-cases-session-5)
