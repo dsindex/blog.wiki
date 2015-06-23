@@ -4,6 +4,8 @@
   - [go package 만들기](http://www.pyrasis.com/book/GoForTheReallyImpatient/Unit39)
   - [install vim-go](https://github.com/fatih/vim-go)
   - [set finalizer](https://gist.github.com/deltamobile/6511901)
+  - [go parallel](http://www.goinggo.net/2014/01/concurrency-goroutines-and-gomaxprocs.html)
+  - [go channel](http://guzalexander.com/2013/12/06/golang-channels-tutorial.html)
 - [sample test code](https://github.com/dsindex/blog/blob/master/hello.go)
 - [web framework beego](http://beego.me/quickstart)
 - [cgo](https://golang.org/cmd/cgo/)
