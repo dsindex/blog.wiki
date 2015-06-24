@@ -8,7 +8,10 @@
     - [parallelism vs concurrency](https://wiki.haskell.org/Parallelism_vs._Concurrency)
     - [parallelism vs concurrency what is the difference](http://stackoverflow.com/questions/1050222/concurrency-vs-parallelism-what-is-the-difference)
   - [go channel](http://guzalexander.com/2013/12/06/golang-channels-tutorial.html)
-- [sample test code](https://github.com/dsindex/blog/blob/master/hello.go)
+- sample code
+  - [test code](https://github.com/dsindex/blog/blob/master/hello.go)
+  - [stack](https://github.com/dsindex/blog/blob/master/stack.go)
+  - [queue](https://github.com/dsindex/blog/blob/master/queue.go)
 - [web framework beego](http://beego.me/quickstart)
 - [cgo](https://golang.org/cmd/cgo/)
   - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
