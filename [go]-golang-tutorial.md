@@ -7,7 +7,10 @@
   - [go parallelism](http://www.goinggo.net/2014/01/concurrency-goroutines-and-gomaxprocs.html)
     - [parallelism vs concurrency](https://wiki.haskell.org/Parallelism_vs._Concurrency)
     - [parallelism vs concurrency what is the difference](http://stackoverflow.com/questions/1050222/concurrency-vs-parallelism-what-is-the-difference)
-  - [go channel](http://guzalexander.com/2013/12/06/golang-channels-tutorial.html)
+  - go channel
+    - [simple introduction to channel](http://www.abronan.com/introduction-to-goroutines-and-go-channels/)
+    - [introduction to buffered channel](http://openmymind.net/Introduction-To-Go-Buffered-Channels/)
+    - [go channel tutorial](http://guzalexander.com/2013/12/06/golang-channels-tutorial.html)
 - sample code
   - [test code](https://github.com/dsindex/blog/blob/master/hello.go)
   - [stack](https://github.com/dsindex/blog/blob/master/stack.go)
