@@ -11,7 +11,7 @@
 - sample code
   - [test code](https://github.com/dsindex/blog/blob/master/hello.go)
   - [stack](https://github.com/dsindex/blog/blob/master/stack.go)
-  - [queue](https://github.com/dsindex/blog/blob/master/queue.go)
+  - [circular queue](https://github.com/dsindex/blog/blob/master/queue.go)
 - [web framework beego](http://beego.me/quickstart)
 - [cgo](https://golang.org/cmd/cgo/)
   - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
