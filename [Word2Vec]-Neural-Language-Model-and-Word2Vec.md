@@ -24,6 +24,7 @@ LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2
 Vector Space](http://arxiv.org/pdf/1301.3781.pdf) 
   - [Distributed Representations of Words and Phrases
 and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
+    - [hierarchical softmax](https://yinwenpeng.wordpress.com/2013/09/26/hierarchical-softmax-in-neural-network-language-model/)
     - [original google word2vec in C](https://code.google.com/p/word2vec/)
     - [gensim word2vec in python](http://radimrehurek.com/2013/09/deep-learning-with-word2vec-and-gensim/)
       - [optimization](http://radimrehurek.com/2013/09/word2vec-in-python-part-two-optimizing/)
