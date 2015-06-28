@@ -7,6 +7,7 @@
   - [go parallelism](http://www.goinggo.net/2014/01/concurrency-goroutines-and-gomaxprocs.html)
     - [parallelism vs concurrency](https://wiki.haskell.org/Parallelism_vs._Concurrency)
     - [parallelism vs concurrency what is the difference](http://stackoverflow.com/questions/1050222/concurrency-vs-parallelism-what-is-the-difference)
+  - [pass slice to function](http://stackoverflow.com/questions/20195296/golang-append-a-item-in-slice)
   - go channel
     - [simple introduction to channel](http://www.abronan.com/introduction-to-goroutines-and-go-channels/)
     - [introduction to buffered channel](http://openmymind.net/Introduction-To-Go-Buffered-Channels/)
