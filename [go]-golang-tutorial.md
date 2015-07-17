@@ -23,3 +23,4 @@
   - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
   - [pass c structure to go](http://stackoverflow.com/questions/28925179/cgo-how-to-pass-struct-array-from-c-to-go)
   - [cgo wiki](https://github.com/golang/go/wiki/cgo)
+  - [json marshal](http://stackoverflow.com/questions/26327391/golang-json-marshalstruct-returns)
