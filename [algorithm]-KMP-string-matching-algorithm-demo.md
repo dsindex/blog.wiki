@@ -1,0 +1,24 @@
+- [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
+- [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
+
+```
+text      : abcabcabcabda
+pattern   : abcabd
+shift          abcabd               
+compare          |
+   
+1) 'c'에서 mismatch
+2) 'c'를 제외하고, substring 'abcab'에서 prefix == suffix 조건을 만족하는 것을 찾으면 'ab'
+3) suffix의 해당 'ab' position으로 shift
+4) 'c' 포지션에서 다시 comparison 진행
+
+핵심 아이디어는,  
+"mismatch 앞 부분 문자열의 prefix와 suffix가 같은 경우, suffix의 앞쪽에서는 절대로 pattern matching이 발생할 수 없다" 
+
+당연하겠지만, pattern이 매칭되려면 가장 앞 문자부터 매칭되어야한다. 
+따라서, mismatch되기 전까지의 substring에서 가장 앞 문자로 시작되는 것이 있으면 거기서 다시 
+pattern 매칭을 시작할수 있을 것이다. 
+그런데, 가장 앞 문자 하나만 고려하지 않고, 가장 앞 두문자를 고려한다면 어떨까? 
+가장 앞 세문자를 고려한다면? 
+이런 컨셉은 mismatch 앞 부분 문자열의 prefix와 suffix가 같은 최장 길이를 통해서 구현되는 것이다. 
+```
