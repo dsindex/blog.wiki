@@ -27,41 +27,44 @@
     cd target
     java -cp deeplearning4j-examples-0.0.3.3.3-SNAPSHOT.jar org.deeplearning4j.iris.IrisExample
     ```
-  - [pylearn2](https://github.com/lisa-lab/pylearn2)
-    - how to install
-    ```
-    install theano
-    install pyYAML
-    git clone https://github.com/lisa-lab/pylearn2.git
-    su -
-    python setup.py develop
-    ```
-    - how to test
-    ```
-    export export PYLEARN2_DATA_PATH=$(your_home)/pylearn2/data
-    cd ~/pylearn2/pylearn2/scripts/datasets
-    python download_mnist.py
-    cd ~/pylearn2/pylearn2/scripts/tutorials/softmax_regression/tests
-    python test_softmaxreg.py
-    cd ~/pylearn2/pylearn2/scripts/tutorials/multilayer_perceptron/tests
-    python test_mlp.py
-    cd ~/pylearn2/pylearn2/scripts/tutorials/stacked_autoencoders/tests
-    python test_dae.py
-    cd ~/pylearn2/pylearn2/scripts/tutorials/convolutional_network/tests
-    python test_convnet.py
-    ```
-    - how to use with CSV
-    ```
-    see http://fastml.com/pylearn2-in-practice/
-    git clone https://github.com/zygmuntz/pylearn2-practice.git
-    cd pylearn2-practice
-    export PYTHONPATH=$PYTHONPATH:.
-    export THEANO_FLAGS=device=cpu
-    python ~/pylearn2/pylearn2/scripts/train.py adult.yaml
-    python predict.py softmax_regression_best.pkl adult/test.csv predictions.txt
-    ```
-  - [awesome RNN](https://github.com/kjw0612/awesome-rnn)
+  - [theano](https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
+    - [keras](https://github.com/fchollet/keras)
+    - [theano-rnn](https://github.com/gwtaylor/theano-rnn)
+    - [pylearn2](https://github.com/lisa-lab/pylearn2)
+      - how to install
+      ```
+      install theano
+      install pyYAML
+      git clone https://github.com/lisa-lab/pylearn2.git
+      su -
+      python setup.py develop
+      ```
+      - how to test
+      ```
+      export export PYLEARN2_DATA_PATH=$(your_home)/pylearn2/data
+      cd ~/pylearn2/pylearn2/scripts/datasets
+      python download_mnist.py
+      cd ~/pylearn2/pylearn2/scripts/tutorials/softmax_regression/tests
+      python test_softmaxreg.py
+      cd ~/pylearn2/pylearn2/scripts/tutorials/multilayer_perceptron/tests
+      python test_mlp.py
+      cd ~/pylearn2/pylearn2/scripts/tutorials/stacked_autoencoders/tests
+      python test_dae.py
+      cd ~/pylearn2/pylearn2/scripts/tutorials/convolutional_network/tests
+      python test_convnet.py
+      ```
+      - how to use with CSV
+      ```
+      see http://fastml.com/pylearn2-in-practice/
+      git clone https://github.com/zygmuntz/pylearn2-practice.git
+      cd pylearn2-practice
+      export PYTHONPATH=$PYTHONPATH:.
+      export THEANO_FLAGS=device=cpu
+      python ~/pylearn2/pylearn2/scripts/train.py adult.yaml
+      python predict.py softmax_regression_best.pkl adult/test.csv predictions.txt
+      ```
   - [caffe](http://caffe.berkeleyvision.org/)
 
 - etc
   - [how to set number of hidden neurons](http://stats.stackexchange.com/questions/181/how-to-choose-the-number-of-hidden-layers-and-nodes-in-a-feedforward-neural-netw)
+  - [awesome RNN](https://github.com/kjw0612/awesome-rnn)
