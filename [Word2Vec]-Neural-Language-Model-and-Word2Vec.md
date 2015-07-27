@@ -18,6 +18,7 @@
   - [NEURAL NETWORK BASED LANGUAGE MODELS FOR HIGHLY INFLECTIVE
 LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2009_nnlm_4.pdf)
   - [Hierarchical Probabilistic Neural Network Language Model](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.9794&rep=rep1&type=pdf)
+  - [RNN Language Model](http://rnnlm.org/)
 
 3. Word2Vec
   - [Efficient Estimation of Word Representations in
