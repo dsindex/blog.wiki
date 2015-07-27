@@ -32,6 +32,7 @@
       - how to install
       ```
       HDF5 https://www.hdfgroup.org/HDF5/release/obtainsrc.html#conf
+        ld.so.conf <- /usr/local/hdf5/lib
       pip install h5py
       theano
       pyyaml
