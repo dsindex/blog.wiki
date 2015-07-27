@@ -3,6 +3,7 @@
   - for NLP-ers
     - [Deep Learning for NLP](http://www.slideshare.net/roelofp/041114-dl-nlpwordembeddings)
     - [Deep Learning for NLP, stanford](http://nlp.stanford.edu/courses/NAACL2013/NAACL2013-Socher-Manning-DeepLearning.pdf)
+    - [Machine Translation using RNN](https://github.com/dsindex/blog/wiki/%5Bmachine-translation%5D-introduction-to-machine-translation)
 
 - implementations
   - [libdeep](https://github.com/bashrc/libdeep)
@@ -59,6 +60,7 @@
     python ~/pylearn2/pylearn2/scripts/train.py adult.yaml
     python predict.py softmax_regression_best.pkl adult/test.csv predictions.txt
     ```
+  - [awesome RNN](https://github.com/kjw0612/awesome-rnn)
   - [caffe](http://caffe.berkeleyvision.org/)
 
 - etc
