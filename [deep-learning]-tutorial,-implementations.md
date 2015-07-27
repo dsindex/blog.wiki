@@ -34,6 +34,7 @@
       HDF5 https://www.hdfgroup.org/HDF5/release/obtainsrc.html#conf
         ./configure --prefix=/usr/local
         ld.so.conf <- /usr/local/hdf5/lib
+        * reference : https://januverma.wordpress.com/2014/07/08/hdf5-to-json-converter-in-python/
       pip install h5py
       theano
       pyyaml
