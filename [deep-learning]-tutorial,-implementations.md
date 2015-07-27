@@ -29,6 +29,13 @@
     ```
   - [theano](https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
     - [keras](https://github.com/fchollet/keras)
+      - how to install
+      ```
+      HDF5 https://www.hdfgroup.org/HDF5/release/obtainsrc.html#conf
+      pip install h5py
+      theano
+      pyyaml
+      ```
     - [theano-rnn](https://github.com/gwtaylor/theano-rnn)
     - [pylearn2](https://github.com/lisa-lab/pylearn2)
       - how to install
