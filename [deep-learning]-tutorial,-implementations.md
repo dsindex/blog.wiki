@@ -29,6 +29,7 @@
     ```
   - [theano](https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
     - [keras](https://github.com/fchollet/keras)
+      - [documentation](http://keras.io/)
       - how to install
       ```
       HDF5 https://www.hdfgroup.org/HDF5/release/obtainsrc.html#conf
