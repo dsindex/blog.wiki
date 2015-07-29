@@ -1,8 +1,11 @@
 - tutorial
   - [best summary](http://www.toptal.com/machine-learning/an-introduction-to-deep-learning-from-perceptrons-to-deep-networks) i'd ever seen
   - for NLP-ers
-    - [Deep Learning for NLP](http://www.slideshare.net/roelofp/041114-dl-nlpwordembeddings)
     - [Deep Learning for NLP, stanford](http://nlp.stanford.edu/courses/NAACL2013/NAACL2013-Socher-Manning-DeepLearning.pdf)
+    - [Deep Learning for NLP, lecture note 1](http://cs224d.stanford.edu/lecture_notes/LectureNotes1.pdf)
+    - [Deep Learning for NLP, lecture note 2](http://cs224d.stanford.edu/lecture_notes/LectureNotes2.pdf)
+    - [Deep Learning for NLP, lecture note 3](http://cs224d.stanford.edu/lecture_notes/LectureNotes3.pdf)
+    - [Deep Learning for NLP, introduction to word embeddings](http://www.slideshare.net/roelofp/041114-dl-nlpwordembeddings)
     - [Machine Translation using RNN](https://github.com/dsindex/blog/wiki/%5Bmachine-translation%5D-introduction-to-machine-translation)
 
 - implementations
