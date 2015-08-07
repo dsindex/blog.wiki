@@ -41,10 +41,10 @@ visit http://your_address:7474/
   ```
   - relationships
   ```
-  :START_ID(Person),parent,:END_ID(Person)
+  :START_ID(Person),relname,:END_ID(Person)
   1,"parent",0
   10,"parent",0
   100,"parent",2
   ....
-  => relation type 필드는 생략해도 무관
+  => START_ID,END_ID 사이 필드는 relationship의 properties, 생략가능하다.
   ```
