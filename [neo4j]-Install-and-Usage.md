@@ -24,7 +24,7 @@ visit http://your_address:7474/
 - [try online](http://console.neo4j.org/)
 - bulk insert
   - [create nodes bulk upload with csv](http://neo4j.com/docs/stable/query-load-csv.html#load-csv-import-data-from-a-csv-file)
-  - [create relationships]
+  - create relationships
     - [cyper query](http://neo4j.com/docs/stable/query-create.html) 
     - [rest api](http://neo4j.com/docs/stable/rest-api-relationships.html#rest-api-create-relationship)
 - bulk insert using 'neo4j-import'
