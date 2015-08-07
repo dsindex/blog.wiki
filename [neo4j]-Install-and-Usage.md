@@ -22,7 +22,29 @@ or
 visit http://your_address:7474/
 ```  
 - [try online](http://console.neo4j.org/)
-- [create nodes bulk upload with csv](http://neo4j.com/docs/stable/query-load-csv.html#load-csv-import-data-from-a-csv-file)
-- [create relationships]
-  - [cyper query](http://neo4j.com/docs/stable/query-create.html) 
-  - [rest api](http://neo4j.com/docs/stable/rest-api-relationships.html#rest-api-create-relationship)
+- bulk insert
+  - [create nodes bulk upload with csv](http://neo4j.com/docs/stable/query-load-csv.html#load-csv-import-data-from-a-csv-file)
+  - [create relationships]
+    - [cyper query](http://neo4j.com/docs/stable/query-create.html) 
+    - [rest api](http://neo4j.com/docs/stable/rest-api-relationships.html#rest-api-create-relationship)
+- bulk insert using 'neo4j-import'
+  - command
+```
+./bin/neo4j-import --into ./data/person.db --nodes person.csv --relationships:HAS_PARENT parent_rel.csv --skip-bad-relationships true --stacktrace true 
+```
+  - nodes
+```
+id:id(Person),name,synonyms,job,age:int,....,homepage,:LABEL
+1,홍길동,동해번쩍,괴도,25,....,http://....,Person
+....
+```
+  - relationships
+```
+:START_ID(Person),parent,:END_ID(Person)
+1,"parent",0
+10,"parent",0
+100,"parent",2
+....
+
+=> relation type 필드는 생략해도 무관
+```
