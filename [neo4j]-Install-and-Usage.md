@@ -22,7 +22,9 @@ or
 visit http://your_address:7474/
 ```  
 - [try online](http://console.neo4j.org/)
-- [fulltext indexing](http://jexp.de/blog/2014/03/full-text-indexing-fts-in-neo4j-2-0/)
+- fulltext indexing
+  - [manual](http://neo4j.com/docs/snapshot/rest-api-configurable-auto-indexes.html)
+  - [example](http://jexp.de/blog/2014/03/full-text-indexing-fts-in-neo4j-2-0/)
 - bulk insert
   - [create nodes bulk upload with csv](http://neo4j.com/docs/stable/query-load-csv.html#load-csv-import-data-from-a-csv-file)
   - create relationships
