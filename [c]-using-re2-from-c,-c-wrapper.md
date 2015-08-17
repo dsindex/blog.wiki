@@ -40,7 +40,7 @@ void destroy_cre2(cre2_regexp_t* rex)
     cre2_delete(rex);
 }
 
-const char* match_cre2(cre2_regexp_t* rex, const char* text)
+const char* match_cre2(cre2_regexp_t* rex, const char* text, int* begin, int* len)
 {
     cre2_string_t   input = { .data = text, .length = strlen(text)+1 };
     int             nmatch  = 1;
@@ -55,13 +55,8 @@ const char* match_cre2(cre2_regexp_t* rex, const char* text)
 
     cre2_strings_to_ranges(text, ranges, strings, nmatch);
 
-    int begin, len;
-    begin = ranges[0].start;
-    len   = ranges[0].past - ranges[0].start;
-    fprintf(stdout, "begin = %d\n", begin);
-    fprintf(stdout, "len = %d\n", len);
-
-    fprintf(stdout, "input.data = %s\n", input.data);
+    *begin = ranges[0].start;
+    *len   = ranges[0].past - ranges[0].start;
     return input.data;
 }
 
@@ -72,18 +67,23 @@ int main (int argc, const char *const argv[])
     const char*     pattern;
     const char*     text;
     const char*     p;
+    int             begin;
+    int             len;
 
     pattern = "(다음|다음검색)";
     rex = build_cre2(pattern);
     if( !rex ) return 1;
 
     text = "...다음검색을하다다음에";
-    p = match_cre2(rex, text);
+    p = match_cre2(rex, text, &begin, &len);
     while( p ) {
-        p = match_cre2(rex, p);
+        fprintf(stdout, "begin = %d\n", begin);
+        fprintf(stdout, "len = %d\n", len);
+        p = match_cre2(rex, p, &begin, &len);
     }
 
     destroy_cre2(rex);
+
 }
 
 ```
