@@ -1,4 +1,4 @@
-- refer to forked [syntree](https://github.com/dsindex)
+- refer to forked [syntree](https://github.com/dsindex/syntree)
 - phrase structure tree(constituent tree)
 ```
 ; 가계부의 틀이 달라지고 있다.
