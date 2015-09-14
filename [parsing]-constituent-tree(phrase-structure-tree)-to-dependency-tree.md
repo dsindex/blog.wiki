@@ -61,3 +61,5 @@
 10	색의	색/NNG + 의/JKG	NP_MOD	11
 11	조화다.	조화/NNG + 이/VCP + 다/EF + ./SF	VNP	0
 ```
+- etc
+  - [visualizer for the Sejong Tree Bank](https://github.com/dsindex/blog/wiki/%5Bparsing%5D-visualizer-for-the-Sejong-Tree-Bank)
