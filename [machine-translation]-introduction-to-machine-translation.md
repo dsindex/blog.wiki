@@ -2,5 +2,4 @@
 - [Introduction to Neural Machine Translation with GPUs (part 1)](http://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-with-gpus/)
 - [Introduction to Neural Machine Translation with GPUs (part 2)](http://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-2/)
 - [Introduction to Neural Machine Translation with GPUs (part 3)](http://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/)
-
-- [query reformulation using matchine translation system](http://www.slideshare.net/deview/242-52779038)
+- [Application : query reformulation using matchine translation system](http://www.slideshare.net/deview/242-52779038)
