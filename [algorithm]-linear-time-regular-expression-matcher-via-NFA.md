@@ -2,3 +2,4 @@
   - C wrapper [cre2](https://github.com/marcomaggi/cre2)
   - pure Java [re2j](https://github.com/google/re2j)
 - [A Beautiful Linear Time Python Regex Matcher via NFA](https://www.guiguan.net/a-beautiful-linear-time-python-regex-matcher-via-nfa/)
+- [Regular Expression Matching Can Be Simple And Fast](https://swtch.com/~rsc/regexp/regexp1.html)
