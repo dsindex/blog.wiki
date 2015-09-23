@@ -216,7 +216,10 @@ int main(int    argc, char  *argv[])
 밤\s*\d+\s*~\s*새벽\s*\d+시
 만\s*\d+세
 utc\s*-\s*\d[\d:]*
+
 ....
 
-
 ```
+- be carefull using '.+' operator in regular expressions
+  - because re2 uses NFA(simulate possible path and merge strategy), '.+' operator makes it too slow.
+  - use '.{0,n}' instead.
