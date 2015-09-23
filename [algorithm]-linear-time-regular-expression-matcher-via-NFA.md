@@ -2,6 +2,7 @@
   - C wrapper [cre2](https://github.com/marcomaggi/cre2)
   - pure Java [re2j](https://github.com/google/re2j)
   - back reference는 지원하지 않는다.
+  - [cre2 사용법](https://github.com/dsindex/blog/wiki/%5Bc%5D-using-re2-from-c,-c-wrapper)
 - [A Beautiful Linear Time Python Regex Matcher via NFA](https://www.guiguan.net/a-beautiful-linear-time-python-regex-matcher-via-nfa/)
 - [Regular Expression Matching Can Be Simple And Fast](https://swtch.com/~rsc/regexp/regexp1.html)
 - [Are Regular Expressions Fast](http://searchivarius.org/blog/are-regular-expressions-fast)
