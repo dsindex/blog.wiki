@@ -1,5 +1,7 @@
 - C++로 구현된 linear time regular expression matcher [re2](https://github.com/google/re2)
   - C wrapper [cre2](https://github.com/marcomaggi/cre2)
   - pure Java [re2j](https://github.com/google/re2j)
+  - back reference는 지원하지 않는다.
 - [A Beautiful Linear Time Python Regex Matcher via NFA](https://www.guiguan.net/a-beautiful-linear-time-python-regex-matcher-via-nfa/)
 - [Regular Expression Matching Can Be Simple And Fast](https://swtch.com/~rsc/regexp/regexp1.html)
+- [Are Regular Expressions Fast](http://searchivarius.org/blog/are-regular-expressions-fast)
