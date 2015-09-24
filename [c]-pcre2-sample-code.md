@@ -1,7 +1,7 @@
 - [pcre2 git](https://github.com/luvit/pcre2)
-  - [download pcre2 10.10](ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre2-10.10.tar.gz)
+  - [download pcre2 10.20](ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre2-10.20.tar.gz)
   ```
-  cd pcre2-10.10
+  cd pcre2-10.20
   ./configure
   make
   make install
