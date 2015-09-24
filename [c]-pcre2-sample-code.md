@@ -7,4 +7,5 @@
   make install
   ```
 - [manual](ftp://ftp.exim.org/pub/pcre/Testing/PCRE2_proposal.pdf)
+- [sample code 1](http://c-programming-blog.blogspot.kr/2015/05/pcre2-simple-sample-program.html)
 
