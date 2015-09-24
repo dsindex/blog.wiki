@@ -270,3 +270,14 @@ utc\s*-\s*\d[\d:]*
 1   208 212 9일
   ```
   - it seems something weired 
+  - it's because pcre2 is sensitive to regular expression sequences 
+  ```
+  regs = \d+분|\d+월|\d+명|\d+일|\d+년|\d+년\s*\d+월\s*\d+일
+  string = '2005년 4월 10일' 
+  match = '2005년'
+
+  regs = \d+년\s*\d+월\s*\d+일|\d+분|\d+월|\d+명|\d+일|\d+년
+  string = '2005년 4월 10일'
+  match = '2005년 4월 10일'
+  ```
+  - how to resolve this problem?
