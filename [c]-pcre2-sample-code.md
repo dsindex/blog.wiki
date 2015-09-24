@@ -280,4 +280,5 @@ utc\s*-\s*\d[\d:]*
   string = '2005년 4월 10일'
   match = '2005년 4월 10일'
   ```
+  - you can test pcre2 regular expression match [here](https://regex101.com/)
   - how to resolve this problem?
