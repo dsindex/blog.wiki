@@ -66,7 +66,7 @@ static char* read_regs(char* regs_file)
         return NULL;
     }
 
-    strcat(pattern, "(");
+    *pattern = '\0';
 
     cnt_line = 0;
     while(fgets(string, PCRE_VAL_SIZE, fp) != NULL) {
@@ -83,7 +83,7 @@ static char* read_regs(char* regs_file)
             continue;
 
         // re-sizing
-        if( limit - size <= 10 ) {
+        if( limit - size <= 100 ) {
             capa = capa * 2;
             limit = capa + limit;
             realloc_ptr = realloc(pattern, capa * 2);
@@ -106,8 +106,6 @@ static char* read_regs(char* regs_file)
 
         cnt_line++;
     }
-
-    strcat(pattern, ")");
 
     fclose(fp);
     return pattern;
