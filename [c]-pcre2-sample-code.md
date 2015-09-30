@@ -6,7 +6,14 @@
   make
   make install
   ```
-- [manual](ftp://ftp.exim.org/pub/pcre/Testing/PCRE2_proposal.pdf)
+- references
+  - [manual](http://man7.org/linux/man-pages/man3/pcreapi.3.html)
+  - [sample code, pcre](http://www.mitchr.me/SS/exampleCode/AUPG/pcre_example.c.html)
+  - [sample code, pcre2](http://svn.apache.org/repos/asf/tomcat/jk/trunk/native/iis/pcre/pcredemo.c)
+  - [pcre offset vector size](http://stackoverflow.com/questions/11993966/pcre-offset-vector-multiple-of-3)
+  - [differences b/w pcre and pcre2](ftp://ftp.exim.org/pub/pcre/Testing/PCRE2_proposal.pdf) 
+  - [pcre2posix](http://man7.org/linux/man-pages/man3/pcreposix.3.html)
+  - [regexec() provides only first match](http://stackoverflow.com/questions/16417454/why-regexec-in-posix-c-always-return-the-first-match-how-can-it-return-all-mat)
 - pcre.h
 ```c
 #ifdef __cplusplus
@@ -158,7 +165,7 @@ void match_pcre(pcre2_code* re, char* string)
     char                chr;
 
     fprintf(stdout, "%s\n", string);
-    match_data = pcre2_match_data_create(20, NULL);
+    match_data = pcre2_match_data_create(3*10, NULL);
     rc = pcre2_match(re, (PCRE2_SPTR)string, -1, 0, 0, match_data, NULL);
     if( rc > 0 ) {
         ovector = pcre2_get_ovector_pointer(match_data);
