@@ -272,10 +272,9 @@ utc\s*-\s*\d[\d:]*
 
 - pcre2
 0   208 212 9일
-1   208 212 9일
   ```
   - it seems something weired 
-  - it's because pcre2 is sensitive to regular expression sequences 
+  - it's because pcre2 always provide first match(return) and not provide longest match 
   ```
   regs = \d+분|\d+월|\d+명|\d+일|\d+년|\d+년\s*\d+월\s*\d+일
   string = '2005년 4월 10일' 
@@ -287,3 +286,5 @@ utc\s*-\s*\d[\d:]*
   ```
   - you can test pcre2 regular expression match [here](https://regex101.com/)
   - how to resolve this problem?
+    - first, repeat matching at the end of previous matching position
+    - second, use POSIX regexec() for longest match 
