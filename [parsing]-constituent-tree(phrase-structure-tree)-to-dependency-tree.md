@@ -6,6 +6,7 @@
 - construct binary tree
 - print constituent tree ( filtering )
 - print dependency tree
+- print embedded phrase/clause tree
 ```
 - input file format
 ```
