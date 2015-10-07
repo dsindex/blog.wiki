@@ -1,0 +1,14 @@
+- [Wapiti](https://wapiti.limsi.fr/manual.html)
+- how to
+```
+git clone https://github.com/Jekub/Wapiti.git
+cd Wapiti
+make
+./wapiti --help
+
+[train]
+./wapiti train -p dat/nppattern.txt dat/nptrain.txt npmodel
+
+[test]
+
+```
