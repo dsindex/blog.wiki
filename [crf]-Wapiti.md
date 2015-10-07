@@ -9,6 +9,7 @@ make
 [train]
 ./wapiti train -p dat/nppattern.txt dat/nptrain.txt npmodel
 
-[test]
+[label]
+./wapiti label -m npmodel -s dat/nptest.txt nptest.txt.out
 
 ```
