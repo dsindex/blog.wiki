@@ -13,3 +13,4 @@ make
 ./wapiti label -m npmodel -s dat/nptest.txt nptest.txt.out
 
 ```
+- [python wrapper](https://github.com/adsva/python-wapiti)
