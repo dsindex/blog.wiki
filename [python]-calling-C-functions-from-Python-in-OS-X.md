@@ -52,3 +52,16 @@
 	/Library/Frameworks/Python.framework/Versions/2.7/Python (compatibility version 2.7.0, current version 2.7.0)
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1213.0.0)
 ```
+- 위 해결책보다 더 깔끔한 방법
+  - [please use -undefined dynamic_lookup](http://blog.tim-smith.us/2015/09/python-extension-modules-os-x/)
+  - [use .so instead of .dylib](http://stackoverflow.com/questions/2488016/how-to-make-python-load-dylib-on-osx)
+  - sample Makefile.am
+  ```
+  python_inc = ${python}
+  lib_LTLIBRARIES = libpyxxx.la
+  libpyxxx_la_SOURCES = pyxxx.c
+  libpyxxx_la_LDFLAGS = -all -avoid-version -undefined dynamic_lookup -fPIC
+  libpyxxx_la_LIBADD =  
+  libpyxxx_la_CFLAGS = -Wall -fno-strict-aliasing  -I$(python_inc)
+  ```
+  - copy libpyxxx.dylib to libpyxxx.so and import
