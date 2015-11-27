@@ -1,16 +1,5 @@
-- [Wapiti](https://wapiti.limsi.fr/manual.html)
-- how to
-```
-git clone https://github.com/Jekub/Wapiti.git
-cd Wapiti
-make
-./wapiti --help
-
-[train]
-./wapiti train -p dat/nppattern.txt dat/nptrain.txt npmodel
-
-[label]
-./wapiti label -m npmodel -s dat/nptest.txt nptest.txt.out
-
-```
-- [python wrapper](https://github.com/adsva/python-wapiti)
+- [Wapiti alternative](https://github.com/dsindex/Wapiti)
+    - combine [Wapiti](https://github.com/Jekub/Wapiti), [Wapiti Python wrapper](https://github.com/adsva/python-wapiti) and [CQDB](https://github.com/ninjin/cqdb)
+    - process line by line not file
+    - use CQDB for fast lookup feature string to id(label mode only)
+    
