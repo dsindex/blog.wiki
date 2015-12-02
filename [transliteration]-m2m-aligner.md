@@ -19,7 +19,7 @@
 
 2. m2m aligner
 
-  ./m2m_aligner --maxX 4 --maxY 4  --delX  --delY -i input.txt
+  ./m2m_aligner --maxX 3 --maxY 3 -i input.txt
 
 3. aligned data
   test.txt.m-mAlign.2-2.1-best.conYX.align
