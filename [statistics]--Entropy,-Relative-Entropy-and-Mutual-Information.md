@@ -65,5 +65,6 @@
  ..... 
 ``` 
   - 이렇게 데이터가 모아졌다면, 쉽게  MI(noun1, noun2)를 계산할 수 있을 것다. (MI가 계산되면 대략 어떤 임계치 이상만 '밀접한 관련이 있다'라고 정해서 뽑으면 된다) 
-  
+  - PMI와 t-score의 차이를 설명
+    - [참조](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.160.9846&rep=rep1&type=pdf)
   
