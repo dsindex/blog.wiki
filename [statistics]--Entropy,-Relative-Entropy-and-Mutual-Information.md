@@ -52,6 +52,7 @@
   ![entropy_11](https://dl.dropboxusercontent.com/u/5061852/entropy_11.jpg)
 
 * 만약 어떤 두 명사 사이의 MI를 계산하려고 한다면?
+  - 일반적으로 MI라고 하지만 정확하게는 PMI라고 한다. 
   - [point-wise mutual information](https://en.wikipedia.org/wiki/Pointwise_mutual_information)
   - 출처는 `http://register.itfind.or.kr/Report/200201/ETRI/ETRI-0899/ETRI-0899.pdf`인데 지금은 접근이 안된다.  
   ![entropy_12](https://dl.dropboxusercontent.com/u/5061852/entropy_12.jpg)
@@ -64,7 +65,7 @@
  noun3 noun10
  ..... 
 ``` 
-  - 이렇게 데이터가 모아졌다면, 쉽게  MI(noun1, noun2)를 계산할 수 있을 것다. (MI가 계산되면 대략 어떤 임계치 이상만 '밀접한 관련이 있다'라고 정해서 뽑으면 된다) 
+  - 이렇게 데이터가 모아졌다면, 쉽게  PMI(noun1, noun2)를 계산할 수 있을 것다. (PMI가 계산되면 대략 어떤 임계치 이상만 '밀접한 관련이 있다'라고 정해서 뽑으면 된다) 
   - PMI와 t-score의 차이를 설명
     - [참조](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.160.9846&rep=rep1&type=pdf)
   
