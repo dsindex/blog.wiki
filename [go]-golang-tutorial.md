@@ -14,6 +14,7 @@
     - [go channel tutorial](http://guzalexander.com/2013/12/06/golang-channels-tutorial.html)
     - [closing channels](https://gobyexample.com/closing-channels)
     - [stopping-it-all-in-go](http://www.hydrogen18.com/blog/stopping-it-all-in-go.html)
+      - core concept : `1 WaitGroup and shutdown channel for 1 go routine`
     - [curious-channels](http://dave.cheney.net/2013/04/30/curious-channels)
 - sample code
   - [test code](https://github.com/dsindex/blog/blob/master/hello.go)
