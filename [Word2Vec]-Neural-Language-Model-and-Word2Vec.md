@@ -86,3 +86,5 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
 5. Related Topics
  - [from word2vec to doc2vec](http://eng.kifi.com/from-word2vec-to-doc2vec-an-approach-driven-by-chinese-restaurant-process/) 
  - [distributional semantics and word2vec](http://www.reddit.com/r/MachineLearning/comments/20my9s/from_word2vec_to_doc2vec_an_approach_driven_by/?utm_source=twitterfeed&utm_medium=twitter)
+ - [From Word Embeddings To Document Distances](http://jmlr.org/proceedings/papers/v37/kusnerb15.pdf)
+   - [WMD implementation](https://github.com/mkusner/wmd)
