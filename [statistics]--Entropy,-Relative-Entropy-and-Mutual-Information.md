@@ -67,13 +67,11 @@
 ``` 
   - 이렇게 데이터가 모아졌다면, 쉽게  PMI(noun1, noun2)를 계산할 수 있을 것다. (PMI가 계산되면 대략 어떤 임계치 이상만 '밀접한 관련이 있다'라고 정해서 뽑으면 된다) 
   - PMI와 Pointwise t-score의 차이를 설명
-    - [참조](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.160.9846&rep=rep1&type=pdf)
     - MI와 t-score는 random variable X, Y에 대해서 계산되는 값이다. 
     - 하지만, corpus linguistics에서는 두 단어 x, y 사이의 MI, t-score 값을 계산해서 사용해야한다.
     - PMI(Pointwise Mutual Information), Pointwise t-score 개념
     - PMI('검색', '엔진'), t-score('검색', '엔진')
     - 어떻게 계산하는가? 
-    - 12페이지 참조
     - PMI의 경우는 
     ```
     N : 전체 word의 수, 말 그대로 corpus에 존재하는 모든 단어의 수(중복허용)
@@ -90,11 +88,6 @@
     ```
     - Pointwise t-score의 경우는 
     ```
-    Pointwise t-score = log { {OCF - ECF} / root(ECF) }
+    Pointwise t-score = {OCF - ECF} / { root(freq(x,y)) / N }
     ```
     - 결국, N, freq(x, y), freq(x), freq(y) 값을 알면, PMI와 Pointwise t-score 계산이 가능하다. 
-    - 그런데, [Collocation Extraction and Text Analysis: Different Types of Colloca- tions and Different Genres](http://www.ida.liu.se/~sarst/compound-ws/papers/pivovarova_yagunova.pdf)에서는 아래와 같이 사용 
-    ```
-    Pointwise t-score = log { {OCF - ECF} / root(OCF) }
-    ```
-    - 이 수식의 출처는 [stubbs-1995](https://www.uni-trier.de/fileadmin/fb2/ANG/Linguistik/Stubbs/stubbs-1995-cause-trouble.pdf)
