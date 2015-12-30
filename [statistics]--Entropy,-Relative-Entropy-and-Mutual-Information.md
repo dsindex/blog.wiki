@@ -94,4 +94,8 @@
     Pointwise t-score = log { {OCF - ECF} / root(ECF) }
     ```
     - 결국, N, freq(x, y), freq(x), freq(y) 값을 알면, PMI와 Pointwise t-score 계산이 가능하다. 
-  
+    - 그런데, [Collocation Extraction and Text Analysis: Different Types of Colloca- tions and Different Genres](http://www.ida.liu.se/~sarst/compound-ws/papers/pivovarova_yagunova.pdf)에서는 아래와 같이 사용 
+    ```
+    Pointwise t-score = log { {OCF - ECF} / root(OCF) }
+    ```
+    - 이 수식의 출처는 [stubbs-1995](https://www.uni-trier.de/fileadmin/fb2/ANG/Linguistik/Stubbs/stubbs-1995-cause-trouble.pdf)
