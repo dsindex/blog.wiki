@@ -21,6 +21,7 @@
   - [stack](https://github.com/dsindex/blog/blob/master/stack.go)
   - [circular queue](https://github.com/dsindex/blog/blob/master/queue.go)
   - [multiplexing using multiple go routine, WaitGroup, channel](https://github.com/dsindex/blog/blob/master/multiplexing.go)
+  - [fetch url and json unmarshalling](https://github.com/dsindex/blog/blob/master/fetch_url.go)
 - [web framework beego](http://beego.me/quickstart)
 - [cgo](https://golang.org/cmd/cgo/)
   - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
