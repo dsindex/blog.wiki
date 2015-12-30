@@ -72,6 +72,7 @@
     - PMI(Pointwise Mutual Information), Pointwise t-score 개념
     - PMI('검색', '엔진'), t-score('검색', '엔진')
     - 어떻게 계산하는가? 
+    - [stubbs-1995](https://www.uni-trier.de/fileadmin/fb2/ANG/Linguistik/Stubbs/stubbs-1995-cause-trouble.pdf) 논문 참조
     - PMI의 경우는 
     ```
     N : 전체 word의 수, 말 그대로 corpus에 존재하는 모든 단어의 수(중복허용)
