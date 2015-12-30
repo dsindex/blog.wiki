@@ -84,10 +84,9 @@
     여기서 p(x,y)/p(x)p(y)를 아래와 같이 다시 써본다. 
 
     { freq(x,y)/N } / { { freq(x)/N } * { freq(y)/N } }
-    = freq(x, y) / { { freq(x) * freq(y) } / N }
-
-    freq(x, y) = observed co-occurrence frequency = OCF
-    { { freq(x) * freq(y) } / N } = expected co-occurrence frequency = ECF
+    
+    freq(x, y)/N = observed co-occurrence frequency = OCF
+    freq(x)/N * freq(y)/N  = expected co-occurrence frequency = ECF
     ```
     - Pointwise t-score의 경우는 
     ```
