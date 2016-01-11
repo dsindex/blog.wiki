@@ -1,6 +1,7 @@
 - [download and install](https://golang.org/dl/)
 - [tutorial](https://golang.org/doc/)
   - [The Go Programming Language](http://www.gopl.io/)
+  - [예제로 살펴보는 Go 언어](http://play.joinc.co.kr/w/GoLang/example/)
   - [golang 시작하기](http://www.joinc.co.kr/modules/moniwiki/wiki.php/man/12/golang/Start)
   - [go package 만들기](http://www.pyrasis.com/book/GoForTheReallyImpatient/Unit39)
   - [install vim-go](https://github.com/fatih/vim-go)
