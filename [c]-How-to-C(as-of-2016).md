@@ -1,1 +1,2 @@
 - [How to C(as of 2016)](https://matt.sh/howto-c)
+- [an example code 'decode.c' in wapiti](https://github.com/dsindex/Wapiti/blob/master/src/decoder.c)
