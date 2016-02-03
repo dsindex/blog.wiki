@@ -30,6 +30,15 @@
     cd target
     java -cp deeplearning4j-examples-0.0.3.3.3-SNAPSHOT.jar org.deeplearning4j.iris.IrisExample
     ```
+  - [tensorflow](https://www.tensorflow.org/)
+    - how to install
+    ```
+    - follow instructions
+    - not available for centos 6 with glibc version < 2.17
+      - need installation from source using bazel
+    ```
+    - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
+    - [keras](https://github.com/fchollet/keras)
   - [theano](https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
     - [keras](https://github.com/fchollet/keras)
       - [documentation](http://keras.io/)
