@@ -34,8 +34,9 @@
     - how to install
     ```
     - use docker image in OSX or Ubuntu
-      - docker usage
+      - docker
         http://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/
+        http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/02
         http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/03
     ```
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
