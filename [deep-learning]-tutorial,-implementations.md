@@ -33,9 +33,8 @@
   - [tensorflow](https://www.tensorflow.org/)
     - how to install
     ```
-    - follow instructions
-    - not available for centos 6 with glibc version < 2.17
-      - need installation from source using bazel
+    - use docker image in OSX or Ubuntu
+      - docker usage : http://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/
     ```
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
     - [keras](https://github.com/fchollet/keras)
