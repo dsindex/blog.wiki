@@ -38,6 +38,7 @@
         http://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/
         http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/02
         http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/03
+        http://www.jamescoyle.net/how-to/1512-export-and-import-a-docker-image-between-nodes
     ```
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
     - [keras](https://github.com/fchollet/keras)
