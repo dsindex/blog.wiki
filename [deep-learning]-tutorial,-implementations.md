@@ -42,6 +42,11 @@
     ```
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
     - [keras](https://github.com/fchollet/keras)
+      - [mlp example with tensorflow backend](https://github.com/dsindex/blog/blob/master/keras_mlp.py)
+      ```
+      vi ~.keras/keras.json
+      {"epsilon": 1e-07, "floatx": "float32", "backend": "tensorflow"}
+      ```
   - [theano](https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
     - [keras](https://github.com/fchollet/keras)
       - [documentation](http://keras.io/)
