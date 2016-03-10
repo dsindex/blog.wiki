@@ -27,7 +27,9 @@
   - [fetch url](https://github.com/adonovan/gopl.io/blob/master/ch1/fetch/main.go)
   - [fetch urls in parallel](https://github.com/adonovan/gopl.io/blob/master/ch1/fetchall/main.go)
   - [simple web server](https://github.com/adonovan/gopl.io/blob/master/ch1/server1/main.go)
-- [web framework beego](http://beego.me/quickstart)
+- web
+  - [nginx with http vs fcgi go application server benchmark](https://gist.github.com/hgfischer/7965620)
+  - [web framework beego](http://beego.me/quickstart)
 - [cgo](https://golang.org/cmd/cgo/)
   - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
   - [pass c structure to go](http://stackoverflow.com/questions/28925179/cgo-how-to-pass-struct-array-from-c-to-go)
