@@ -30,6 +30,7 @@
 - web
   - [nginx with http vs fcgi go application server benchmark](https://gist.github.com/hgfischer/7965620)
   - [nginx, fcgi, go](https://www.socketloop.com/tutorials/nginx-web-server-go)
+  - [nginx as http load balancer](http://nginx.org/en/docs/http/load_balancing.html)
   - [web framework beego](http://beego.me/quickstart)
 - [cgo](https://golang.org/cmd/cgo/)
   - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
