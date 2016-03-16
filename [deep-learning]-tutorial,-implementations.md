@@ -41,6 +41,7 @@
         http://www.jamescoyle.net/how-to/1512-export-and-import-a-docker-image-between-nodes
     ```
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
+    - [mnist example](https://codeonweb.com/@jkshin/tensorflow-mnist-example)
     - [keras](https://github.com/fchollet/keras)
       - [mlp example with tensorflow backend](https://github.com/dsindex/blog/blob/master/keras_mlp.py)
       ```
