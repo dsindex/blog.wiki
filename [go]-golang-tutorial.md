@@ -32,6 +32,7 @@
   - [nginx, fcgi, go](https://www.socketloop.com/tutorials/nginx-web-server-go)
   - [nginx as http load balancer](http://nginx.org/en/docs/http/load_balancing.html)
   - [web framework beego](http://beego.me/quickstart)
+  - [build web application with golang](https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/01.0.html)
 - [cgo](https://golang.org/cmd/cgo/)
   - [cgo example](https://github.com/AlekSi/cgo-by-example/blob/master/main.go)
   - [pass c structure to go](http://stackoverflow.com/questions/28925179/cgo-how-to-pass-struct-array-from-c-to-go)
