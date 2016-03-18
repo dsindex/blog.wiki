@@ -11,12 +11,12 @@
 - 즉, OS X의 터미널에서는 아래와 같이 ubunto container에 떠 있는 web api에 접근 가능
   $ curl http://$(docker-machine ip default):9001
 - 하지만, OS X 자체에 할당된 ip(혹은 localhost)로는 접근이 불가능하다. 
-  $ curl http://localhost:9001
+  $ curl http://${host_ip}:9001
   접근 불가
 - 해결책
   - VirtualBox를 설치한다.
   - 아래 명령어를 실행
   $ VBoxManage controlvm "default" natpf1 "tcp-port9001,tcp,,9001,,9001";
-  $ curl http://localhost:9001
+  $ curl http://${host_ip}:9001
 - 이제 같은 네트웍 상의 다른 서버에서도 접근 가능해진다. 
 ```        
