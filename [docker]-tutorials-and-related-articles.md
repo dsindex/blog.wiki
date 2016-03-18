@@ -5,9 +5,11 @@
 - port forwarding on OS X
 ```
 - OS X에서 docker를 설치하고 ubuntu image를 load
+  $ docker run -i -t -p 9001:9001 image_name
 - ubuntu container에서 redis 등 api를 특정 9001로 열었다면
 - docker VM의 ip는 다음 명령어로 알 수 있음
   $ docker-machine ip default
+  192.168.99.100
 - 즉, OS X의 터미널에서는 아래와 같이 ubunto container에 떠 있는 web api에 접근 가능
   $ curl http://$(docker-machine ip default):9001
 - 하지만, OS X 자체에 할당된 ip(혹은 localhost)로는 접근이 불가능하다. 
