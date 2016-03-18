@@ -32,15 +32,7 @@
     ```
   - [tensorflow](https://www.tensorflow.org/)
     - how to install
-    ```
-    - use docker image in OSX or Ubuntu
-      - docker
-        http://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/
-        http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/02
-        http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/03
-        http://www.jamescoyle.net/how-to/1512-export-and-import-a-docker-image-between-nodes
-        http://www.markhneedham.com/blog/2015/11/08/docker-1-9-port-forwarding-on-mac-os-x/
-    ```
+      - use docker image in OSX or Ubuntu
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
     - [mnist example](https://codeonweb.com/@jkshin/tensorflow-mnist-example)
     - [keras](https://github.com/fchollet/keras)
