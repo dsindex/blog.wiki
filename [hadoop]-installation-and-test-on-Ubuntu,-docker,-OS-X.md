@@ -1,0 +1,11 @@
+- [setting up a single node cluster](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html)
+  - single node에서 가상으로 distributed cluster를 구성하고 테스트
+  - 모든 설정이 끝난 이후, 다시 `docker run` 시도 
+  ```
+  docker run -i -t -p 9001:9001 -p 50070:50070 -p 9000:9000 -p 8088:8088 tensorflow:index.shin
+  /etc/init.d/ssh start
+  /root/hadoop-2.7.2/sbin/start-dfs.sh
+  /root/hadoop-2.7.2/sbin/start-yarn.sh
+  ```
+  - dfs namenode interface : http://192.168.99.100:50070/
+  - yarn resource manager interface : http://192.168.99.100:8088/
