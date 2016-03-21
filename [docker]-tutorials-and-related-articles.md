@@ -1,3 +1,11 @@
+- docker version
+```
+Client:
+  Version:      1.10.3
+  API version:  1.22
+
+* 1.10.3 이상 버전으로 설치
+```
 - tutorial, http://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/
 - Dockerfile , http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/02
 - build, http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter04/03
