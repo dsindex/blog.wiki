@@ -12,3 +12,5 @@
   - [virtual box에서 port forwarding](https://github.com/dsindex/blog/wiki/%5Bdocker%5D-tutorials-and-related-articles)
     - 이걸 설정해야 OS X host ip로 web interface에 접근이 가능하다. 
   - 실제 cluster 전체 설치가 필요한 경우 : [cluster setup](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html)
+
+- [installing oracle java](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
