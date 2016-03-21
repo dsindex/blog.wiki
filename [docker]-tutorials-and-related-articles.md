@@ -21,4 +21,6 @@
   $ VBoxManage controlvm "default" natpf1 "tcp-port9001,tcp,,9001,,9001";
   $ curl http://${host_ip}:9001
 - 이제 같은 네트웍 상의 다른 서버에서도 접근 가능해진다. 
-```        
+```
+  - VBoxManage 명령어 대신 VirtualBox UI에서도 처리가 가능하다. ![](https://dl.dropboxusercontent.com/u/5061852/vbox_port.png)
+        
