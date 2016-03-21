@@ -16,3 +16,8 @@
 - installing java
   - https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get
   - oracle jdk를 사용하면 docker가 hang 상태가 되는 경우 존재. 따라서, open jdk를 사용하자. 
+  ```
+  $ java
+  .....
+  help 스크립트를 출력한 이후, docker container가 hang 상태로~ 
+  ```
