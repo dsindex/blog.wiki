@@ -1,5 +1,5 @@
 - [setting up a single node cluster](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html)
-  - single node에서 가상으로 distributed cluster를 구성하고 테스트
+  - single node에서 가상으로 distributed cluster를 구성
   - 모든 설정이 끝난 이후, 다시 `docker run` 시도 
   ```
   docker run -i -t -p 50070:50070 -p 9000:9000 -p 8088:8088 image_name
