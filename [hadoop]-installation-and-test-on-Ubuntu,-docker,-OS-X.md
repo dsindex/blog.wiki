@@ -21,6 +21,7 @@
 - spark
   - http://why-not-learn-something.blogspot.kr/2015/06/spark-installation-pseudo.html
   - http://mbonaci.github.io/mbo-spark/
+  - http://spark.apache.org/docs/latest/spark-standalone.html
   ```
   /root/spark-1.6.1-bin-without-hadoop/sbin/start-master.sh
   /root/spark-1.6.1-bin-without-hadoop/sbin/start-slave.sh spark://localhost:7077
