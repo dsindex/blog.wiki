@@ -20,6 +20,7 @@
   - 실제 cluster 전체 설치가 필요한 경우 : [cluster setup](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html)
 - spark
   - http://why-not-learn-something.blogspot.kr/2015/06/spark-installation-pseudo.html
+  - http://mbonaci.github.io/mbo-spark/
   ```
   /root/spark-1.6.1-bin-without-hadoop/sbin/start-master.sh
   /root/spark-1.6.1-bin-without-hadoop/sbin/start-slave.sh spark://localhost:7077
