@@ -20,3 +20,12 @@
   - 실제 cluster 전체 설치가 필요한 경우 : [cluster setup](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html)
 - spark
   - http://why-not-learn-something.blogspot.kr/2015/06/spark-installation-pseudo.html
+  ```
+  /root/spark-1.6.1-bin-without-hadoop/sbin/start-all.sh
+  ```
+  - [wordcount example](https://github.com/dsindex/blog/wiki/%5Bspark%5D-word-count-example,-related-articles)
+  ```
+  hadoop fs -put hadoop-2.7.2/etc/hadoop/ ./
+  spark-submit --master yarn --driver-memory 1g --executor-memory 1g --executor-cores 1 --num-executors 5 wordcount.py -f input
+  hadoop fs -ls ./gensim/output
+  ```
