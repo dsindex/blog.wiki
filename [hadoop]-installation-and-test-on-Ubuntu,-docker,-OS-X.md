@@ -26,6 +26,7 @@
   - [wordcount example](https://github.com/dsindex/blog/wiki/%5Bspark%5D-word-count-example,-related-articles)
   ```
   hadoop fs -put hadoop-2.7.2/etc/hadoop/ ./
+  hadoop fs -move hadoop input
   spark-submit --master yarn --driver-memory 1g --executor-memory 1g --executor-cores 1 --num-executors 5 wordcount.py -f input
   hadoop fs -ls ./gensim/output
   ```
