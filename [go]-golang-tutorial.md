@@ -4,7 +4,7 @@
   - [예제로 살펴보는 Go 언어](http://play.joinc.co.kr/w/GoLang/example/)
   - [golang 시작하기](http://www.joinc.co.kr/modules/moniwiki/wiki.php/man/12/golang/Start)
   - [go package 만들기](http://www.pyrasis.com/book/GoForTheReallyImpatient/Unit39)
-  - [OS X에서 개발환경 만들기](https://reachlabkr.wordpress.com/2014/06/10/go-osx-%EC%97%90%EC%84%9C-go-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EB%A7%8C%EB%93%A4%EA%B8%B0/)
+  - [vim-go](https://github.com/fatih/vim-go)
   - [set finalizer](https://gist.github.com/deltamobile/6511901)
   - [go parallelism](http://www.goinggo.net/2014/01/concurrency-goroutines-and-gomaxprocs.html)
     - [parallelism vs concurrency](https://wiki.haskell.org/Parallelism_vs._Concurrency)
