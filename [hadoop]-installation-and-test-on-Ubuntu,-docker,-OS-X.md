@@ -6,7 +6,7 @@
   - version : scala 2.10.4
 - [setting up a single node cluster](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html)
   - single node에서 가상으로 distributed cluster를 구성
-  - 모든 설정이 끝난 이후, 다시 `docker run` 시도 
+  - 모든 설정이 끝난 이후, 다시 `docker run`
   ```
   docker run -i -t --sig-proxy=false -p 50070:50070 -p 9000:9000 -p 8088:8088 -p 8089:8089 image_name
   /etc/init.d/ssh start
@@ -21,12 +21,14 @@
 - spark
   - http://why-not-learn-something.blogspot.kr/2015/06/spark-installation-pseudo.html
   ```
-  /root/spark-1.6.1-bin-without-hadoop/sbin/start-all.sh
+  /root/spark-1.6.1-bin-without-hadoop/sbin/start-master.sh
+  /root/spark-1.6.1-bin-without-hadoop/sbin/start-slave.sh spark://localhost:7077
   ```
+  - spark master interface : http://192.168.99.100:8089/
   - [wordcount example](https://github.com/dsindex/blog/wiki/%5Bspark%5D-word-count-example,-related-articles)
   ```
   hadoop fs -put hadoop-2.7.2/etc/hadoop/ ./
   hadoop fs -move hadoop input
-  spark-submit --master yarn --driver-memory 1g --executor-memory 1g --executor-cores 1 --num-executors 5 wordcount.py -f input
+  spark-submit --master spark://localhost:7077 --driver-memory 1g --executor-memory 1g --executor-cores 1 --num-executors 5 wordcount.py -f input
   hadoop fs -ls ./gensim/output
   ```
