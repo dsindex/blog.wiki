@@ -4,8 +4,9 @@
 - scala
   - http://www.scala-lang.org/download/2.10.4.html
   - version : scala 2.10.4
-- [setting up a single node cluster](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html)
-  - single node에서 가상으로 distributed cluster를 구성
+- hadoop 
+  - http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html
+    - single node에서 가상으로 distributed cluster를 구성
   - 모든 설정이 끝난 이후, 다시 `docker run`
   ```
   docker run -i -t --sig-proxy=false -p 50070:50070 -p 9000:9000 -p 8088:8088 -p 8089:8089 image_name
