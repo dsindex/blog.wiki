@@ -2,3 +2,4 @@
   - [Using neural nets to recognize handwritten digits](http://neuralnetworksanddeeplearning.com/chap1.html)
   - [How the backpropagation algorithm works](http://neuralnetworksanddeeplearning.com/chap2.html)
     - [chain rule](http://calculus.subwiki.org/wiki/Chain_rule_for_partial_differentiation)
+    - [proof of the four fundamental equations](http://neuralnetworksanddeeplearning.com/chap2.html#proof_of_the_four_fundamental_equations_(optional))
