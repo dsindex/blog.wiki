@@ -1,0 +1,1 @@
+- [ebook for neural network and deep learning](http://neuralnetworksanddeeplearning.com/chap1.html)
