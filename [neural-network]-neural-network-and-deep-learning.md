@@ -1,1 +1,3 @@
-- [ebook for neural network and deep learning](http://neuralnetworksanddeeplearning.com/chap1.html)
+- [ebook for neural network and deep learning](http://neuralnetworksanddeeplearning.com/index.html)
+  - [Using neural nets to recognize handwritten digits](http://neuralnetworksanddeeplearning.com/chap1.html)
+  - [How the backpropagation algorithm works](http://neuralnetworksanddeeplearning.com/chap2.html)
