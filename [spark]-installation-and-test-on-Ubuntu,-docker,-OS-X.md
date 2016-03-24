@@ -9,7 +9,7 @@
     - single node에서 가상으로 distributed cluster를 구성
   - 모든 설정이 끝난 이후, 다시 `docker run`
   ```
-  docker run -i -t --sig-proxy=false -p 50070:50070 -p 9000:9000 -p 8088:8088 -p 8089:8089 image_name
+  docker run -i -t -p 9001:9001 -p 50070:50070 -p 9000:9000 -p 8088:8088 -p 8089:8089 image_name
   /etc/init.d/ssh start
   /root/hadoop-2.7.2/sbin/start-dfs.sh
   /root/hadoop-2.7.2/sbin/start-yarn.sh
