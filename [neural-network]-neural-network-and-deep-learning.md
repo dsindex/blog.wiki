@@ -3,3 +3,6 @@
   - [How the backpropagation algorithm works](http://neuralnetworksanddeeplearning.com/chap2.html)
     - [chain rule](http://calculus.subwiki.org/wiki/Chain_rule_for_partial_differentiation)
     - [proof of the four fundamental equations](http://neuralnetworksanddeeplearning.com/chap2.html#proof_of_the_four_fundamental_equations_(optional))
+  - [Improving the way neural networks learn](http://neuralnetworksanddeeplearning.com/chap3.html)
+  - [Why are deep neural networks hard to train?](http://neuralnetworksanddeeplearning.com/chap5.html)
+  - [Deep Learning](http://neuralnetworksanddeeplearning.com/chap6.html)
