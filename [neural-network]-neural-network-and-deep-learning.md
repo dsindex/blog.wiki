@@ -59,5 +59,20 @@
 - [python codes](https://github.com/dsindex/neural-networks-and-deep-learning)
   - [test.py](https://github.com/dsindex/neural-networks-and-deep-learning/blob/master/src/test.py)
   ```
-  python test.py
+  $ python test.py
+  Epoch 13: validation accuracy 99.04%
+  This is the best validation accuracy to date.
+  The corresponding test accuracy is 99.17%
+  Training mini-batch number 70000
+  Training mini-batch number 71000
+  Training mini-batch number 72000
+  Training mini-batch number 73000
+  Training mini-batch number 74000
+  Epoch 14: validation accuracy 99.14%
+  This is the best validation accuracy to date.
+  The corresponding test accuracy is 99.23%
+  Training mini-batch number 75000
+  Training mini-batch number 76000
+  Training mini-batch number 77000
+  Training mini-batch number 78000
   ```
