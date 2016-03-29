@@ -75,4 +75,5 @@
   Training mini-batch number 76000
   Training mini-batch number 77000
   Training mini-batch number 78000
+  ...
   ```
