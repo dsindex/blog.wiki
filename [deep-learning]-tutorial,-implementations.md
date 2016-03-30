@@ -34,6 +34,7 @@
     - how to install
       - use docker image in OSX or Ubuntu
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
+    - [tutorial video for korean](http://hunkim.github.io/ml/)
     - [mnist example](https://codeonweb.com/@jkshin/tensorflow-mnist-example)
     - [keras](https://github.com/fchollet/keras)
       - [mlp example with tensorflow backend](https://github.com/dsindex/blog/blob/master/keras_mlp.py)
