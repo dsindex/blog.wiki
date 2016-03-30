@@ -35,8 +35,8 @@
       - use docker image in OSX or Ubuntu
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
     - [tutorial video for korean](http://hunkim.github.io/ml/)
-    - [linear regression](https://github.com/hunkim/TensorFlow-Examples/blob/master/examples/2%20-%20Basic%20Classifiers/linear_regression.py)
-    - [logistic regression](https://github.com/hunkim/TensorFlow-Examples/blob/master/examples/2%20-%20Basic%20Classifiers/logistic_regression.py)
+    - [linear regression sample code](https://github.com/hunkim/TensorFlow-Examples/blob/master/examples/2%20-%20Basic%20Classifiers/linear_regression.py)
+    - [logistic regression sample code](https://github.com/hunkim/TensorFlow-Examples/blob/master/examples/2%20-%20Basic%20Classifiers/logistic_regression.py)
     - [mnist example](https://codeonweb.com/@jkshin/tensorflow-mnist-example)
     - [keras](https://github.com/fchollet/keras)
       - [mlp example with tensorflow backend](https://github.com/dsindex/blog/blob/master/keras_mlp.py)
