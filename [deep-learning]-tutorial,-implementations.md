@@ -1,5 +1,5 @@
 - tutorial
-  - [best summary](http://www.toptal.com/machine-learning/an-introduction-to-deep-learning-from-perceptrons-to-deep-networks) i'd ever seen
+  - [summary](http://www.toptal.com/machine-learning/an-introduction-to-deep-learning-from-perceptrons-to-deep-networks)
   - for NLP-ers
     - [Deep Learning for NLP, stanford](http://nlp.stanford.edu/courses/NAACL2013/NAACL2013-Socher-Manning-DeepLearning.pdf)
     - [Deep Learning for NLP, lecture note 1](http://cs224d.stanford.edu/lecture_notes/LectureNotes1.pdf)
@@ -35,8 +35,7 @@
       - use docker image in OSX or Ubuntu
     - [simple tutorial](https://gist.github.com/haje01/202ac276bace4b25dd3f)
     - [tutorial video for korean](http://hunkim.github.io/ml/)
-    - [linear regression sample code](https://github.com/hunkim/TensorFlow-Examples/blob/master/examples/2%20-%20Basic%20Classifiers/linear_regression.py)
-    - [logistic regression sample code](https://github.com/hunkim/TensorFlow-Examples/blob/master/examples/2%20-%20Basic%20Classifiers/logistic_regression.py)
+      - [codes](https://github.com/dsindex/tensorflow)
     - [mnist example](https://codeonweb.com/@jkshin/tensorflow-mnist-example)
     - [keras](https://github.com/fchollet/keras)
       - [mlp example with tensorflow backend](https://github.com/dsindex/blog/blob/master/keras_mlp.py)
