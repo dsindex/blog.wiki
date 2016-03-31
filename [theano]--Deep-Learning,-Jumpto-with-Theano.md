@@ -1,4 +1,9 @@
 
+#### [`Theano`](http://deeplearning.net/software/theano/index.html)
+  - [numpy](http://docs.scipy.org/doc/numpy/user/index.html)
+  - [tutorial](http://deeplearning.net/software/theano/tutorial/index.html#tutorial)
+  - 참고로 Theano의 한글발음은 [`테아노`](http://ko.wikipedia.org/wiki/%ED%85%8C%EC%95%84%EB%85%B8_(%EC%B2%A0%ED%95%99%EC%9E%90))이다.
+
 #### [installing Theano](http://deeplearning.net/software/theano/install_centos6.html#install-centos6)
 
 * install blas, atlas, lapack
