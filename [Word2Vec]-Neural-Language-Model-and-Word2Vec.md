@@ -1,26 +1,4 @@
-1. Andrew Ng's lecture notes
-  - [Supervised Learning](http://cs229.stanford.edu/notes/cs229-notes1.pdf)
-  - [Generative Learning Algorithms](http://cs229.stanford.edu/notes/cs229-notes2.pdf)
-  - [Support Vector Machines](http://cs229.stanford.edu/notes/cs229-notes3.pdf)
-  - [Learning Theory](http://cs229.stanford.edu/notes/cs229-notes4.pdf)
-  - [Regularization and Model Selection](http://cs229.stanford.edu/notes/cs229-notes5.pdf)
-  - [The perceptron and large margin classifiers](http://cs229.stanford.edu/notes/cs229-notes6.pdf)
-
-2. Review
-  - [Multilayer Perceptron - dtreg.com](http://www.dtreg.com/mlfn.htm)
-  - [Multilayer Perceptron - deeplearning.net](http://deeplearning.net/tutorial/mlp.html)
-  - [Gradient Descent and Linear Regression](http://spin.atomicobject.com/2014/06/24/gradient-descent-linear-regression/)
-  - [Gradient Descent vs Stochastic Gradient Descent](http://www.quora.com/Whats-the-difference-between-gradient-descent-and-stochastic-gradient-descent)
-  - [Word Embedding](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
-  - [A Neural Probabilistic Language Model](http://jmlr.org/papers/volume3/bengio03a/bengio03a.pdf)
-    - [NPML toolkit](http://nlg.isi.edu/software/nplm/)
-      - [git](https://github.com/kpu/nplm)
-  - [NEURAL NETWORK BASED LANGUAGE MODELS FOR HIGHLY INFLECTIVE
-LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2009_nnlm_4.pdf)
-  - [Hierarchical Probabilistic Neural Network Language Model](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.9794&rep=rep1&type=pdf)
-  - [RNN Language Model](http://rnnlm.org/)
-
-3. Word2Vec
+1. Word2Vec
   - [Efficient Estimation of Word Representations in
 Vector Space](http://arxiv.org/pdf/1301.3781.pdf) 
   - [Distributed Representations of Words and Phrases
@@ -42,7 +20,7 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
     - [doc2vec](http://radimrehurek.com/gensim/models/doc2vec.html)
     - [sentence2vec](https://github.com/klb3713/sentence2vec)
 
-4. Gensim
+2. Gensim
   - how to install
     - install python2.7 (for example)
     ```
@@ -83,7 +61,7 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
   - distributed word2vec
     - [word2vec in spark mllib](https://github.com/apache/spark/blob/master/examples/src/main/python/mllib/word2vec.py)
 
-5. Related Topics
+3. Related Topics
   - [from word2vec to doc2vec](http://eng.kifi.com/from-word2vec-to-doc2vec-an-approach-driven-by-chinese-restaurant-process/) 
   - [distributional semantics and word2vec](http://www.reddit.com/r/MachineLearning/comments/20my9s/from_word2vec_to_doc2vec_an_approach_driven_by/?utm_source=twitterfeed&utm_medium=twitter)
   - [From Word Embeddings To Document Distances](http://jmlr.org/proceedings/papers/v37/kusnerb15.pdf)
