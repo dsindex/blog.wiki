@@ -5,7 +5,7 @@
   - [Hbase](http://hbase.apache.org/)
 - document
   - [MongoDB](https://www.mongodb.org/)
-  - [CounchBase(CouchDB+Memcached)](http://www.couchbase.com/)
+  - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
     - [요약 1](http://bcho.tistory.com/867)
 - graph
