@@ -8,6 +8,14 @@
     - [Machine Translation using RNN](https://github.com/dsindex/blog/wiki/%5Bmachine-translation%5D-introduction-to-machine-translation)
   - [RNN](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
   - [LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+  - [deep learning survey](http://www.cs.unm.edu/~pdevineni/papers/Mo.pdf)
+  - [Restricted Boltzman Machine](http://en.wikipedia.org/wiki/Restricted_Boltzmann_machine)
+  - [Gibbs Sampling](http://en.wikipedia.org/wiki/Gibbs_sampling)
+    - [youtube 1](http://www.youtube.com/watch?v=QaojSzk7Hpw)
+    - [youtube 2](http://www.youtube.com/watch?v=A8Jo6aQ8Lcg)
+  - `GPU` and [`CUDA`](http://ko.wikipedia.org/wiki/CUDA)
+    - [using gpu](http://deeplearning.net/software/theano/tutorial/using_gpu.html)
+  - [Deep Learning,NLP,and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
 
 - implementations
   - [libdeep](https://github.com/bashrc/libdeep)
