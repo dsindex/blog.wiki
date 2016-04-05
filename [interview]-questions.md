@@ -12,9 +12,13 @@
   - 3. naive bayes와 hidden markov model의 차이점?
   - 4. maximum entropy model과 conditional random field의 차이점?
     - 언제 conditional random field를 사용할까?
+  - 5. likelihood와 probability의 차이점?
 
 - network
   - 1. time_wait, close_wait socket 차이점을 설명
 
 - data scientist
   - [넘버웍스 면접 질문 목록](https://docs.google.com/document/d/1zFE15QNo7XyG1zNqLkvNLvf6MiqyOpTpGTc6do8ZVHY/mobilebasic)
+
+- references
+  - [difference b/w probability and likelihood](https://www.quora.com/What-is-the-difference-between-probability-and-likelihood-1)
