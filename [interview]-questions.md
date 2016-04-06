@@ -13,6 +13,8 @@
     - prior, evidence, likelihood, posterior
     - frequentist와 bayesian이 확률을 대하는 관점의 차이?
     - likelihood와 probability의 차이점?
+  - association rule의 support, confidence, lift? 
+    - marginal probability, conditional probability, mutual information과 비교해보면? 
   - naive bayes와 hidden markov model의 차이점?
   - maximum entropy model과 conditional random field의 차이점?
     - 언제 conditional random field를 사용할까?
