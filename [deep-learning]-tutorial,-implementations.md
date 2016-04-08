@@ -15,6 +15,8 @@
     - [youtube 2](http://www.youtube.com/watch?v=A8Jo6aQ8Lcg)
   - `GPU` and [`CUDA`](http://ko.wikipedia.org/wiki/CUDA)
     - [using gpu](http://deeplearning.net/software/theano/tutorial/using_gpu.html)
+    - [optimizing RNN(LSTM) in cuDNN 5](https://devblogs.nvidia.com/parallelforall/optimizing-recurrent-neural-networks-cudnn-5/)
+      - [LSTM.cu](https://github.com/parallel-forall/code-samples/blob/master/posts/rnn/LSTM.cu)
   - [Deep Learning,NLP,and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
   - Andrew Ng's lecture notes
     - [Supervised Learning](http://cs229.stanford.edu/notes/cs229-notes1.pdf)
