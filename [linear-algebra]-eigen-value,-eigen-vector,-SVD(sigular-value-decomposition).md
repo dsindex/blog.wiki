@@ -1,0 +1,2 @@
+- [eigen value, eigen vector 설명](http://rfriend.tistory.com/181)
+- [SVD 계산방법](http://blog.daum.net/hazzling/15807155)
