@@ -21,5 +21,6 @@
       - VCores Used : 1, 2
         - 1 for driver
         - 2 for executor
-- [programming guide](http://spark.apache.org/docs/1.1.0/programming-guide.html)
-- [api reference](http://spark.apache.org/docs/1.1.0/api/python/index.html)
+- [programming guide](http://spark.apache.org/docs/latest/programming-guide.html)
+- [api reference](http://spark.apache.org/docs/latest/api/python/index.html)
+- [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
