@@ -32,6 +32,6 @@
   ```
   hadoop fs -put hadoop-2.7.2/etc/hadoop/ ./
   hadoop fs -move hadoop input
-  spark-submit --master spark://localhost:7077 --driver-memory 1g --executor-memory 1g --executor-cores 1 --num-executors 5 wordcount.py -f input
-  hadoop fs -ls ./gensim/output
+  spark-submit --master spark://localhost:7077 --total-executor-cores 2 --executor-memory 512M  wordcount.py -f input
+  hadoop fs -ls ./output
   ```
