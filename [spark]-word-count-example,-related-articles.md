@@ -18,6 +18,7 @@ sc     = SparkContext(pyFiles=['lib.py']) # with other python libraries
 sqlCtx = SQLContext(sc)
 ...
 
+# input data format : JSON
 schema_data = StructType([
               StructField('x',      StringType(), False),
               StructField('y',      StringType(), False),
@@ -29,6 +30,8 @@ def func(x, resource_for_func) :
    return x
 
 p  = sqlCtx.jsonFile('/path/to/hdfs', schema_data)
+# p  = sc.textFile('/path/to/hdfs')
+# if input data format is TEXT
 
 resource_for_func = initialize('/resource')
 
