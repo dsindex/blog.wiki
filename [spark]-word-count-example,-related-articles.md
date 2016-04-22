@@ -3,7 +3,7 @@
 - [api reference](http://spark.apache.org/docs/latest/api/python/index.html)
   - [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
 - [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
-- sample snippet 
+- sample snippet to read, process, and save json files
 ```python
 # -*- coding: utf-8 -*-
 import sys
