@@ -33,6 +33,12 @@ p  = sqlCtx.jsonFile('/path/to/hdfs', schema_data)
 # p  = sc.textFile('/path/to/hdfs')
 # if input data format is TEXT
 
+# check valid path if needed
+try : p.first()
+except Exception, e :
+  sys.stderr.write(str(e) +'\n');
+  sys.exit(1)
+
 resource_for_func = initialize('/resource')
 
 pp = p.map(lambda x : x.asDict()) \
