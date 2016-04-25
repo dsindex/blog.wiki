@@ -32,13 +32,14 @@ executor가 사용하는 core의 총 수는 120이라는 의미이다.
 
 그런데 만약, 아래와 같이 실행시킨다면, 
 
-spark-submit --master spark-master-url --total-executor-cores=100 --executor-cores=5 --executor-memory=2G
+spark-submit --master spark-master-url --total-executor-cores=100 --num-executors=20 --executor-cores=5 --executor-memory=2G
 
-submit되는 현재 job을 위해서 cluster에 있는 executor들을 사용하는데 최대 100개의 core를 사용한다. 
-하나의 worker node에서는 2개의 executor가 있고 각각의 executor는 5개의 core를 쓸 수 있다. 
-100개의 core는 20개의 executor이므로 worker node 10대를 사용하겠다는 의미다. 
-(물론 실제는 스케쥴링에 따라 다를 것이다)
-각각의 executor에서 최대 5개의 core를 사용할 수 있다는 것은 
+submit되는 현재 job을 위해서 cluster에 있는 executor들을 사용하는데 최대 100개의 core를 요청한다(사용한다). 
+'num-executors'는 'SPARK_EXECUTOR_INSTANCES'에 대응하는 것으로 이 옵션을 제외하면 동적으로 필요한 수만큼 계산된다. 
+(즉, 명시적으로 --num-executors 옵션을 부여할 필요가 없다는 뜻이다)
+여기서는 값을 20으로 줬기 때문에 20개의 executor가 실행된다.
+
+각각의 executor에서 최대 5개의 core를 사용할 수 있다는 것은
 executor에서 multi-thread로 실행되는 task들이 5개의 core를 활용 할 수 있다는 의미이다. 
 
 ```
