@@ -42,6 +42,13 @@ submit되는 현재 job을 위해서 cluster에 있는 executor들을 사용하�
 각각의 executor에서 최대 5개의 core를 사용할 수 있다는 것은
 executor에서 multi-thread로 실행되는 task들이 5개의 core를 활용 할 수 있다는 의미이다. 
 
+그렇다면 아래와 같이 실행하는 경우는? 
+
+spark-submit --master spark-master-url --total-executor-cores=50 --executor-cores=5 --executor-memory=2G
+
+이때는 (total-executor-cores/executor-cores) = (50/5) = 10개의 executor가 실행되며,
+각각의 executor는 5개의 core와 2G memory를 점유한다. 
+
 ```
 - sample snippet to read, process, and save json files
 ```python
