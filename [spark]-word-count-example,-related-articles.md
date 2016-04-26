@@ -49,6 +49,10 @@ spark-submit --master spark-master-url --total-executor-cores=50 --executor-core
 이때는 (total-executor-cores/executor-cores) = (50/5) = 10개의 executor가 실행되며,
 각각의 executor는 5개의 core와 2G memory를 점유한다. 
 
+* 위에서 executor가 '실행된다'라고 기술했는데, 사실 없어서 새롭게 실행될 수도 있고 기존에 있는 executor(id로 구별)를
+  할당 받아서 task를 실행할 수도 있다. 그런 의미에서 executor는 task 실행을 위한 box 정도이고 실제로
+  core, memory는 해당하는 task들에 할당된다고 볼 수 있다. 
+
 ```
 - sample snippet to read, process, and save json files
 ```python
