@@ -110,37 +110,5 @@ DEBUG_LEVEL:1 dictionary size overflows code range 16777214
   - [language models](http://www.umiacs.umd.edu/~jbg/teaching/INFM_718_2011/lecture_6.pdf)에서 map-reduce를 사용(with stupid back-off)하는 방법이 설명되어 있는데, 데이터의 규모가 커지면 복잡한 방법보다는 심플한 방법이 더 효율적이라는 결론
   - 따라서, 대용량 corpus로부터 LM을 학습할때는 MR을 이용한 직접 구현을 추천
 
-### Build language model with Hadoop
-  - [bigfatlm](https://github.com/jhclark/bigfatlm)
-  - hadoop version에 따라 아래와 같이 수정 필요
-```bash
-function hrm {
-    file=$1
-    if [ $haveHadoop ]; then
-        set +e
-        if hadoop fs -test -e $file; then
-            hadoop fs -rm -r -skipTrash $file
-        fi
-    fi
-    rm -rf $file
-}
-
-function hmkdir {
-    dir=$1
-    mkdir -p $dir
-    if [ $haveHadoop ]; then
-        if ! hadoop fs -test -d $dir; then
-            hadoop fs -mkdir $dir
-        fi
-    fi
-}
-```
-  - ant로 빌드하는데 아래와 같은 메시지가 나오면서 실패
-```
-....
-[get] Error getting http://repo1.maven.org/maven2/org/apache/ivy/ivy/2.1.0/ivy-2.1.0.jar to /data4/hanadmin/develop/package/bigfatlm/ivy/ivy.jar
-
-BUILD FAILED
-..../package/bigfatlm/build.xml:21: java.net.ConnectException: Connection timed out
-```
-  - 관리된지 오래된 git이라서 문제가 있다. 따라서, large scale LM을 빌드하려면 직접 구현하도록 하자.
+### Perplexity
+  - [cross entropy and perplexity](https://courses.engr.illinois.edu/cs498jh/Slides/Lecture04.pdf)
