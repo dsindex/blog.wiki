@@ -3,6 +3,33 @@
 ```
 $ bazel test syntaxnet/... util/utf8/...
 $ echo 'Simply pass one sentence per line of text into the script' | syntaxnet/demo.sh
+
+1	Simply	_	ADV	RB	_	0		_	_
+2	pass	_	VERB	VB	_	0		_	_
+3	one	_	NUM	CD	_	0		_	_
+4	sentence	_	NOUN	NN	_	0		_	_
+5	per	_	ADP	IN	_	0		_	_
+6	line	_	NOUN	NN	_	0		_	_
+7	of	_	ADP	IN	_	0		_	_
+8	text	_	NOUN	NN	_	0		_	_
+9	into	_	ADP	IN	_	0		_	_
+10	the	_	DET	DT	_	0		_	_
+11	script	_	NOUN	NN	_	0		_	_
+
+
+1	Simply	_	ADV	RB	_	2	advmod	_	_
+2	pass	_	VERB	VB	_	0	ROOT	_	_
+3	one	_	NUM	CD	_	4	num	_	_
+4	sentence	_	NOUN	NN	_	2	dobj	_	_
+5	per	_	ADP	IN	_	4	prep	_	_
+6	line	_	NOUN	NN	_	5	pobj	_	_
+7	of	_	ADP	IN	_	6	prep	_	_
+8	text	_	NOUN	NN	_	7	pobj	_	_
+9	into	_	ADP	IN	_	2	prep	_	_
+10	the	_	DET	DT	_	11	det	_	_
+11	script	_	NOUN	NN	_	9	pobj	_	_
+
+
 Input: Simply pass one sentence per line of text into the script
 Parse:
 pass VB ROOT
