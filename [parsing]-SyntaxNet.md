@@ -44,3 +44,5 @@ pass VB ROOT
      +-- script NN pobj
          +-- the DT det
 ```
+- train other corpus
+  - [univeral dependencies](http://universaldependencies.org/#en)
