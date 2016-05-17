@@ -45,4 +45,4 @@ pass VB ROOT
          +-- the DT det
 ```
 - train other corpus
-  - [univeral dependencies](http://universaldependencies.org/#en)
+  - see [test code for syntaxnet](https://github.com/dsindex/syntaxnet)
