@@ -2,7 +2,7 @@
 - then, split input file up to the expected number and upload those files to hdfs.
 ```
 split_num=20
-split -l$((`wc -l < item.txt`/20)) item.txt
+split -l$((`wc -l < item.txt`/${split_num})) item.txt
 ```
 - set pig script like bellow
 ```
