@@ -4,7 +4,21 @@
 split_num=20
 split -l$((`wc -l < item.txt`/20)) item.txt
 ```
-- set pig script
+- set pig script like bellow
 ```
-set pig.splitCombination false
+define proc1 `$progname1 -p '$dicpath'` ship('$progpath1','$sopath1','$sopath2','$sopath3');
+define proc2 `$progname2` ship('$progpath2');
+
+-- set mapreduce.map.memory.mb 3072
+-- set mapreduce.map.java.opts -Xmx2048m
+set pig.splitCombination false;
+
+A = LOAD '$input' USING PigStorage('\t');
+B = STREAM A THROUGH proc1;
+
+C = GROUP B BY $0 PARALLEL 10;
+D = FOREACH C GENERATE FLATTEN($1);
+E = STREAM D THROUGH proc2;
+
+STORE E INTO '$output' USING PigStorage('\t');
 ```
