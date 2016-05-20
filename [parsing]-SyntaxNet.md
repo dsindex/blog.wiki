@@ -47,6 +47,9 @@ pass VB ROOT
 - train other corpus
   - detail code is [here](https://github.com/dsindex/syntaxnet)
   - train UD_English Corpus from universal treebank
+  ```
+  evaluation accuracy is around 88%, not that high.
+  ```
   - train Korean Sejong Corpus
   ```
   i'd converted constituent parse to dependency parse. 
