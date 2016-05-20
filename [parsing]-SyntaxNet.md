@@ -45,7 +45,7 @@ pass VB ROOT
          +-- the DT det
 ```
 - train other corpus
-  - see [test code for syntaxnet](https://github.com/dsindex/syntaxnet)
+  - detail code is [here](https://github.com/dsindex/syntaxnet)
   - train UD_English Corpus from universal treebank
   - train Korean Sejong Corpus
   ```
