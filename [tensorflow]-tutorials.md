@@ -3,5 +3,5 @@
 - tutorials 
   - https://github.com/hunkim/TensorFlow-Tutorials
 
-- another stuff
+- another stuffss
   - https://github.com/carpedm20/lstm-char-cnn-tensorflow
