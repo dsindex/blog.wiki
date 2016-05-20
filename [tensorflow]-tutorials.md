@@ -1,4 +1,7 @@
-- [collection of tutorial codes for tensorflow](https://github.com/dsindex/tensorflow)
+- [my own collection of tutorial codes for tensorflow](https://github.com/dsindex/tensorflow)
 
-- another tutorials 
+- tutorials 
   - https://github.com/hunkim/TensorFlow-Tutorials
+
+- another stuff
+  - https://github.com/carpedm20/lstm-char-cnn-tensorflow
