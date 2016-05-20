@@ -54,6 +54,6 @@ pass VB ROOT
   ```
   i'd converted constituent parse to dependency parse. 
   and then split eojeol-based token to morpheme-based to train parser.
-  surprisingly, evaluation precision(maybe UAS) is over 92% with greedy model.
+  surprisingly, evaluation accuracy(maybe UAS) is over 92% with greedy model.
   Korean dependency parsing accuracy of state of arts to the best of my knowledge is around 91%. 
   ```
