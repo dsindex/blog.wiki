@@ -52,7 +52,7 @@ pass VB ROOT
   ```
   - train Korean Sejong Corpus
   ```
-  i'd converted constituent parse to dependency parse. 
+  i convert constituent parse to dependency parse. 
   and then split eojeol-based token to morpheme-based to train parser.
   surprisingly, evaluation accuracy(maybe UAS) is over 92% with greedy model.
   ...
