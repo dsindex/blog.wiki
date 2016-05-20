@@ -46,3 +46,9 @@ pass VB ROOT
 ```
 - train other corpus
   - see [test code for syntaxnet](https://github.com/dsindex/syntaxnet)
+  - train UD_English Corpus from universal treebank
+  - train Korean Sejong Corpus
+  ```
+  surprisingly, evaluation precision(maybe UAS?) is over 92% with greedy model.
+  Korean dependency parsing accuracy of state of arts to the best of my knowledge is around 91%. 
+  ```
