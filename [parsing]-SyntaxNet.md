@@ -54,7 +54,7 @@ pass VB ROOT
   ```
   i convert constituent parse to dependency parse. 
   and then split eojeol-based token to morpheme-based to train parser.
-  surprisingly, evaluation accuracy(maybe UAS) is over 93% with greedy model.
+  evaluation accuracy(maybe UAS) is over 93% with greedy model.
   ...
   INFO:tensorflow:Seconds elapsed in evaluation: 15.25, eval metric: 93.28%
   ...
