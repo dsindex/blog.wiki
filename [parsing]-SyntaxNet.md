@@ -56,7 +56,7 @@ pass VB ROOT
   and then split eojeol-based token to morpheme-based to train parser.
   surprisingly, evaluation accuracy(maybe UAS) is over 93% with greedy model.
   ...
-  NFO:tensorflow:Seconds elapsed in evaluation: 13.50, eval metric: 93.41%
+  INFO:tensorflow:Seconds elapsed in evaluation: 15.25, eval metric: 93.28%
   ...
   to the best of my knowledge, Korean dependency parsing accuracy of state of arts is around 91%. 
   ```
