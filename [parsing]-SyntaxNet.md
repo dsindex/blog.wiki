@@ -46,7 +46,7 @@ pass VB ROOT
 ```
 - train other corpus
   - detail code is [here](https://github.com/dsindex/syntaxnet)
-  - train UD_English Corpus from universal treebank
+  - train UD_English Corpus from Universal Treebank
   ```
   evaluation accuracy is around 88%, not that high.
   ```
