@@ -110,4 +110,7 @@ pass VB ROOT
     to the best of my knowledge, Korean dependency parsing accuracy(eoj-based) of state of arts is around 91%.
     but there should be label bias on computing accuracy because i add 'MOD' label to inter-morpheme relations.
     for fair comparison, you need to remove 'MOD' relations before computing accuracy. 
+    ...
+    accuracy(UAS) = 0.855628
+    ...
   ```
