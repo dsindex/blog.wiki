@@ -111,7 +111,7 @@ pass VB ROOT
     ...
     to the best of my knowledge, 
     Korean dependency parsing accuracy(eoj-based) of state of arts is around 91%.
-    but there should be label bias on computing accuracy 
+    in this case, however, there should be label bias on computing accuracy 
     because i add 'MOD' label to inter-eojeol relations
     (adjacent morphemes in the same eojeol).
     for fair comparison, 
