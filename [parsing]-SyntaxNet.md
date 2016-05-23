@@ -111,6 +111,6 @@ pass VB ROOT
     but there should be label bias on computing accuracy because i add 'MOD' label to inter-eojeol relations(adjacent morphemes in the same eojeol).
     for fair comparison, you need to remove 'MOD' relations before computing accuracy. 
     ...
-    accuracy(UAS) = 0.855628
+    accuracy(UAS) = 0.860740
     ...
   ```
