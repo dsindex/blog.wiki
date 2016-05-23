@@ -52,7 +52,8 @@ pass VB ROOT
   ```
   - train Korean Sejong Corpus
   ```
-  - convert constituent parse to dependency parse and split eojeol-based token to morpheme-based to train parser.
+  - convert constituent parse to dependency parse 
+    and split eojeol-based token to morpheme-based to train parser.
 
   ; 프랑스의 세계적인 의상 디자이너 엠마누엘 웅가로가 실내 장식용 직물 디자이너로 나섰다.
   (S  (NP_SBJ (NP (NP_MOD 프랑스/NNP + 의/JKG)
@@ -67,7 +68,8 @@ pass VB ROOT
                   (NP_AJT 디자이너/NNG + 로/JKB))
               (VP 나서/VV + 었/EP + 다/EF + ./SF)))  
 
-  # if you want to visualize this constituent tree, use https://github.com/dsindex/syntree
+  # if you want to visualize this constituent tree, 
+    use https://github.com/dsindex/syntree
 
   1 프랑스의 프랑스/NNP + 의/JKG NP_MOD 4
   2 세계적인 세계/NNG + 적/XSN + 이/VCP + ᆫ/ETM VNP_MOD 4
@@ -107,9 +109,13 @@ pass VB ROOT
     ...
     INFO:tensorflow:Seconds elapsed in evaluation: 15.25, eval metric: 93.28%
     ...
-    to the best of my knowledge, Korean dependency parsing accuracy(eoj-based) of state of arts is around 91%.
-    but there should be label bias on computing accuracy because i add 'MOD' label to inter-eojeol relations(adjacent morphemes in the same eojeol).
-    for fair comparison, you need to remove 'MOD' relations before computing accuracy. 
+    to the best of my knowledge, 
+    Korean dependency parsing accuracy(eoj-based) of state of arts is around 91%.
+    but there should be label bias on computing accuracy 
+    because i add 'MOD' label to inter-eojeol relations
+    (adjacent morphemes in the same eojeol).
+    for fair comparison, 
+    you need to remove 'MOD' relations before computing accuracy. 
     ...
     accuracy(UAS) = 0.860740
     ...
