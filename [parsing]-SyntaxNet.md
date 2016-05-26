@@ -115,9 +115,9 @@ pass VB ROOT
     because i add 'MOD' label to inter-eojeol relations
     (adjacent morphemes in the same eojeol).
     for fair comparison, 
-    you need to remove 'MOD' relations before computing accuracy. 
+    you need to convert morpheme-based parse to eoj-based parse before computing accuracy. 
     ...
-    accuracy(UAS) = 0.860740
+    accuracy(UAS) = 0.875855
     ...
     
 
