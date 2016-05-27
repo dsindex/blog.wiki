@@ -105,21 +105,21 @@ pass VB ROOT
   20 다 다 EF EF _ 21 MOD _ _
   21 . . SF SF _ 0 VP _ _
   
-  - evaluation accuracy(maybe UAS) is over 93% with greedy model.
+  - evaluation accuracy(UAS) is over 94% with structured model.
     ...
-    INFO:tensorflow:Seconds elapsed in evaluation: 15.25, eval metric: 93.28%
+    INFO:tensorflow:Seconds elapsed in evaluation: 116.51, eval metric: 94.07%
     ...
-    to the best of my knowledge, 
+    to the best of my knowledge,
     Korean dependency parsing accuracy(eoj-based) of state of arts is around 91%.
     in this case, however, there should be label bias on computing accuracy 
     because i add 'MOD' label to inter-eojeol relations
     (adjacent morphemes in the same eojeol).
     for fair comparison, 
-    you need to convert morpheme-based parse to eoj-based parse before computing accuracy. 
+    we need to convert morpheme-based parse to eoj-based parse before computing accuracy. 
     ...
     accuracy(UAS) = 0.882807
     ...
-    
-
-
+    i think this result is worse than CRF-ME based parser which i developed 5 months ago.  
+    -_-;;
+    some kinds of tuning are heavily demanding.
   ```
