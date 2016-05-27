@@ -20,6 +20,9 @@
   - naive bayes와 hidden markov model의 차이점?
   - maximum entropy model과 conditional random field의 차이점?
     - 언제 conditional random field를 사용할까?
+  - linear/logistic/multinomial logistic regression 설명
+  - multi layer perceptron
+  - CNN, RNN
 
 - network
   - time_wait, close_wait socket 차이점을 설명
