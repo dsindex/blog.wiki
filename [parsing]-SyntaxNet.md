@@ -120,7 +120,7 @@ pass VB ROOT
     accuracy(UAS) = 0.882807
     ...
     i think this result is worse than CRF-ME based parser which i developed 5 months ago. -_-;;
-    some kinds of tuning are heavily demanding.
+    some kind of tunings are heavily demanding.
 
   - sample
 
