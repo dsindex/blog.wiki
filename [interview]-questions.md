@@ -2,9 +2,11 @@
   - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
   - 주어진 string을 역순으로 출력하는 코드 작성
   - quick sort와 heap sort의 차이점 설명. in-place 알고리즘이란?
-  - trie, hash
+  - btree, trie, hash
   - KMP, aho-corasick
   - suffix tree, suffix array
+  - viterbi algorithm 코딩
+    - POS 태깅, 띄어쓰기 등등
 
 - machine learning
   - 중심극한정리(central limit theorem)?
