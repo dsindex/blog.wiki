@@ -117,7 +117,7 @@ pass VB ROOT
     for fair comparison, 
     you need to convert morpheme-based parse to eoj-based parse before computing accuracy. 
     ...
-    accuracy(UAS) = 0.875855
+    accuracy(UAS) = 0.882807
     ...
     
 
