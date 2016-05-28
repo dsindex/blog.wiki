@@ -117,7 +117,7 @@ pass VB ROOT
     for fair comparison, 
     we need to convert morpheme-based parse to eoj-based parse before computing accuracy. 
     ...
-    accuracy(UAS) = 0.882807
+    accuracy(UAS) = 0.887824
     ...
     i think this result is worse than CRF-ME based parser which i developed 5 months ago. -_-;;
     some kind of tunings are heavily demanding.
