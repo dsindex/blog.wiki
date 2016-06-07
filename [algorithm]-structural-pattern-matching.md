@@ -62,6 +62,7 @@ context는 사실 그렇기 길지 않으므로 비교 구조체는 적정한 �
   (-) 방향으로 가면서 context 중 비교대상을 좁힌다.
   (+) 방향으로 가면서 context 중 비교대상을 좁힌다. 
   ```
+
 ### Advanced Approach
 - openfst를 사용하는 방법
 - [openfst test code](https://github.com/dsindex/openfst)
