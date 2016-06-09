@@ -1,3 +1,5 @@
+- [면접 질문 목록](https://www.careercup.com/page)
+
 - algorithm 
   - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
   - 주어진 string을 역순으로 출력하는 코드 작성
