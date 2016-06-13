@@ -26,6 +26,7 @@
     - [Regularization and Model Selection](http://cs229.stanford.edu/notes/cs229-notes5.pdf)
     - [The perceptron and large margin classifiers](http://cs229.stanford.edu/notes/cs229-notes6.pdf)
   - Review
+    - [must reading machine learning stuffs](http://sebastianraschka.com/blog/index.html)
     - [Multilayer Perceptron - dtreg.com](http://www.dtreg.com/mlfn.htm)
     - [Multilayer Perceptron - deeplearning.net](http://deeplearning.net/tutorial/mlp.html)
     - [Gradient Descent and Linear Regression](http://spin.atomicobject.com/2014/06/24/gradient-descent-linear-regression/)
