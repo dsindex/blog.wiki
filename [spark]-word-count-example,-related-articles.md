@@ -4,6 +4,8 @@
   - [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
 - [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
 - [understanding spark deployment mode](http://www.trongkhoanguyen.com/2015/01/understand-spark-deployment-modes.html?m=1)
+- [from pig to spark](https://philippedecuzey.wordpress.com/2016/06/05/fromapachepigtospark/)
+
 ```
 예를 들어, 
 
