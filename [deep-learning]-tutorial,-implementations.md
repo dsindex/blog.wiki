@@ -25,7 +25,7 @@
     - [Learning Theory](http://cs229.stanford.edu/notes/cs229-notes4.pdf)
     - [Regularization and Model Selection](http://cs229.stanford.edu/notes/cs229-notes5.pdf)
     - [The perceptron and large margin classifiers](http://cs229.stanford.edu/notes/cs229-notes6.pdf)
-  - Review
+  - etc
     - [must reading machine learning stuffs](http://sebastianraschka.com/blog/index.html)
     - [Multilayer Perceptron - dtreg.com](http://www.dtreg.com/mlfn.htm)
     - [Multilayer Perceptron - deeplearning.net](http://deeplearning.net/tutorial/mlp.html)
@@ -37,6 +37,7 @@
 LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2009_nnlm_4.pdf)
     - [Hierarchical Probabilistic Neural Network Language Model](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.9794&rep=rep1&type=pdf)
     - [RNN Language Model](http://rnnlm.org/)
+    - [Neural Generative Question Answering](https://arxiv.org/abs/1512.01337)
 
 - implementations
   - [libdeep](https://github.com/bashrc/libdeep)
