@@ -91,11 +91,9 @@ python dict : 약 3.4초
 python 자체에 이미 잘 구현된 것이 존재하면 그걸 그냥 사용하는 것이 좋을듯~ 만약 없다면 모르겠지만.
 
 ### python의 다른 자료구조
-ㅡ list
-    http://www.laurentluce.com/posts/python-list-implementation/
-ㅡ dict
-    http://www.laurentluce.com/posts/python-dictionary-implementation/
-ㅡ string
-    http://www.laurentluce.com/posts/python-string-objects-implementation/
-ㅡ lfu cache
-    http://www.laurentluce.com/posts/least-frequently-used-cache-eviction-scheme-with-complexity-o1-in-python
+- list
+  - http://www.laurentluce.com/posts/python-list-implementation/
+- string
+  - http://www.laurentluce.com/posts/python-string-objects-implementation/
+- lfu cache
+  - http://www.laurentluce.com/posts/least-frequently-used-cache-eviction-scheme-with-complexity-o1-in-python
