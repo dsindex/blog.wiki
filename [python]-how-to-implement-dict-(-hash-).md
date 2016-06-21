@@ -89,3 +89,13 @@ python dict : 약 3.4초
 [여기](http://stackoverflow.com/a/8067399/2289445) 언급된것 처럼 parameter passing, result copy 등의 추가적인 연산이 들어가는 것은 사실이지만 그것이 3배 정도 더 느려지게 만들줄이야.....  
 확실히 python c extension은 overhead가 존재한다.   
 python 자체에 이미 잘 구현된 것이 존재하면 그걸 그냥 사용하는 것이 좋을듯~ 만약 없다면 모르겠지만.
+
+### python의 다른 자료구조
+ㅡ list
+    http://www.laurentluce.com/posts/python-list-implementation/
+ㅡ dict
+    http://www.laurentluce.com/posts/python-dictionary-implementation/
+ㅡ string
+    http://www.laurentluce.com/posts/python-string-objects-implementation/
+ㅡ lfu cache
+    http://www.laurentluce.com/posts/least-frequently-used-cache-eviction-scheme-with-complexity-o1-in-python
