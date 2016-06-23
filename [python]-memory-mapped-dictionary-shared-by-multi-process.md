@@ -12,3 +12,5 @@
 - 비슷한 기능을 하는 python package
   - https://github.com/kmike/marisa-trie
 - hadoop, spark 등에서 map-reduce 작업 시, 까칠한 join 작업이나 큰 사전을 가지고 복잡한 연산을 해야하는 경우 사용하면 아주 좋다. 
+- 기타 python의 유용한 자료구조 package
+  - http://kmike.ru/python-data-structures/
