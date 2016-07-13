@@ -4,7 +4,7 @@
   - [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
 - [understanding spark deployment mode](http://www.trongkhoanguyen.com/2015/01/understand-spark-deployment-modes.html?m=1)
 - [from pig to spark](https://philippedecuzey.wordpress.com/2016/06/05/fromapachepigtospark/)
-- [cogroup() for filtering other rdd](http://stackoverflow.com/questions/37701733/pyspark-intersection-by-key)
+- [cogroup() for filtering by other rdd](http://stackoverflow.com/questions/37701733/pyspark-intersection-by-key)
 - [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
 - num-executors, executor-memory, executor-cores
 ```shell
