@@ -117,6 +117,7 @@ spark-submit --master yarn-client --name ${name} --num-executors ${executors} --
 
 이것은 mmap이 지원되는 trie를 빌드해서 data node의 특정 디렉토리(/remote/path/)에 전송하고
 filtering.py에서 데이터를 읽어서 topn.tri에 해당하는 것만 필터링하는 코드의 일부분이다. 
+(여기서 사용되는 trie의 c extension library는 --files 옵션을 이용해서 executor의 working directory로 전송한다.)
 
 filtering.py 내부에서 trie를 참조하는 코드는 아래와 같다. 
 
