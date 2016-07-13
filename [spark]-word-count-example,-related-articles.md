@@ -1,7 +1,7 @@
 #### [word count example](https://github.com/dsindex/blog/blob/master/wordcount_spark.py)
 #### [programming guide](http://spark.apache.org/docs/latest/programming-guide.html)
 #### [api reference](http://spark.apache.org/docs/latest/api/python/index.html)
-- [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
+  - [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
 #### [understanding spark deployment mode](http://www.trongkhoanguyen.com/2015/01/understand-spark-deployment-modes.html?m=1)
 #### [from pig to spark](https://philippedecuzey.wordpress.com/2016/06/05/fromapachepigtospark/)
 #### [cogroup() for filtering by other rdd](http://stackoverflow.com/questions/37701733/pyspark-intersection-by-key)
