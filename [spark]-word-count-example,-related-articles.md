@@ -146,15 +146,15 @@ def init_topn(topn_path) :
     if __topn_data : return __topn_data
     sys.path.append('.')
     import libtrie as trie
-    topn_data = trie.Index()
+    topn_data = trie()
     topn_data.load(topn_path)
     __topn_data = topn_data
     return topn_data
 
-def check_topn(topn_path, query) :
+def check_topn(topn_path, string) :
     topn_data = init_topn(topn_path)
-    query_key = query.replace(' ','').lower()
-    key = query_key.encode('utf-8')
+    string_key = string.replace(' ','').lower()
+    key = string_key.encode('utf-8')
     try : ret = topn_data.find(key)
     except : return None
     return ret
