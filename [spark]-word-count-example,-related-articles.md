@@ -1,12 +1,12 @@
-- [word count example](https://github.com/dsindex/blog/blob/master/wordcount_spark.py)
-- [programming guide](http://spark.apache.org/docs/latest/programming-guide.html)
-- [api reference](http://spark.apache.org/docs/latest/api/python/index.html)
-  - [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
-- [understanding spark deployment mode](http://www.trongkhoanguyen.com/2015/01/understand-spark-deployment-modes.html?m=1)
-- [from pig to spark](https://philippedecuzey.wordpress.com/2016/06/05/fromapachepigtospark/)
-- [cogroup() for filtering by other rdd](http://stackoverflow.com/questions/37701733/pyspark-intersection-by-key)
-- [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
-- num-executors, executor-memory, executor-cores
+#### [word count example](https://github.com/dsindex/blog/blob/master/wordcount_spark.py)
+#### [programming guide](http://spark.apache.org/docs/latest/programming-guide.html)
+#### [api reference](http://spark.apache.org/docs/latest/api/python/index.html)
+- [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
+#### [understanding spark deployment mode](http://www.trongkhoanguyen.com/2015/01/understand-spark-deployment-modes.html?m=1)
+#### [from pig to spark](https://philippedecuzey.wordpress.com/2016/06/05/fromapachepigtospark/)
+#### [cogroup() for filtering by other rdd](http://stackoverflow.com/questions/37701733/pyspark-intersection-by-key)
+#### [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
+#### num-executors, executor-memory, executor-cores
 ```shell
 예를 들어, 
 
@@ -59,7 +59,7 @@ spark-submit --master yarn-client --total-executor-cores=50 --executor-cores=5 -
   yarn-client로 실행시키면 제어하거나 모니터링하기 좀더 용이한 측면이 있다.
 
 ```
-- sample snippet to read, process, and save json files
+#### sample snippet to read, process, and save json files
 ```python
 # -*- coding: utf-8 -*-
 import sys
@@ -106,9 +106,9 @@ pp = p.map(lambda x : x.asDict()) \
 pp.toDF().save('/path/to/hdfs', 'json')
 ...
 ```
-- using external c extension
+#### using external c extension
 ```shell
-python mktrie -p topn.txt -b topn.tri
+python mktrie.py -p topn.txt -b topn.tri
 ./send_resource.sh topn.tri
 
 name=filtering
@@ -117,11 +117,12 @@ memory=5G
 prog="filtering.py --topn=/remote/path/topn.tri --out=/output/path"
 spark-submit --master yarn-client --name ${name} --num-executors ${executors} --executor-memory ${memory} --files libtrie.so ${prog}
 
-이것은 mmap이 지원되는 trie를 빌드해서 data node의 특정 디렉토리(/remote/path/)에 전송하고
+이것은 mmap이 지원되는 trie를(지원 안돼도 상관없지만 메모리를 적게 사용하려면 필요) 빌드해서 
+data node의 특정 디렉토리(/remote/path/)에 전송하고
 filtering.py에서 데이터를 읽어서 topn.tri에 해당하는 것만 필터링하는 코드의 일부분이다. 
 (여기서 사용되는 trie의 c extension library는 --files 옵션을 이용해서 executor의 working directory로 전송한다.)
 
-filtering.py 내부에서 trie를 참조하는 코드는 아래와 같다. 
+filtering.py 내부에서 trie를 참조하는 코드는 아래와 같다.
 
 # global
 __topn_data = None
