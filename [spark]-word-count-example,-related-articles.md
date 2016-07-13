@@ -35,7 +35,7 @@ executor가 사용하는 core의 총 수는 120이라는 의미이다.
 
 그런데 만약, 아래와 같이 실행시킨다면, 
 
-spark-submit --master spark-master-url --total-executor-cores=100 --num-executors=20 --executor-cores=5 --executor-memory=2G
+spark-submit --master yarn-client --total-executor-cores=100 --num-executors=20 --executor-cores=5 --executor-memory=2G
 
 submit되는 현재 job을 위해서 cluster에 있는 executor들을 사용하는데 최대 100개의 core를 요청한다(사용한다). 
 'num-executors'는 'SPARK_EXECUTOR_INSTANCES'에 대응하는 것으로 이 옵션을 제외하면 동적으로 필요한 수만큼 계산된다. 
@@ -47,7 +47,7 @@ executor에서 multi-thread로 실행되는 task들이 5개의 core를 활용 �
 
 그렇다면 아래와 같이 실행하는 경우는? 
 
-spark-submit --master spark-master-url --total-executor-cores=50 --executor-cores=5 --executor-memory=2G
+spark-submit --master yarn-client --total-executor-cores=50 --executor-cores=5 --executor-memory=2G
 
 이때는 (total-executor-cores/executor-cores) = (50/5) = 10개의 executor가 실행되며,
 각각의 executor는 5개의 core와 2G memory를 점유한다. 
@@ -55,6 +55,8 @@ spark-submit --master spark-master-url --total-executor-cores=50 --executor-core
 * 위에서 executor가 '실행된다'라고 기술했는데, 사실 없어서 새롭게 실행될 수도 있고 기존에 있는 executor(id로 구별)를
   할당 받아서 task를 실행할 수도 있다. 그런 의미에서 executor는 task 실행을 위한 box 정도이고 실제로
   core, memory는 해당하는 task들에 할당된다고 볼 수 있다. 
+* yarn-client와 yarn-cluster는 둘 다 yarn을 사용하는데, client의 경우는 driver가 코드를 실행시키는 서버에 위치한다.
+  yarn-client로 실행시키면 제어하거나 모니터링하기 좀더 용이한 측면이 있다.
 
 ```
 - sample snippet to read, process, and save json files
