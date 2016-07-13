@@ -2,12 +2,12 @@
 - [programming guide](http://spark.apache.org/docs/latest/programming-guide.html)
 - [api reference](http://spark.apache.org/docs/latest/api/python/index.html)
   - [pyspark api](http://spark.apache.org/docs/latest/api/python/pyspark.html)
-- [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
 - [understanding spark deployment mode](http://www.trongkhoanguyen.com/2015/01/understand-spark-deployment-modes.html?m=1)
 - [from pig to spark](https://philippedecuzey.wordpress.com/2016/06/05/fromapachepigtospark/)
 - [cogroup() for filtering other rdd](http://stackoverflow.com/questions/37701733/pyspark-intersection-by-key)
-
-```
+- [shipping library files to cluster](http://stackoverflow.com/questions/24686474/shipping-python-modules-in-pyspark-to-other-nodes)
+- num-executors, executor-memory, executor-cores
+```shell
 예를 들어, 
 
 WORKER NODES : 68
@@ -103,4 +103,57 @@ pp = p.map(lambda x : x.asDict()) \
 
 pp.toDF().save('/path/to/hdfs', 'json')
 ...
+```
+- using external c extension
+```shell
+python mktrie -p topn.txt -b topn.tri
+./send_resource.sh topn.tri
+
+name=filtering
+executors=32
+memory=5G
+prog="filtering.py --topn=/remote/path/topn.tri --out=/output/path"
+spark-submit --master yarn-client --name ${name} --num-executors ${executors} --executor-memory ${memory} --files libtrie.so ${prog}
+
+이것은 mmap이 지원되는 trie를 빌드해서 data node의 특정 디렉토리(/remote/path/)에 전송하고
+filtering.py에서 데이터를 읽어서 topn.tri에 해당하는 것만 필터링하는 코드의 일부분이다. 
+
+filtering.py 내부에서 trie를 참조하는 코드는 아래와 같다. 
+
+# global
+__topn_data = None
+
+먼저 전역 변수를 하나 선언. topn.tri를 load해서 이 변수에 저장할 것이다. 
+
+def init_topn(topn_path) :
+    '''
+    한번 로딩된 데이터를 다시 로딩하지 않도록 한다.
+    '''
+    global __topn_data
+    if __topn_data : return __topn_data
+    sys.path.append('.')
+    import libtrie as trie
+    topn_data = trie.Index()
+    topn_data.load(topn_path)
+    __topn_data = topn_data
+    return topn_data
+
+def check_topn(topn_path, query) :
+    topn_data = init_topn(topn_path)
+    query_key = query.replace(' ','').lower()
+    key = query_key.encode('utf-8')
+    try : ret = topn_data.find(key)
+    except : return None
+    return ret
+
+p = rdd_union.map(lambda x : x.split('\t')) \
+      .filter(lambda x : (x[7].strip() and len(x[7].strip()) <= 96)) \
+      .filter(lambda x : check_topn(topn_path, x[7])) \
+      ...
+
+rdd에 대해서 check_topn()으로 검사해서 필터링하는 코드인데, check_topn() 내부에서 trie를 load하는 것이 조금 다르다. 
+외부에서 load한 다음 그것을 check_topn()의 param으로 주는 방식을 생각할 수 있는데, 그런 방법은 동작하지 않는다. 
+모든 것은 결국 check_topn() 내부에서 해결해야한다. 
+
+그런데, 모든 검사마다 trie를 load하는 것은 매우 비효율적이므로 한번 로드한 것을 재활용하게 하는 코드가 init_topn()이다.  
 ```
