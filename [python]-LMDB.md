@@ -6,7 +6,8 @@
     - install
     ```
     git clone https://github.com/LMDB/lmdb.git
-    cd mdb; make; sudo make install
+    cd lmdb/libraries/liblmdb
+    make; sudo make install
     ```
   - [python binding](https://github.com/dw/py-lmdb/)
     - install
