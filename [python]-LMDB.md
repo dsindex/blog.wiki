@@ -2,10 +2,10 @@
 
 ### References
   - [site](http://symas.com/mdb/)
-  - [source](https://gitorious.org/mdb/mdb/source/9a8eb95674c7b500cfe5f44d03493ff76c9fc0c1:)
+  - [source](https://github.com/LMDB/lmdb.git)
     - install
     ```
-    git clone https://gitorious.org/mdb/mdb.git
+    git clone https://github.com/LMDB/lmdb.git
     cd mdb; make; sudo make install
     ```
   - [python binding](https://github.com/dw/py-lmdb/)
