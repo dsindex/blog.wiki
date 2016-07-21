@@ -118,7 +118,7 @@ irstlm-5.80.06/trunk/src/ngramtable.cpp
     code_range[6]=140737488360000LL; //stay below true limit
 //  code_range[6]=281474977000000LL; //stay below true limit
 
-하지만, 여전히 
+하지만, 여전히 아래와 같은 문제가 생김.
 
 loadtxt_ram()
 1-grams: reading 12806397 entries
@@ -132,6 +132,9 @@ OOV code is 12806396
 compile-lm: lmtable.h:247: virtual double irstlm::lmtable::setlogOOVpenalty(int): Assertion `dub > dict->size()' failed.
 
 compile-lm에서 core dump.
+
+따라서, compile-lm --dub=100000000
+이렇게 dictionary upper bound를 늘려서 실행시키자. 
 
 ```
   - 쿼리 데이터와 같이 '빈도수'가 부착된 데이터에 대해서 LM 빌드할 경우
