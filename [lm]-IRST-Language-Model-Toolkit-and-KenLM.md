@@ -172,6 +172,23 @@ compile-lm: lmtable.h:247: virtual double irstlm::lmtable::setlogOOVpenalty(int)
 compile-lm --dub=100000000
 이렇게 dictionary upper bound를 늘려서 실행시키자. 
 
+iarpa_lm arpa_lm
+inpfile: iarpa_lm
+outfile: arpa_lm
+loading up to the LM level 1000 (if any)
+dub: 100000000
+Language Model Type of iarpa_lm is 1
+Language Model Type is 1
+iARPA
+loadtxt_ram()
+1-grams: reading 20149267 entries
+....done level 1
+2-grams: reading 51265493 entries
+..........done level 2
+compile-lm: lmtable.cpp:950: void irstlm::lmtable::checkbounds(int): Assertion `newend<=cursize[level+1]' failed.
+
+
+
 ```
   - 쿼리 데이터와 같이 '빈도수'가 부착된 데이터에 대해서 LM 빌드할 경우
 ```c++
