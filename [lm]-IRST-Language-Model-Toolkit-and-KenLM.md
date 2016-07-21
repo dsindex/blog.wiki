@@ -106,6 +106,86 @@ ${KENLM}/query -s arpa_lm.mmap
   - 15G 정도 news corpus를 가지고 학습하는 경우, 아래와 같은 에러가 난다
 ```
 DEBUG_LEVEL:1 dictionary size overflows code range 16777214
+
+irstlm-5.80.06/trunk/src/ngramtable.cpp
+여기에서 해당하는 값을 늘리는 경우, 별 문제없이 돌아가는 지 테스트해봤다.
+ 
+    code_range[1]=255;
+    code_range[2]=65535;
+//  code_range[3]=16777214;          //increase limit for bigram(by index.shin)
+    code_range[3]=2147483640;
+    code_range[4]=2147483640;
+    code_range[6]=140737488360000LL; //stay below true limit
+//  code_range[6]=281474977000000LL; //stay below true limit
+
+
+```
+  - 쿼리 데이터와 같이 '빈도수'가 부착된 데이터에 대해서 LM 빌드할 경우
+```
+입력 포맷을 바꾸고, 이에 맞춰서 코드도 수정하면 가능하다.
+
+1. 입력 포맷
+tokens = tokens + ['</s>']
+print ' '.join([token + '|' + freq for token in tokens])
+
+2. 수정 코드(irstlm-5.80.06/trunk/src/n_gram.cpp)
+/*
+ * input file format
+ * : query tab freq
+ */
+istream& operator>> ( istream& fi , ngram& ng)
+{
+  char       w[MAX_WORD];
+  long long  ifreq = 0;
+
+  memset(w,0,MAX_WORD);
+  w[0]='\0';
+
+  assert(ng.dict != NULL);
+
+  if (!(fi >> setw(MAX_WORD) >> w))
+    return fi;
+
+  // split w by '|' -> w, freq
+  char  buf[MAX_WORD];
+  char* token;
+  char* save;
+  const char* delim = "|";
+  strcpy(buf, w);
+  token = strtok_r(buf, delim, &save);
+  if (token == NULL) return fi;
+  strcpy(w, token);
+  token = strtok_r(NULL, delim, &save);
+  if (token == NULL) return fi;
+  ifreq = atoi(token);
+
+  if (strlen(w)==(MAX_WORD-1))
+    cerr << "ngram: a too long word was read ("
+        << w << ")\n";
+
+  ng.pushw(w);
+
+  if ( ifreq <= 1 ) ng.freq = 1;
+  else ng.freq = ifreq;
+
+  return fi;
+
+}
+
+3. LM 계산
+...
+# 사전을 만들기 위해서 빈도수 정보는 제거
+${python} ${CDIR}/strip_freq.py < ${_INPUT} > ${_INPUT}.key
+${IRSTLM}/bin/dict -InputFile=${_INPUT}.key -OutputFile=${DICT} -Freq=yes -sort=no
+${IRSTLM}/bin/split-dict.pl --input ${DICT} --output ${DICT}. --parts ${SPLIT}
+for subdict in `ls ${DICT}.*`
+do
+    filename=$(basename "$subdict")
+    extension="${filename##*.}"
+    ${IRSTLM}/bin/ngt -InputFile=${_INPUT} -FilterDict=${filename} -NgramSize=${NGRAM_SIZE} -OutputFile=${NGRAM}.${extension} -OutputGoogleFormat=yes &
+done
+...
+
 ```
   - [language models](http://www.umiacs.umd.edu/~jbg/teaching/INFM_718_2011/lecture_6.pdf)에서 map-reduce를 사용(with stupid back-off)하는 방법이 설명되어 있는데, 데이터의 규모가 커지면 복잡한 방법보다는 심플한 방법이 더 효율적이라는 결론
   - 따라서, 대용량 corpus로부터 LM을 학습할때는 MR을 이용한 직접 구현을 추천
