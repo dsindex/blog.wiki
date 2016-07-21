@@ -187,8 +187,13 @@ done
 ...
 
 ```
-  - [language models](http://www.umiacs.umd.edu/~jbg/teaching/INFM_718_2011/lecture_6.pdf)에서 map-reduce를 사용(with stupid back-off)하는 방법이 설명되어 있는데, 데이터의 규모가 커지면 복잡한 방법보다는 심플한 방법이 더 효율적이라는 결론
-  - 따라서, 대용량 corpus로부터 LM을 학습할때는 MR을 이용한 직접 구현을 추천
+  - '<unk>'에 대한 unigram score가 지나치게 큰 문제가 있다.
+```bash
+- arpa_lm 파일을 읽어서 '<unk>'에 해당하는 unigram 데이터를 찾고
+- '-10' 정도의 작은 값으로 수정해준다. 
+- 이렇게 하면 unknown이 섞여있는 ngram에 대한 lm score가 지나치게 높아지는 문제를 막을 수 있다. 
+```
+  - [language models](http://www.umiacs.umd.edu/~jbg/teaching/INFM_718_2011/lecture_6.pdf)에서 map-reduce를 사용(with stupid back-off)하는 방법이 설명되어 있는데, 데이터의 규모가 커지면 복잡한 방법보다는 심플한 방법이 더 효율적이라는 결론. 따라서, 대용량 corpus로부터 LM을 학습할때는 MR을 이용한 직접 구현을 추천
 
 ### Perplexity
   - [cross entropy and perplexity](https://courses.engr.illinois.edu/cs498jh/Slides/Lecture04.pdf)
