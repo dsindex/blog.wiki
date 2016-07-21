@@ -107,7 +107,44 @@ ${KENLM}/query -s arpa_lm.mmap
 ```c++
 DEBUG_LEVEL:1 dictionary size overflows code range 16777214
 
-irstlm-5.80.06/trunk/src/ngramtable.cpp
+원인을 분석해보면 
+
+컴파일 시 'MYCODESIZE=3'으로 컴파일되고
+
+Makefile.am:AM_CXXFLAGS = -isystem/usr/include -W -Wall -ffor-scope -D_FILE_OFFSET_BITS=64 -D_LARGE_FILES $(BOOST_CPPFLAGS) -DMYCODESIZE=3
+
+ngramtable.h에서 DEFCODESIZE가 3으로 설정된 다음
+
+#ifdef MYCODESIZE
+#define DEFCODESIZE  MYCODESIZE
+#else
+#define DEFCODESIZE  (int)2
+#endif
+
+tabletype(TABLETYPE tt,int codesize=DEFCODESIZE);
+
+여기서 CODESIZE에 3이 할당된다. 
+
+그런데, ngramtable.cpp에서 
+
+code_range[3]=16777214;
+
+이런 값이 최대 code range로 들어가 있으니, 
+
+bool ngramtable::check_dictsize_bound()
+{
+  if (dict->size() >= code_range[CODESIZE]) {
+        std::stringstream ss_msg;
+        ss_msg << "dictionary size overflows code range " << code_range[CODESIZE];
+        exit_error(IRSTLM_ERROR_MODEL, ss_msg.str());
+  }
+  return true;
+}
+
+여기서 중지되는 것이다.
+
+따라서, 
+ngramtable.cpp
 여기에서 해당하는 값을 늘려서, 별 문제없이 돌아가는 지 테스트해본다.
 
     code_range[1]=255;
@@ -117,6 +154,7 @@ irstlm-5.80.06/trunk/src/ngramtable.cpp
     code_range[4]=2147483640;
     code_range[6]=140737488360000LL; //stay below true limit
 //  code_range[6]=281474977000000LL; //stay below true limit 
+
 
 만약 compile-lm에서 아래와 같은 오류가 발생한다면, 
 
