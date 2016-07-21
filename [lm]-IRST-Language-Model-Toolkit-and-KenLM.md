@@ -187,7 +187,7 @@ done
 ...
 
 ```
-  - '<unk>'에 대한 unigram score가 지나치게 큰 문제가 있다.
+  - '\<unk\>'에 대한 unigram score가 지나치게 큰 문제가 있다.
 ```bash
 - arpa_lm 파일을 읽어서 '<unk>'에 해당하는 unigram 데이터를 찾고
 - '-10' 정도의 작은 값으로 수정해준다. 
