@@ -112,6 +112,12 @@
     ...
     ```
 
+### Etc
+  - 기타 주의 사항
+    - `make_lmdb.py` 등으로 db를 생성할 때, 기존 파일이 존재한다면 거기에 추가하게된다. 따라서, 미리 삭제를 해야함
+    - `map_size`를 크게 잡는 경우 virtual memory 사이즈도 그만큼 잡힌다. 32bit machine에서는 2G를 넘지 않게 해야한다.
+      - 하지만, 64bit에는 문제없음. VIRT가 크게 잡혀도 performance에 문제는 없음. 
+
 ### Code
   - [make_lmdb.py](https://github.com/dsindex/blog/blob/master/make_lmdb.py)
   - [search_lmdb.py](https://github.com/dsindex/blog/blob/master/search_lmdb.py)
