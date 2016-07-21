@@ -118,6 +118,20 @@ irstlm-5.80.06/trunk/src/ngramtable.cpp
     code_range[6]=140737488360000LL; //stay below true limit
 //  code_range[6]=281474977000000LL; //stay below true limit
 
+하지만, 여전히 
+
+loadtxt_ram()
+1-grams: reading 12806397 entries
+..done level 1
+2-grams: reading 32098299 entries
+......done level 2
+done
+OOV code is 12806396
+OOV code is 12806396
+OOV code is 12806396
+compile-lm: lmtable.h:247: virtual double irstlm::lmtable::setlogOOVpenalty(int): Assertion `dub > dict->size()' failed.
+
+compile-lm에서 core dump.
 
 ```
   - 쿼리 데이터와 같이 '빈도수'가 부착된 데이터에 대해서 LM 빌드할 경우
