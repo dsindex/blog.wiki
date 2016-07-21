@@ -109,14 +109,15 @@ DEBUG_LEVEL:1 dictionary size overflows code range 16777214
 
 irstlm-5.80.06/trunk/src/ngramtable.cpp
 여기에서 해당하는 값을 늘리는 경우, 별 문제없이 돌아가는 지 테스트해봤다.
- 
+
     code_range[1]=255;
-    code_range[2]=65535;
-//  code_range[3]=16777214;          //increase limit(modified)
-    code_range[3]=2147483640;
+//  code_range[2]=65535;
+//  code_range[3]=16777214;
+    code_range[2]=16777214;          //increase limit for codesize 2
+    code_range[3]=2147483640;        //increase limit for codesize 3
     code_range[4]=2147483640;
     code_range[6]=140737488360000LL; //stay below true limit
-//  code_range[6]=281474977000000LL; //stay below true limit
+//  code_range[6]=281474977000000LL; //stay below true limit 
 
 하지만, 여전히 아래와 같은 문제가 생김.
 
