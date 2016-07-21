@@ -104,7 +104,7 @@ ${KENLM}/query -s arpa_lm.mmap
 
 ### Weakness of IRSTLM
   - 15G 정도 news corpus를 가지고 학습하는 경우, 아래와 같은 에러가 난다
-```
+```c++
 DEBUG_LEVEL:1 dictionary size overflows code range 16777214
 
 irstlm-5.80.06/trunk/src/ngramtable.cpp
