@@ -112,7 +112,7 @@ irstlm-5.80.06/trunk/src/ngramtable.cpp
  
     code_range[1]=255;
     code_range[2]=65535;
-//  code_range[3]=16777214;          //increase limit for bigram(by index.shin)
+//  code_range[3]=16777214;          //increase limit(modified)
     code_range[3]=2147483640;
     code_range[4]=2147483640;
     code_range[6]=140737488360000LL; //stay below true limit
