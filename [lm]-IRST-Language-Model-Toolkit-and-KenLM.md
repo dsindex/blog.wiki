@@ -108,18 +108,17 @@ ${KENLM}/query -s arpa_lm.mmap
 DEBUG_LEVEL:1 dictionary size overflows code range 16777214
 
 irstlm-5.80.06/trunk/src/ngramtable.cpp
-여기에서 해당하는 값을 늘리는 경우, 별 문제없이 돌아가는 지 테스트해봤다.
+여기에서 해당하는 값을 늘려서, 별 문제없이 돌아가는 지 테스트해본다.
 
     code_range[1]=255;
-//  code_range[2]=65535;
+    code_range[2]=65535;
 //  code_range[3]=16777214;
-    code_range[2]=16777214;          //increase limit for codesize 2
     code_range[3]=2147483640;        //increase limit for codesize 3
     code_range[4]=2147483640;
     code_range[6]=140737488360000LL; //stay below true limit
 //  code_range[6]=281474977000000LL; //stay below true limit 
 
-하지만, 여전히 아래와 같은 문제가 생김.
+만약 compile-lm에서 아래와 같은 오류가 발생한다면, 
 
 loadtxt_ram()
 1-grams: reading 12806397 entries
@@ -132,9 +131,7 @@ OOV code is 12806396
 OOV code is 12806396
 compile-lm: lmtable.h:247: virtual double irstlm::lmtable::setlogOOVpenalty(int): Assertion `dub > dict->size()' failed.
 
-compile-lm에서 core dump.
-
-따라서, compile-lm --dub=100000000
+compile-lm --dub=100000000
 이렇게 dictionary upper bound를 늘려서 실행시키자. 
 
 ```
