@@ -172,6 +172,8 @@ compile-lm: lmtable.h:247: virtual double irstlm::lmtable::setlogOOVpenalty(int)
 compile-lm --dub=100000000
 이렇게 dictionary upper bound를 늘려서 실행시키자. 
 
+하지만, 아래와 같은 오류가 발생하면 더이상 처리 방법이 안보인다. -_-
+
 iarpa_lm arpa_lm
 inpfile: iarpa_lm
 outfile: arpa_lm
