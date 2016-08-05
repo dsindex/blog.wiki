@@ -4,12 +4,10 @@
   - [Bag of Tricks for Efficient Text Classification](https://arxiv.org/pdf/1607.01759v2.pdf)
 - training word vector
 ```shell
-# i trained word vectors with a huge news corpus(Korean)
-$ ls -alrh data/news-huge.txt
-
+# i trained word vectors with a huge news corpus(Korean text, 138G)
 $ ./fasttext skipgram -input ${DATADIR}/news-huge.txt -output ${RESULTDIR}/news-huge -lr 0.025 -dim 100 \
        -ws 5 -epoch 1 -minCount 5 -neg 5 -loss ns -bucket 2000000 \
-       -minn 3 -maxn 6 -thread 4 -verbose 1000 -t 1e-4
+       -minn 3 -maxn 6 -thread 16 -verbose 1000 -t 1e-4
 
 ```
 - classification results
