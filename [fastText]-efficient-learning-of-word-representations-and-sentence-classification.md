@@ -9,6 +9,7 @@ $ ./fasttext skipgram -input ${DATADIR}/news-huge.txt -output ${RESULTDIR}/news-
        -ws 5 -epoch 1 -minCount 5 -neg 5 -loss ns -bucket 2000000 \
        -minn 3 -maxn 6 -thread 16 -verbose 1000 -t 1e-4
 
+# it took () hours for training
 ```
 - classification results
 ```shell
