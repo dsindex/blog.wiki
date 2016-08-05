@@ -2,8 +2,19 @@
 - paper
   - [Enriching Word Vectors with Subword Information](https://arxiv.org/pdf/1607.04606v1.pdf)
   - [Bag of Tricks for Efficient Text Classification](https://arxiv.org/pdf/1607.01759v2.pdf)
-- classification results
+- training word vector
+```shell
+# i trained word vectors with a huge news corpus(Korean)
+$ ls -alrh data/news-huge.txt
+
+$ ./fasttext skipgram -input ${DATADIR}/news-huge.txt -output ${RESULTDIR}/news-huge -lr 0.025 -dim 100 \
+       -ws 5 -epoch 1 -minCount 5 -neg 5 -loss ns -bucket 2000000 \
+       -minn 3 -maxn 6 -thread 4 -verbose 1000 -t 1e-4
+
 ```
+- classification results
+```shell
+$ ./classification-results.sh
 ...
 Working on dataset ag_news
 P@1: 0.924
