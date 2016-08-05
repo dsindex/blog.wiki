@@ -2,6 +2,7 @@
 - [rmq](http://en.wikipedia.org/wiki/Range_minimum_query)
 - autocomplete c++ implementation using segment tree and rmq
   - [lib-frace](https://github.com/duckduckgo/cpp-libface)
+    - refactoring code [autocomplete_libface](https://github.com/dsindex/autocomplete_libface)
 - completion trie and rmq trie
   - [Space-Efficient Data Structures for Top-k Completion](http://www2013.org/proceedings/p583.pdf)
   - implemented in [succint](https://github.com/ot/succinct)
