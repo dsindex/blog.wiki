@@ -3,7 +3,7 @@
 
 - [answer](https://gist.github.com/lijenpan/66aab7f95f36e3e164b8c0a32e7a37fc)
 
-- check unlimited integer range
+- check unlimited integer range of python
 ```python
 import sys
 print type(sys.maxint)  # sys.maxsize for python3
