@@ -29,7 +29,6 @@ for n in nums :
         print 'found = ',n
     tmp |= (1 << n)
     print type(tmp)
-```
 
     <type 'int'>
     9223372036854775807
