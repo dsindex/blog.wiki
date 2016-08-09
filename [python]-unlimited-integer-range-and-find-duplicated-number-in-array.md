@@ -53,8 +53,5 @@ for n in nums :
     found =  35
     <type 'long'>
 
-
-
-```python
-
 ```
+- reference : http://stackoverflow.com/a/9860611
