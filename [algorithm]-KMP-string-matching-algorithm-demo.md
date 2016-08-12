@@ -1,6 +1,4 @@
-- [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
-- [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
-
+- [animation](http://whocouldthat.be/visualizing-string-matching/)
 ```
 text      : abcabcabcabda
 pattern   : abcabd
@@ -21,4 +19,16 @@ pattern 매칭을 시작할수 있을 것이다.
 그런데, 가장 앞 문자 하나만 고려하지 않고, 가장 앞 두문자를 고려한다면 어떨까? 
 가장 앞 세문자를 고려한다면? 
 이런 컨셉은 mismatch 앞 부분 문자열의 prefix와 suffix가 같은 최장 길이를 통해서 구현되는 것이다. 
+
+animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail value'를 계산해둔다. 
+
+a  -1
+b  0
+c  0
+a  0
+b  1    <- 여기서 실패하면 1문자 점프
+d  2    <- 여기서 실패하면 2문자 점프
+
 ```
+- [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
+- [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
