@@ -29,6 +29,8 @@ animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail valu
 4  b  1    <- 여기서 실패하면 4 - 1 점프
 5  d  2    <- 여기서 실패하면 5 - 2 점프
 
+time complexity : O(n + m)
+worst case : O(2n)
 ```
 - [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
 - [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
@@ -60,4 +62,7 @@ pattern :       abcabd
 다시 뒤에서부터 비교하면 
 match found
 
+time complexity : O(n+m)
+worst case : O(nm)
+Galil rule : O(n+m) for worst case
 ```
