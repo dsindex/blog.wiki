@@ -33,3 +33,31 @@ animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail valu
 - [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
 - [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
 - [BM algorithm](http://snisni.tistory.com/m/post/87)
+```
+kmp 알고리즘과 자주 비교되는 string matching 알고리즘이다.
+기본 아이디어는 두가지
+
+1. 패턴을 뒤에서부터 비교한다
+2. last occurrence table을 사용한다
+ 
+text    : abcabcabcabda
+pattern : abcabd
+
+현재 text[5]=c에서 mismatch
+'c'의 pattern에서 last occurrence는 
+pattern[2]이므로 text와 align을 하면
+
+text    : abcabcabcabda
+pattern :    abcabd
+
+다시 pattern의 끝부터 비교시작
+text[8]=c에서 mismatch
+다시 align
+
+text    : abcabcabcabda
+pattern :       abcabd
+
+다시 뒤에서부터 비교하면 
+match found
+
+```
