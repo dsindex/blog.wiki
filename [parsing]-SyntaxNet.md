@@ -49,6 +49,7 @@ pass VB ROOT
   - train UD_English Corpus from Universal Treebank
   ```
   - evaluation accuracy is around 88%, not that high.
+    - check only parsing accuracy. i.e, pos tags are given
   ```
   - train Korean Sejong Corpus
   ```
