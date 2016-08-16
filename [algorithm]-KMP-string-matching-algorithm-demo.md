@@ -22,12 +22,12 @@ pattern 매칭을 시작할수 있을 것이다.
 
 animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail value'를 계산해둔다. 
 
-a  -1
-b  0
-c  0
-a  0
-b  1    <- 여기서 실패하면 1문자 점프
-d  2    <- 여기서 실패하면 2문자 점프
+0  a  -1   <- 여기서 실패하면 0 - (-1) 점프
+1  b  0    <- 여기서 실패하면 1 - 0 점프
+2  c  0    <- 여기서 실패하면 2 - 0 점프
+3  a  0    <- 여기서 실패하면 3 - 0 점프
+4  b  1    <- 여기서 실패하면 4 - 1 점프
+5  d  2    <- 여기서 실패하면 5 - 2 점프
 
 ```
 - [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
