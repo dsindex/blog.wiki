@@ -32,3 +32,4 @@ animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail valu
 ```
 - [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
 - [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
+- [BM algorithm](http://snisni.tistory.com/m/post/87)
