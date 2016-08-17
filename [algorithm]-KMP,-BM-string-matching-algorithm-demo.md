@@ -32,6 +32,9 @@ animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail valu
 
 time complexity : O(n + m)
 worst case : O(2n), prefix/suffix 매칭되는 것이 없는 pattern인 경우
+
+* KMP를 multi pattern으로 확장한 버전이 Aho-Corasick 알고리즘
+
 ```
 - BM algorithm
 ```
