@@ -57,10 +57,10 @@ F[j=4]=2
 j - F[j=4] = 5 - 2 = 3
 즉, 3만큼 pattern으로 shift(jump)시킨다. 
 (pattern을 shift시킨다는 것은 결국 text position i를 옮긴다는 것과 같다.
- 설명의 편의를 위해서 pattern을 shift시킨다고 표현.) 
-그리고나서 pattern 비교 position을 F[j=4]=2로 잡는다. 
+ 설명의 편의를 위해서 pattern을 shift시킨다고 표현.
+ i=3) 
+그리고나서 pattern position j를 F[j=4]=2로 잡는다. j=2
 즉, 앞에 'ab'는 다시 비교할 필요가 없으니 'c'부터 비교하라는 의미이다. 
-
 
 time complexity : O(n + m)
 worst case : O(2n), prefix/suffix 매칭되는 것이 없는 pattern인 경우
