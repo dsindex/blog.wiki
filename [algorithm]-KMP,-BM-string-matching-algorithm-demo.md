@@ -68,6 +68,8 @@ time complexity : O(n+m)
 worst case : O(nm), text/pattern 둘다 동일한 문자가 반복되는 경우
 Galil rule : O(n+m) for worst case
 ```
+![bm](http://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory&fname=http%3A%2F%2Fcfs.tistory.com%2Fattach%2F6445%2F790985.bmp)
+
 - references
   - [reference 1](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
   - [reference 2](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
