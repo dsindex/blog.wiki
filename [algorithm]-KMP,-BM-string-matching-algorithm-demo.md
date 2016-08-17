@@ -1,4 +1,5 @@
 - [animation](http://whocouldthat.be/visualizing-string-matching/)
+- KMP algorithm
 ```
 text      : abcabcabcabda
 pattern   : abcabd
@@ -32,9 +33,7 @@ animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail valu
 time complexity : O(n + m)
 worst case : O(2n), prefix/suffix 매칭되는 것이 없는 pattern인 경우
 ```
-- [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
-- [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
-- [BM algorithm](http://snisni.tistory.com/m/post/87)
+- BM algorithm
 ```
 kmp 알고리즘과 자주 비교되는 string matching 알고리즘이다.
 기본 아이디어는 두가지
@@ -66,3 +65,7 @@ time complexity : O(n+m)
 worst case : O(nm), text/pattern 둘다 동일한 문자가 반복되는 경우
 Galil rule : O(n+m) for worst case
 ```
+- references
+  - [reference 1](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
+  - [reference 2](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
+  - [reference 3](http://snisni.tistory.com/m/post/87)
