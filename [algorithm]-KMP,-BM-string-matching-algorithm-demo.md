@@ -34,8 +34,9 @@ time complexity : O(n + m)
 worst case : O(2n), prefix/suffix 매칭되는 것이 없는 pattern인 경우
 
 * KMP를 multi pattern으로 확장한 버전이 Aho-Corasick 알고리즘
-
 ```
+![kmp](https://dl.dropboxusercontent.com/u/5061852/kmp)
+
 - BM algorithm
 ```
 kmp 알고리즘과 자주 비교되는 string matching 알고리즘이다.
@@ -68,7 +69,7 @@ time complexity : O(n+m)
 worst case : O(nm), text/pattern 둘다 동일한 문자가 반복되는 경우
 Galil rule : O(n+m) for worst case
 ```
-![bm](http://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory&fname=http%3A%2F%2Fcfs.tistory.com%2Fattach%2F6445%2F790985.bmp)
+![bm](https://dl.dropboxusercontent.com/u/5061852/bm)
 
 - references
   - [reference 1](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
