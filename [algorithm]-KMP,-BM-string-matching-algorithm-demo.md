@@ -30,6 +30,13 @@ animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail valu
 4  b  1    <- 여기서 실패하면 4 - 1 점프
 5  d  2    <- 여기서 실패하면 5 - 2 점프
 
+fail value 혹은 failure function을 계산하는 방법은 아래 그림에 있는 알고리즘에 잘 설명되어 있다. 
+기본 아이디어는 두개의 i, j index를 가지고 시작하는데,
+pattern : abcabd
+F[0]=-1, i <- 1, j <- 0
+최초 'ab'에 대해서 체크하면 같은 char가 없기 때문에 
+
+
 time complexity : O(n + m)
 worst case : O(2n), prefix/suffix 매칭되는 것이 없는 pattern인 경우
 
