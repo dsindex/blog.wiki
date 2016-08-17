@@ -30,7 +30,7 @@ animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail valu
 5  d  2    <- 여기서 실패하면 5 - 2 점프
 
 time complexity : O(n + m)
-worst case : O(2n)
+worst case : O(2n), prefix/suffix 매칭되는 것이 없는 pattern인 경우
 ```
 - [reference](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
 - [reference](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
@@ -63,6 +63,6 @@ pattern :       abcabd
 match found
 
 time complexity : O(n+m)
-worst case : O(nm)
+worst case : O(nm), text/pattern 둘다 동일한 문자가 반복되는 경우
 Galil rule : O(n+m) for worst case
 ```
