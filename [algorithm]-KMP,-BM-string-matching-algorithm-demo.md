@@ -35,7 +35,7 @@ worst case : O(2n), prefix/suffix 매칭되는 것이 없는 pattern인 경우
 
 * KMP를 multi pattern으로 확장한 버전이 Aho-Corasick 알고리즘
 ```
-![kmp](https://dl.dropboxusercontent.com/u/5061852/kmp)
+![kmp](https://dl.dropboxusercontent.com/u/5061852/kmp.jpg)
 
 - BM algorithm
 ```
@@ -69,7 +69,7 @@ time complexity : O(n+m)
 worst case : O(nm), text/pattern 둘다 동일한 문자가 반복되는 경우
 Galil rule : O(n+m) for worst case
 ```
-![bm](https://dl.dropboxusercontent.com/u/5061852/bm)
+![bm](https://dl.dropboxusercontent.com/u/5061852/bm.jpg)
 
 - references
   - [reference 1](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
