@@ -23,18 +23,43 @@ pattern 매칭을 시작할수 있을 것이다.
 
 animation을 보면 알겠지만, 패턴 'abcabd'에 대해서 미리 'fail value'를 계산해둔다. 
 
-0  a  -1   <- 여기서 실패하면 0 - (-1) 점프
-1  b  0    <- 여기서 실패하면 1 - 0 점프
-2  c  0    <- 여기서 실패하면 2 - 0 점프
-3  a  0    <- 여기서 실패하면 3 - 0 점프
-4  b  1    <- 여기서 실패하면 4 - 1 점프
-5  d  2    <- 여기서 실패하면 5 - 2 점프
-
 fail value 혹은 failure function을 계산하는 방법은 아래 그림에 있는 알고리즘에 잘 설명되어 있다. 
-기본 아이디어는 두개의 i, j index를 가지고 시작하는데,
-pattern : abcabd
-F[0]=-1, i <- 1, j <- 0
-최초 'ab'에 대해서 체크하면 같은 char가 없기 때문에 
+두개의 i, j index를 가지고 시작
+pattern P : abcabd
+i=1, j=0, F[i=0]=0
+i=1, j=0, 'ab'에 대해서 체크하면 같은 char가 없기 때문에 F[i=1]=0
+i=2, j=0, 'abc'에 대해서도 마찬가지로 F[i=2]=0
+i=3, j=0, 'abca'에 대해서 P[i=3] == P[j=0] == 'a', F[i=3] = j + 1 = 1
+i=4, j=1, 'abcab'에 대해서 P[i=4] == P[j=1] == 'b', F[i=3] = j + 1 = 2
+i=5, j=2, 'abcabd'에 대해서 P[i=5] != P[j=2], j > 0, j=F[j-1]=F[1]=0 (다시 처음으로)
+i=5, j=0, 'abcabd'에 대해서 P[i=5] != P[j=0], F[i=5]=0
+i=6, break
+
+i  P  F
+0  a  0
+1  b  0
+2  c  0
+3  a  1
+4  b  2
+5  d  0
+
+다시 처음 예로 돌아가서 설명하면 
+ 
+text      : abcabcabcabda
+pattern   : abcabd
+shift          abcabd               
+compare          |
+
+text position i, pattern position j라고 하자. 
+i=5, j=5, 'd'에서 mismatch가 발생한다. 
+그러면 'd' 바로 앞 문자에 대해서(j=4)
+F[j=4]=2
+j - F[j=4] = 5 - 2 = 3
+즉, 3만큼 pattern으로 shift(jump)시킨다. 
+(pattern을 shift시킨다는 것은 결국 text position i를 옮긴다는 것과 같다.
+ 설명의 편의를 위해서 pattern을 shift시킨다고 표현.) 
+그리고나서 pattern 비교 position을 F[j=4]=2로 잡는다. 
+즉, 앞에 'ab'는 다시 비교할 필요가 없으니 'c'부터 비교하라는 의미이다. 
 
 
 time complexity : O(n + m)
