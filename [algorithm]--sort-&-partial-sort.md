@@ -20,7 +20,24 @@
   left -> right-1 까지 이동하면서, list[storeIndex]에 pivotValue보다 더 작은 값을 저장하고 마지막에 pivotValue를 list[storeIndex] 위치에 저장하면 끝.  
 
    ```
-   예를 들면, 
+   예를 들면, list = '45312'
+   pivotIndex = 2
+   partition(list, 0, 4, 2)
+   '45312'
+   left = 0, right = 4, pivotIndex = 2
+   pivotValue = 3
+   pivotIndex와 right를 swap '45213'
+   storeIndex = 0
+   for i from 0 to 3 루프를 시작
+     list[i]와 pivotValue를 비교
+     list[0]=4 > pivotValue=3, do nothing, '45213'
+     list[1]=5 > pivotValue=3, do nothing, '45213'
+     list[2]=2 < pivotValue=3, swap(list[storeIndex], list[2]), '25413', storeIndex=1
+     list[3]=1 < pivotValue=3, swap(list[storeIndex], list[3]), '21453', storeIndex=2
+   swap(list[storeIndex], list[right]), '21345'
+   여기까지 오면 결국 '3'보다 작은 값들은 앞쪽으로 이동하고 큰 값들은 뒤쪽으로 이동한다는 것을 알 수 있다.
+   즉, '3'은 전체 리스트에서 storeIndex번째로 큰 값이 된다.
+   이런 정보는 아래쪽에 quick select 알고리즘의 핵심 아이디어로 활용된다.  
    ```
  
 - 이미 데이터가 정렬된 경우 최악의 성능을 보인다  
