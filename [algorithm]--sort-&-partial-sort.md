@@ -18,6 +18,10 @@
    ```   
    
   left -> right-1 까지 이동하면서, list[storeIndex]에 pivotValue보다 더 작은 값을 저장하고 마지막에 pivotValue를 list[storeIndex] 위치에 저장하면 끝.  
+
+   ```
+   예를 들면, 
+   ```
  
 - 이미 데이터가 정렬된 경우 최악의 성능을 보인다  
 
