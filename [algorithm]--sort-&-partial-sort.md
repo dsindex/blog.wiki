@@ -136,7 +136,7 @@
 
 ### 7. [merge sort](https://en.wikipedia.org/wiki/Merge_sort)
 
-- 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘.
+- 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘.  
   worst/average time complexity
 
   > n*log(n)
