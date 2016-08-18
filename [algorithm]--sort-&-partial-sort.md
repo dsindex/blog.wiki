@@ -36,7 +36,7 @@
      list[3]=1 < pivotValue=3, swap(list[storeIndex], list[3]), '21453', storeIndex=2
    swap(list[storeIndex], list[right]), '21345'
    여기까지 오면 결국 '3'보다 작은 값들은 앞쪽으로 이동하고 큰 값들은 뒤쪽으로 이동한다는 것을 알 수 있다.
-   즉, '3'은 전체 리스트에서 storeIndex번째로 큰 값이 된다.
+   즉, '3'은 전체 리스트에서 storeIndex번째(0-based)로 큰 값이 된다.
    이런 정보는 아래쪽에 quick select 알고리즘의 핵심 아이디어로 활용된다.  
    ```
  
