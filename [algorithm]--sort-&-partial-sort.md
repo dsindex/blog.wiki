@@ -133,3 +133,10 @@
   time complexity 
  
   > n^2  
+
+### 7. [merge sort](https://en.wikipedia.org/wiki/Merge_sort)
+
+- 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘
+  worst/everage time complexity
+
+  > n*log(n)
