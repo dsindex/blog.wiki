@@ -1,7 +1,16 @@
-- [git](https://github.com/facebookresearch/fastText)
+- [fastText](https://github.com/facebookresearch/fastText)
 - paper
   - [Enriching Word Vectors with Subword Information](https://arxiv.org/pdf/1607.04606v1.pdf)
+  ```
+  - originally same as word2vec
+  - using subword(3-5 character n-gram of a word) feature via bucket
+  ```
   - [Bag of Tricks for Efficient Text Classification](https://arxiv.org/pdf/1607.01759v2.pdf)
+  ```
+  - similar architecture like CBOW model
+  - 'Bag of Tricks' for n-gram features via bucket
+  - hierarchical softmax for very large output classes 
+  ```
 - training word vector
 ```shell
 # i trained word vectors with a huge news corpus(Korean text, 138G)
@@ -9,7 +18,6 @@ $ ./fasttext skipgram -input ${DATADIR}/news-huge.txt -output ${RESULTDIR}/news-
        -ws 5 -epoch 1 -minCount 5 -neg 5 -loss ns -bucket 2000000 \
        -minn 3 -maxn 6 -thread 16 -verbose 1000 -t 1e-4
 
-# it took () hours for training
 ```
 - classification results
 ```shell
@@ -51,3 +59,5 @@ __label__2 , good stuff , i ' m getting buff as i type ...
 __label__1 , bad trimmer and service , i bought this trimmer 12/20/07 ...
 ...
 ```
+- [python interface fastText.py](https://github.com/salestock/fastText.py)
+- [test code for fastText.py](https://github.com/dsindex/pyfastText)
