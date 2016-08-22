@@ -1,4 +1,4 @@
-- comment
+- basic
 ```
 논문이나 tensorflow같은 툴에서 neural net으로 forward, backward 계산할때, 
 수식을 보면 notation이 헷갈릴때가 많다. 
@@ -50,7 +50,7 @@ WT = tf.transpose(W)
 y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 하지만, 별로 자연스럽지는 않다.
 ```
-- notation from [here](https://github.com/dsindex/blog/wiki/%5Bneural-network%5D-neural-network-and-deep-learning)
+- [notation](https://github.com/dsindex/blog/wiki/%5Bneural-network%5D-neural-network-and-deep-learning)
 - BP1
 ![nn_1](https://dl.dropboxusercontent.com/u/5061852/nn_1.jpeg)
 ![nn_2](https://dl.dropboxusercontent.com/u/5061852/nn_2.jpeg)
