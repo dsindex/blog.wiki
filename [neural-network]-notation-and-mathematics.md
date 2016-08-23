@@ -1,5 +1,5 @@
 #### basic notation
-- [reference](https://github.com/dsindex/blog/wiki/%5Bneural-network%5D-neural-network-and-deep-learning) )
+- [reference](https://github.com/dsindex/blog/wiki/%5Bneural-network%5D-neural-network-and-deep-learning)
 ```
 논문이나 tensorflow같은 툴에서 neural net으로 forward, backward 계산할때, 
 수식을 보면 notation이 헷갈릴때가 많다. 
