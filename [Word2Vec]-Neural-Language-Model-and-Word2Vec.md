@@ -4,6 +4,7 @@ Vector Space](http://arxiv.org/pdf/1301.3781.pdf)
   - [Distributed Representations of Words and Phrases
 and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
   - [word2vec Parameter Learning Explained](http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf)
+  ![word2vec_1](https://dl.dropboxusercontent.com/u/5061852/word2vec_1.jpeg)
   - [word2vec 관련 이론 정리](https://shuuki4.wordpress.com/2016/01/27/word2vec-%EA%B4%80%EB%A0%A8-%EC%9D%B4%EB%A1%A0-%EC%A0%95%EB%A6%AC/)
   - [hierarchical softmax](https://yinwenpeng.wordpress.com/2013/09/26/hierarchical-softmax-in-neural-network-language-model/)
   - [original google word2vec in C](https://code.google.com/p/word2vec/)
