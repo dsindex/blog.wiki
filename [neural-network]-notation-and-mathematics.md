@@ -1,4 +1,5 @@
-- basic notation ( [reference](https://github.com/dsindex/blog/wiki/%5Bneural-network%5D-neural-network-and-deep-learning) )
+#### basic notation
+- [reference](https://github.com/dsindex/blog/wiki/%5Bneural-network%5D-neural-network-and-deep-learning) )
 ```
 논문이나 tensorflow같은 툴에서 neural net으로 forward, backward 계산할때, 
 수식을 보면 notation이 헷갈릴때가 많다. 
@@ -50,6 +51,8 @@ WT = tf.transpose(W)
 y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 하지만, 별로 자연스럽지는 않다.
 ```
+
+### mathematics
 - BP1
 ![nn_1](https://dl.dropboxusercontent.com/u/5061852/nn_1.jpeg)
 ![nn_2](https://dl.dropboxusercontent.com/u/5061852/nn_2.jpeg)
@@ -59,4 +62,4 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 ![nn_4](https://dl.dropboxusercontent.com/u/5061852/nn_4.jpeg)
 - [derivative of softmax function](http://peterroelants.github.io/posts/neural_network_implementation_intermezzo02/)
   - combined form : http://stats.stackexchange.com/a/92309
-  ![nn_5](https://dl.dropboxusercontent.com/u/5061852/nn_5.jpeg)
+![nn_5](https://dl.dropboxusercontent.com/u/5061852/nn_5.jpeg)
