@@ -3,15 +3,22 @@
 - required
   - [foma](https://code.google.com/archive/p/foma/)
   ```
-  stack full을 피하기 위해서, int_stack.c를 수정하고 다시 컴파일해야함.
-  
+  * stack full을 피하기 위해서, int_stack.c를 수정하고 다시 컴파일해야함.
+  $ cd foma-0.9.18
+  $ vi int_stack.c
+  ...
   #define MAX_STACK 2097152*10
   #define MAX_PTR_STACK 2097152*10
 
   static int a[MAX_STACK];
   static int top = -1;
   ...
+  $ make ; sudo make install
   ```
   - [kyfd](http://www.phontron.com/kyfd/)
     - [xerces-c](http://xerces.apache.org/xerces-c/download.cgi)
+    ```
+    $ cd xerces-c-3.1.4
+    $ ./configure ; make ; sudo make install
+    ```
     - [OpenFST](http://www.openfst.org/twiki/bin/view/FST/WebHome)
