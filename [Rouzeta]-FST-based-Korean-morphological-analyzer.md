@@ -15,14 +15,18 @@
   ...
   $ make ; sudo make install
   ```
+  - [xerces-c](http://xerces.apache.org/xerces-c/download.cgi)
+  ```
+  $ cd xerces-c-3.1.4
+  $ ./configure ; make ; sudo make install
+  ```
+  - [OpenFST](http://www.openfst.org/twiki/bin/view/FST/WebHome)
+  ```
+  $ openfst-1.5.4
+  $ ./configure ; make ; sudo make install
+  ```
   - [kyfd](http://www.phontron.com/kyfd/)
-    - [xerces-c](http://xerces.apache.org/xerces-c/download.cgi)
-    ```
-    $ cd xerces-c-3.1.4
-    $ ./configure ; make ; sudo make install
-    ```
-    - [OpenFST](http://www.openfst.org/twiki/bin/view/FST/WebHome)
-    ```
-    $ openfst-1.5.4
-    $ ./configure ; make ; sudo make install
-    ```
+  ```
+  $ cd kyfd-0.0.5
+  $ ./configure ; make ; sudo make install
+  ```
