@@ -22,16 +22,14 @@
   ```
   - [OpenFST](http://www.openfst.org/twiki/bin/view/FST/WebHome)
   ```
-  $ openfst-1.5.4
+  $ openfst-1.3.2
   $ ./configure ; make ; sudo make install
+  # <주의> 최신 버전으로 하면, kyfd 컴파일시 오류가 발생한다.
   ```
   - [kyfd](http://www.phontron.com/kyfd/)
   ```
   $ cd kyfd-0.0.5
-  $ ./configure CXXFLAGS='-g -O2 -std=c++11' ; make ; sudo make install
-  # make 오류가 발생, 'no member named Final', 'no member named Priority'
-  # 관련 이슈, https://github.com/neubig/kyfd/issues/1
-  # 실행파일을 만들어내지는 못했지만, Rouzeta/Tagger/kyfd 실행파일을 사용해볼수는 있음.
+  $ ./configure ; make ; sudo make install
   ```
 
 - 형태소분석
@@ -62,8 +60,8 @@ apply up> 형태소분석은
 - 태깅
 ```
 $ cd KFST/Tagger
-$ ldd kyfd
-$ export LD_LIBRARY_PATH=/usr/local/lib
+# 직접 설치한 kyfd를 사용한다.
+$ rm kyfd
 $ cat testme.txt | ./kyfd koreanuni.xml
 --------------------------
 -- Started Kyfd Decoder --
