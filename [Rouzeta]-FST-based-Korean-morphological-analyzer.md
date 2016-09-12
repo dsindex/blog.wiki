@@ -31,6 +31,7 @@
   $ ./configure CXXFLAGS='-g -O2 -std=c++11' ; make ; sudo make install
   # make 오류가 발생, 'no member named Final', 'no member named Priority'
   # 관련 이슈, https://github.com/neubig/kyfd/issues/1
+  # 실행파일을 만들어내지는 못했지만, Rouzeta/Tagger/kyfd 실행파일을 사용해볼수는 있음.
   ```
 
 - 형태소분석
