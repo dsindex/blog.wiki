@@ -28,5 +28,6 @@
   - [kyfd](http://www.phontron.com/kyfd/)
   ```
   $ cd kyfd-0.0.5
-  $ ./configure ; make ; sudo make install
+  $ ./configure CXXFLAGS='-g -O2 -std=c++11' ; make ; sudo make install
+  # make 오류가 발생, 'no member named Final', 'no member named Priority'
   ```
