@@ -22,3 +22,7 @@
     $ ./configure ; make ; sudo make install
     ```
     - [OpenFST](http://www.openfst.org/twiki/bin/view/FST/WebHome)
+    ```
+    $ openfst-1.5.4
+    $ ./configure ; make ; sudo make install
+    ```
