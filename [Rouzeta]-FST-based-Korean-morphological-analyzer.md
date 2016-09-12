@@ -22,7 +22,7 @@
   ```
   - [OpenFST](http://www.openfst.org/twiki/bin/view/FST/WebHome)
   ```
-  $ openfst-1.5.4
+  $ openfst-1.3.4
   $ ./configure ; make ; sudo make install
   ```
   - [kyfd](http://www.phontron.com/kyfd/)
