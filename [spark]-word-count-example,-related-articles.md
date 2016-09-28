@@ -130,8 +130,11 @@ spark-submit --master yarn-client --name ${name} --num-executors ${executors} --
 이것은 mmap이 지원되는 trie를(지원 안돼도 상관없지만 메모리를 적게 사용하려면 필요) 빌드해두고,  
 filtering.py에서 데이터를 읽어서 topn.tri에 해당하는 것만 필터링하는 코드의 일부분이다. 
 여기서 사용되는 trie의 c extension library는 --files 옵션을 이용해서 executor의 working directory로 전송한다.
-마찬가지로 topn.tri도 working directory로 전송한다. '/local/topn.tri#topn.tri'에서 '#' 뒤쪽은 해당 파일이 
-executor의 working directory에 전송된 이후, 참조되는 이름이다.  
+마찬가지로 topn.tri도 --archives 옵션을 이용해서 working directory로 전송한다.
+(--files와 --archives는 기본적으로 같은 옵션이다) 
+'/local/topn.tri#topn.tri'에서 '#' 뒤쪽은 해당 파일이 executor의 working directory에 전송된 이후, 
+참조되는 이름이다.  
+
 
 filtering.py 내부에서 trie를 참조하는 코드는 아래와 같다.
 
