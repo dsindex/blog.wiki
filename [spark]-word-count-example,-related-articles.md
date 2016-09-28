@@ -117,19 +117,21 @@ pp.toDF().save('/path/to/hdfs', 'json')
 
 #### using external c extension
 ```shell
-python mktrie.py -p topn.txt -b topn.tri
-./send_resource.sh topn.tri
+
+tri 사전을 빌드한다.
+$ python mktrie.py -p /local/topn.txt -b /local/topn.tri
 
 name=filtering
 executors=32
 memory=5G
-prog="filtering.py --topn=/remote/path/topn.tri --out=/output/path"
-spark-submit --master yarn-client --name ${name} --num-executors ${executors} --executor-memory ${memory} --files libtrie.so ${prog}
+prog="filtering.py --topn=./topn.tri --out=/output/path"
+spark-submit --master yarn-client --name ${name} --num-executors ${executors} --executor-memory ${memory} --files libtrie.so --archives "/local/topn.tri#topn.tri" ${prog}
 
-이것은 mmap이 지원되는 trie를(지원 안돼도 상관없지만 메모리를 적게 사용하려면 필요) 빌드해서 
-data node의 특정 디렉토리(/remote/path/)에 전송하고
+이것은 mmap이 지원되는 trie를(지원 안돼도 상관없지만 메모리를 적게 사용하려면 필요) 빌드해두고,  
 filtering.py에서 데이터를 읽어서 topn.tri에 해당하는 것만 필터링하는 코드의 일부분이다. 
-(여기서 사용되는 trie의 c extension library는 --files 옵션을 이용해서 executor의 working directory로 전송한다.)
+여기서 사용되는 trie의 c extension library는 --files 옵션을 이용해서 executor의 working directory로 전송한다.
+마찬가지로 topn.tri도 working directory로 전송한다. '/local/topn.tri#topn.tri'에서 '#' 뒤쪽은 해당 파일이 
+executor의 working directory에 전송된 이후, 참조되는 이름이다.  
 
 filtering.py 내부에서 trie를 참조하는 코드는 아래와 같다.
 
