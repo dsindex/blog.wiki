@@ -136,7 +136,7 @@ filtering.py에서 데이터를 읽어서 topn.tri에 해당하는 것만 필터
 참조되는 이름이다.  
 
 topn.tri를 slave node의 동일 경로에 미리 전송시켜두고, '--topn=/remote/topn.tri'로 참조하게 하는 방법도 있다.
-이렇게 하는 것과 '--archives'를 사용하는 방법 중에 어느 방법이 더 빠를지는 계산해봐야한다. 
+이렇게 하는 것과 '--archives'를 사용하는 방법 중에 어느 방법이 더 빠를지는 계산해봐야한다. 별 차이는 없어야한다.
 
 filtering.py 내부에서 trie를 참조하는 코드는 아래와 같다.
 
