@@ -1,4 +1,4 @@
-### Introduction to DNC(Differentiable Neural Computer)
+## Introduction to DNC(Differentiable Neural Computer)
 - [DeepMind blog post](https://deepmind.com/blog/differentiable-neural-computers/)
 - [paper in Nature](https://www.dropbox.com/s/0a40xi702grx3dq/2016-graves.pdf)
 - [discussion in Hackers News](https://news.ycombinator.com/item?id=12694779)
@@ -9,7 +9,7 @@
   - http://www.wired.co.uk/article/deepmind-ai-tube-london-underground
   - http://m.theregister.co.uk/2016/10/13/google_deepmind_model_learns_the_tube_map_to_find_best_route/
 
-### Comparison to normal computer and neural net
+## Comparison to normal computer and neural net
 - normal computer
   - GPU
     - static operations
@@ -23,15 +23,18 @@
     - `good at learning but not so good at storing data`
     - `You can't give normal neural networks a piece of information and let them keep it indefinitely in their internal state – at some point it will be overwritten and they will essentially forget it`
 
-### What is supposed to to?
+## What is supposed to to?
 - neural net with external memory matrix
 - `Like a conventional computer, it can use its memory to represent and manipulate complex data structures, but, like a neural network, it can learn to do so from data`
 
-### Similar Framework
+## Similar Framework
 - Memory Network, Point Network, Neural Turing Machine
  
-### DNC
+## DNC
+
 ![DNC](https://dl.dropboxusercontent.com/u/5061852/DNC.png)
+
+### briefs
 - controller network(differentiable CPU)
   - `A controller is responsible for taking input in, reading from and writing to memory, and producing output that can be interpreted as an answer.`
 - external memory matrix
@@ -73,7 +76,7 @@
   - temporal links : 절차기억(단기기억과 절차기억은 해마가 담당하지 않는다.)
   - usage-based memory allocation and sparse weightings : representation sparsity를 늘려서 기억용량을 확대하는 해마치아이랑(hippocampal dentate gyrus)
 
-#### controller networks
+### controller networks
 - description
   - `A controller can perform several operations on memory. At every tick of a clock, it chooses whether to write to memory or not. If it chooses to write, it can choose to store information at a new, unused location or at a location that already contains information the controller is searching for. This allows the controller to update what is stored at a location. If all the locations in memory are used up, the controller can decide to free locations, much like how a computer can reallocate memory that is no longer needed. When the controller does write, it sends a vector of information to the chosen location in memory. Every time information is written, the locations are connected by links of association, which represent the order in which information was stored.`
 - deep LSTM을 사용
@@ -89,7 +92,7 @@
     - 이런 식으로 나눠서 영역별 의미를 가진다.
     - '2R'은 어디에 있는가??
 
-#### read and write to memory
+### read and write to memory
 - controller가 출력하는 `interface vector`가 read-write head에 전달된다.
 - read
   - interface vector에서 'R read keys', 'R read strengths', 'R read modes'를 읽는다.
@@ -134,7 +137,7 @@
   - read, write operation에서도 눈치챘겠지만 normal computer에서 memory를 할당하는 것처럼 특정 memory block을 리턴하는 의미가 아니다. 일종의 soft allocation이라고 해야할까? allocation weight vector를 통해서 memory에 데이터를 쓸 위치를 확률적으로 할당한다고 봐야한다.  
 
 
-#### Etc
+### Etc
 - `The information is stored in a memory matrix, and is operated on by read and write functions. The interaction between the read and write functions with the memory gives the DNC an associative memory. Data going into the neural network is read and the information can be stored by writing it to a location in the memory matrix. How the DNC reads and writes memory to get right output. All the information written to the memory matrix is assigned a weighting to see how related it is to other strands of information stored in other locations, which gives a handy way for the machine to remember the order in which the information was stored. This associative nature allows the neural network to find the right information to read so it can produce the answer or output information. Since the DNC also remembers where it has stored information, it can write new information to locations that are free or rewrite over memory that is no longer required. The system can then retain the information it has learned, and doesn’t need to be retrained if developers want to add more space to the memory matrix.`
 
 - [math definitions and equations](http://www.nature.com/nature/journal/vaop/ncurrent/extref/nature20101-s1.pdf)
