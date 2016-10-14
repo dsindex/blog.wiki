@@ -4,7 +4,6 @@
 - [discussion in Hackers News](https://news.ycombinator.com/item?id=12694779)
 - [discussion in Reddit](https://www.reddit.com/r/MachineLearning/comments/575c7l/research_hybrid_computing_using_a_neural_network/)
 - news report
-  - https://www.ft.com/content/fd8abff2-8fca-11e6-8df8-d3778b55a923
   - https://www.newscientist.com/article/2108934-deepminds-ai-has-learned-to-navigate-the-tube-using-memory/
   - http://motherboard.vice.com/read/deepmind-invented-a-computer-that-learns-how-to-use-its-own-memory-ai
   - http://www.wired.co.uk/article/deepmind-ai-tube-london-underground
