@@ -8,6 +8,7 @@
   - [6] [motherboard](http://motherboard.vice.com/read/deepmind-invented-a-computer-that-learns-how-to-use-its-own-memory-ai)
   - [7] [wired](http://www.wired.co.uk/article/deepmind-ai-tube-london-underground)
   - [8] [theregister](http://m.theregister.co.uk/2016/10/13/google_deepmind_model_learns_the_tube_map_to_find_best_route/)
+
 ### `all contents below refer to the above paper and links`
 
 ## Comparison to normal computer and neural net
