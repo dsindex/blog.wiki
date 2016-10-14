@@ -138,6 +138,11 @@
   - usage 값이 1에 가까울수록 allocation weight가 0에 가까워진다. 만약, 모든 usage 값이 1이면 allocation weight vector 값은 0이어서 더이상 write를 할 수 없다. 이런 경우는 'least used location'을 free해야한다는 의미. 
   - read, write operation에서도 눈치챘겠지만 normal computer에서 memory를 할당하는 것처럼 특정 memory block을 리턴하는 의미가 아니다. 일종의 soft allocation이라고 해야할까? allocation weight vector를 통해서 memory에 데이터를 쓸 위치를 확률적으로 할당한다고 봐야한다.  
 
+- write weighting
+  - 앞서 'write'에 대해서 설명할 때, 'write weight vector'를 언급했었다. 하지만 사실 이것은 'write content weight vector'이고, 여기에 약간의 연산을 더 해야 실제 'write weight vector'가 얻어진다. 
+  - write content weight vector와 allocation weight vector, write gate를 사용해서 interpolation하면 'write weight vector' 
+
+  ![write-weight-vector](https://dl.dropboxusercontent.com/u/5061852/write-weight-vector.png)
 
 ### Etc
 - `The information is stored in a memory matrix, and is operated on by read and write functions. The interaction between the read and write functions with the memory gives the DNC an associative memory. Data going into the neural network is read and the information can be stored by writing it to a location in the memory matrix. How the DNC reads and writes memory to get right output. All the information written to the memory matrix is assigned a weighting to see how related it is to other strands of information stored in other locations, which gives a handy way for the machine to remember the order in which the information was stored. This associative nature allows the neural network to find the right information to read so it can produce the answer or output information. Since the DNC also remembers where it has stored information, it can write new information to locations that are free or rewrite over memory that is no longer required. The system can then retain the information it has learned, and doesn’t need to be retrained if developers want to add more space to the memory matrix.`
