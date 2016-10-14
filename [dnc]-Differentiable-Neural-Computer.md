@@ -22,9 +22,6 @@
   - drawbacks
     - `good at learning but not so good at storing data`
     - `You can't give normal neural networks a piece of information and let them keep it indefinitely in their internal state – at some point it will be overwritten and they will essentially forget it`
-    - variable, data structure를 표현하지 못함
-    - variable이 없으면 algorithm generality가 떨어짐
-    - long-term storage가 없음 
 
 ### What is supposed to to?
 - neural net과 external memory matrix를 결합
