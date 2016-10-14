@@ -19,7 +19,7 @@
 - neural net
   - computational and memory resources mixed in weights and activity
   - differentiable CPU = operation은 gradient descent를 통해서 학습
-  - 단점
+  - drawbacks
     - `good at learning but not so good at storing data`
     - variable, data structure를 표현하지 못함
     - variable이 없으면 algorithm generality가 떨어짐
