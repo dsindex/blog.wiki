@@ -1,0 +1,139 @@
+### Introduction to DNC(Differentiable Neural Computer)
+- [DeepMind blog post](https://deepmind.com/blog/differentiable-neural-computers/)
+- [paper in Nature](https://www.dropbox.com/s/0a40xi702grx3dq/2016-graves.pdf)
+- [discussion in Hackers News](https://news.ycombinator.com/item?id=12694779)
+- [discussion in Reddit](https://www.reddit.com/r/MachineLearning/comments/575c7l/research_hybrid_computing_using_a_neural_network/)
+- news report
+  - https://www.ft.com/content/fd8abff2-8fca-11e6-8df8-d3778b55a923
+  - https://www.newscientist.com/article/2108934-deepminds-ai-has-learned-to-navigate-the-tube-using-memory/
+  - http://motherboard.vice.com/read/deepmind-invented-a-computer-that-learns-how-to-use-its-own-memory-ai
+  - http://www.wired.co.uk/article/deepmind-ai-tube-london-underground
+  - http://m.theregister.co.uk/2016/10/13/google_deepmind_model_learns_the_tube_map_to_find_best_route/
+
+### Comparison to normal computer and neural net
+- normal computer
+  - GPU
+    - static operations
+  - RAM
+    - read information, write new information, treat variables
+    - unique address to access momory content
+- neural net
+  - computational and memory resources mixed in weights and activity
+  - differentiable CPU = operation은 gradient descent를 통해서 학습
+  - 단점
+    - variable, data structure를 표현하지 못함
+    - variable이 없으면 algorithm generality가 떨어짐
+    - long-term storage가 없음 
+
+### What is supposed to to?
+- neural net과 external memory matrix를 결합
+
+### Similar Framework
+- Memory Network, Point Network, Neural Turing Machine
+ 
+### DNC
+![DNC](https://dl.dropboxusercontent.com/u/5061852/DNC.png)
+- controller network(differentiable CPU)
+  - `A controller is responsible for taking input in, reading from and writing to memory, and producing output that can be interpreted as an answer.`
+- external memory matrix
+  - `The memory is a set of locations that can each store a vector of information`
+  - selectively written and read(random access)
+  - iterative modification
+  - M : size N x W
+  - usage vector : size N
+- read-write head
+  - R read keys : real number, R개
+  - R read weight vector : size N, R개
+  - R read vector : size W, R개
+  - R read mode : [F,C,B], R개 -> [forward, content lookup, backward]
+  - write key : real number, 1개
+  - write weight vector : size N, 1개
+  - write vector : size W, 1개
+  - erase vector : size W, 1개
+- differential attention mechanism
+  - content lookup
+    - controller가 출력하는 read keys, write key를 가지고 모든 location과 유사도를 계산해서 read weight vector, write weight vector를 계산
+    - 실제 데이터를 읽는 것은 read weight vector를 이용한다. read key가 R개라면 R개의 read weight vector가 생길 것이다. 개별 read weight vecotr에 대해서, memory M과 weighted summation하면 read vector가 생긴다. 즉, R개의 read vector가 얻어진다.  
+    - 데이터를 쓰는 것은 1개의 write weight vector, erase vector, write vector를 사용한다. 
+      - 이에 따라서, M을 업데이트한다. 
+    - memory M에 데이터를 읽는 것과 쓰는 것은 학습된 weight에 의해 제어된다고 할 수 있다.     
+  - temporal links
+    - `As well as writing, the controller can read from multiple locations in memory. Memory can be searched based on the content of each location, or the associative temporal links can be followed forward and backward to recall information written in sequence or in reverse.`
+      - forward, backward link를 따라가면서 시간순서 혹은 역순으로 저장된 데이터까지 읽을 수 있음. 
+    - memory location이 쓰여진 순서를 알 수 있다.
+    - j -> i, L[i,j] = 1
+    - enable sequential retrieval input sequences
+  - memory allocation
+    - usage 값은 0 ~ 1 사이인데, 0이면 사용 안하는 것으로 본다.
+    - allocation for write, free after read
+      - write 연산시 사용된 location의 usage값은 증가하고
+      - read 연산 이후, 해당 location의 usage 값은 감소한다.
+    - provide the write head with unused locations
+- 두뇌와 유사성
+  - memory modification : 인간의 장기기억을 담당하는 해마(hippocampus)
+  - temporal links : 절차기억(단기기억과 절차기억은 해마가 담당하지 않는다.)
+  - usage-based memory allocation and sparse weightings : representation sparsity를 늘려서 기억용량을 확대하는 해마치아이랑(hippocampal dentate gyrus)
+
+#### controller networks
+- description
+  - `A controller can perform several operations on memory. At every tick of a clock, it chooses whether to write to memory or not. If it chooses to write, it can choose to store information at a new, unused location or at a location that already contains information the controller is searching for. This allows the controller to update what is stored at a location. If all the locations in memory are used up, the controller can decide to free locations, much like how a computer can reallocate memory that is no longer needed. When the controller does write, it sends a vector of information to the chosen location in memory. Every time information is written, the locations are connected by links of association, which represent the order in which information was stored.`
+- deep LSTM을 사용
+- input vector는 read vector들과 concatenation
+  - X(t) = [x(t); r(1); ..; r(R)], 여기서 r은 이전 memory 상태를 읽은 read vector
+- 최종 output vector도 read vector들과 곱한 수치가 더해진다.
+  - v(t) = W(y)[h(1); ..; h(L)], 여기서 h는 각 layer의 hidden vector
+  - y(t) = v(t) + W(r)[r(1); ..; r(R)], 여기서 r은 현재 memory 상태를 읽은 read vector
+- interface vector
+  - (W×R)+3W+5R+3
+  - W(I)[h(1); ..; h(L)], W(I)는 interface matrix
+  - R read keys(WxR), R read strengths(R), write key(W), write strength(1), erase vector(W), write vector(W), R free gates(R), allocation gate(1), write gate(1), R read modes(R)
+    - 이런 식으로 나눠서 영역별 의미를 가진다.
+    - '2R'은 어디에 있는가??
+
+#### read and write to memory
+- controller가 출력하는 `interface vector`가 read-write head에 전달된다.
+- read
+  - interface vector에서 'R read keys', 'R read strengths', 'R read modes'를 읽는다.
+  - 개별 'read key, read strength'를 가지고 `content-based addressing`
+
+  ![content-based-addressing](https://dl.dropboxusercontent.com/u/5061852/content-based-addressing.png)
+
+  - 일단, 'read key'와 각각의 memory location content에 대한 cosine similarity를 계산하고 이것에 read strength를 곱한다.
+  - 이걸 vector로 만들면 size N의 read weight vector가 만들어진다.
+  - R개에 대해서 모두 수행하면, R개의 read weight vector가 만들어진다.
+  - 이제 R개의 read weight vector(size N)를 가지고 R개의 read vector(size W)를 얻는다.
+  
+  ![read-vector](https://dl.dropboxusercontent.com/u/5061852/read-vector.png)
+
+  - 결국, N개의 memory location content와 read weight vector의 matrix multiplication을 해서 size W인 read vector를 얻는 셈이다.
+  - 이렇게 얻는 R개의 read vector는 다시 controller network으로 들어가게 된다.
+- write
+  - interface vector에서 'write key' ,'write strength', 'write vector', 'erase vector'를 읽는다.
+  - 'write key, write strength'를 가지고 content-based addressing을 수행해서 1개의 write weight vector를 얻는다.
+  - 이제 'write weight vector', 'write vector', 'erase vector'를 가지고 memory content update를 수행(write)
+
+  ![write-operation](https://dl.dropboxusercontent.com/u/5061852/write-operation.png)
+- dynamic memory allocation
+  - interface vector에서 'R free gates'를 읽는다.(per read head)
+  - 실수인 free gate 값은 가장 최근에 읽은 location을 free할지 말지 결정한다.
+  - 'R free gates', 'R read weight vector'를 가지고 'retention vector'를 만든다.
+  
+  ![retention-vector](https://dl.dropboxusercontent.com/u/5061852/retention-vector.png)
+  
+  - retention vecotr의 특정 위치에 있는 값이 1에 가까울수록 해당 location은 유지된다. 1에 가깝다는 것은 free gate 값과 read weight 값의 곱이 0에 가깝다는 말이다. 즉, free gate 값이 0에 가깝거나 거의 읽히지 않아서 read weight가 0에 가까운 경우다.
+  - 'write weight vector', 'retention vector', 이전 시간의 'usage vector'를 가지고 usage vector를 업데이트한다.
+
+  ![usage-vector](https://dl.dropboxusercontent.com/u/5061852/usage-vector.png)  
+
+  - 'free list'는 usage vector의 index를 값의 오름차순으로 정렬한 리스트이다. 따라서, free list의 첫번째 원소는 가장 usage가 낮은 location이다. 즉, `least used location`. 
+
+  - 'usage vector', 'free list'를 가지고 `allocation weight vector`를 계산한다. 이 vecotr가 바로 새롭게 데이터를 쓸 위치를 결정해준다고 할 수 있다.
+
+  ![allocation-weighting](https://dl.dropboxusercontent.com/u/5061852/allocation-weighting.png)
+
+  - usage 값이 1에 가까울수록 allocation weight가 0에 가까워진다. 만약, 모든 usage 값이 1이면 allocation weight vector 값은 0이어서 더이상 write를 할 수 없다. 이런 경우는 'least used location'을 free해야한다는 의미. 
+  - read, write operation에서도 눈치챘겠지만 normal computer에서 memory를 할당하는 것처럼 특정 memory block을 리턴하는 의미가 아니다. 일종의 soft allocation이라고 해야할까? allocation weight vector를 통해서 memory에 데이터를 쓸 위치를 확률적으로 할당한다고 봐야한다.  
+
+
+#### Etc
+- [math definitions and equations](http://www.nature.com/nature/journal/vaop/ncurrent/extref/nature20101-s1.pdf)
