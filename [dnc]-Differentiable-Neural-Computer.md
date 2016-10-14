@@ -146,6 +146,13 @@
 
 - temporal memory linkage
 
+
+### experiments
+
+#### traversal the London underground
+
+![traversal-london](https://dl.dropboxusercontent.com/u/5061852/traversal_london.png)
+
 ### Etc
 - `The information is stored in a memory matrix, and is operated on by read and write functions. The interaction between the read and write functions with the memory gives the DNC an associative memory. Data going into the neural network is read and the information can be stored by writing it to a location in the memory matrix. How the DNC reads and writes memory to get right output. All the information written to the memory matrix is assigned a weighting to see how related it is to other strands of information stored in other locations, which gives a handy way for the machine to remember the order in which the information was stored. This associative nature allows the neural network to find the right information to read so it can produce the answer or output information. Since the DNC also remembers where it has stored information, it can write new information to locations that are free or rewrite over memory that is no longer required. The system can then retain the information it has learned, and doesn’t need to be retrained if developers want to add more space to the memory matrix.`
 
