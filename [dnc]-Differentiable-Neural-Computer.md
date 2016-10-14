@@ -8,6 +8,9 @@
   - http://motherboard.vice.com/read/deepmind-invented-a-computer-that-learns-how-to-use-its-own-memory-ai
   - http://www.wired.co.uk/article/deepmind-ai-tube-london-underground
   - http://m.theregister.co.uk/2016/10/13/google_deepmind_model_learns_the_tube_map_to_find_best_route/
+- note
+  - `The information is stored in a memory matrix, and is operated on by read and write functions. The interaction between the read and write functions with the memory gives the DNC an associative memory. Data going into the neural network is read and the information can be stored by writing it to a location in the memory matrix. How the DNC reads and writes memory to get right output. All the information written to the memory matrix is assigned a weighting to see how related it is to other strands of information stored in other locations, which gives a handy way for the machine to remember the order in which the information was stored. This associative nature allows the neural network to find the right information to read so it can produce the answer or output information. Since the DNC also remembers where it has stored information, it can write new information to locations that are free or rewrite over memory that is no longer required. The system can then retain the information it has learned, and doesn’t need to be retrained if developers want to add more space to the memory matrix.`
+
 
 ### Comparison to normal computer and neural net
 - normal computer
@@ -24,7 +27,7 @@
     - `You can't give normal neural networks a piece of information and let them keep it indefinitely in their internal state – at some point it will be overwritten and they will essentially forget it`
 
 ### What is supposed to to?
-- neural net과 external memory matrix를 결합
+- neural net with external memory matrix
 - `Like a conventional computer, it can use its memory to represent and manipulate complex data structures, but, like a neural network, it can learn to do so from data`
 
 ### Similar Framework
