@@ -25,6 +25,7 @@
 
 ### What is supposed to to?
 - neural net과 external memory matrix를 결합
+- `Like a conventional computer, it can use its memory to represent and manipulate complex data structures, but, like a neural network, it can learn to do so from data`
 
 ### Similar Framework
 - Memory Network, Point Network, Neural Turing Machine
