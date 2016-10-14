@@ -1,5 +1,4 @@
 ## Introduction to DNC(Differentiable Neural Computer)
-### `all contents below refer to the above paper and links`
 - [1] [DeepMind blog post](https://deepmind.com/blog/differentiable-neural-computers/)
 - [2] [paper in Nature](https://www.dropbox.com/s/0a40xi702grx3dq/2016-graves.pdf)
 - [3] [discussion in Hackers News](https://news.ycombinator.com/item?id=12694779)
@@ -9,6 +8,7 @@
   - [6] [motherboard](http://motherboard.vice.com/read/deepmind-invented-a-computer-that-learns-how-to-use-its-own-memory-ai)
   - [7] [wired](http://www.wired.co.uk/article/deepmind-ai-tube-london-underground)
   - [8] [theregister](http://m.theregister.co.uk/2016/10/13/google_deepmind_model_learns_the_tube_map_to_find_best_route/)
+### `all contents below refer to the above paper and links`
 
 ## Comparison to normal computer and neural net
 - normal computer
