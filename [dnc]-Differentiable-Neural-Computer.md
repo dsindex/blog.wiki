@@ -4,11 +4,12 @@
 - [3] [discussion in Hackers News](https://news.ycombinator.com/item?id=12694779)
 - [4] [discussion in Reddit](https://www.reddit.com/r/MachineLearning/comments/575c7l/research_hybrid_computing_using_a_neural_network/)
 - news report
-  - [5] https://www.newscientist.com/article/2108934-deepminds-ai-has-learned-to-navigate-the-tube-using-memory/
-  - [6] http://motherboard.vice.com/read/deepmind-invented-a-computer-that-learns-how-to-use-its-own-memory-ai
-  - [7] http://www.wired.co.uk/article/deepmind-ai-tube-london-underground
-  - [8] http://m.theregister.co.uk/2016/10/13/google_deepmind_model_learns_the_tube_map_to_find_best_route/
-- **all contents below refer to the above paper and links**
+  - [5] [newscientist](https://www.newscientist.com/article/2108934-deepminds-ai-has-learned-to-navigate-the-tube-using-memory/)
+  - [6] [motherboard](http://motherboard.vice.com/read/deepmind-invented-a-computer-that-learns-how-to-use-its-own-memory-ai)
+  - [7] [wired](http://www.wired.co.uk/article/deepmind-ai-tube-london-underground)
+  - [8] [theregister](http://m.theregister.co.uk/2016/10/13/google_deepmind_model_learns_the_tube_map_to_find_best_route/)
+
+### **all contents below refer to the above paper and links**
 
 ## Comparison to normal computer and neural net
 - normal computer
