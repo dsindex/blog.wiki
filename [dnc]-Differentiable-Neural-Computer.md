@@ -69,10 +69,7 @@
     - j -> i, L[i,j] = 1
     - enable sequential retrieval input sequences
   - memory allocation
-    - usage 값은 0 ~ 1 사이인데, 0이면 사용 안하는 것으로 본다.
-    - allocation for write, free after read
-      - write 연산시 사용된 location의 usage값은 증가하고
-      - read 연산 이후, 해당 location의 usage 값은 감소한다.
+    - usage vector 
     - provide the write head with unused locations
 - similarity to our brain
   - memory modification : 인간의 장기기억을 담당하는 해마(hippocampus)
@@ -112,12 +109,14 @@
 
   - 결국, N개의 memory location content와 read weight vector의 matrix multiplication을 해서 size W인 read vector를 얻는 셈이다.
   - 이렇게 얻는 R개의 read vector는 다시 controller network으로 들어가게 된다.
+
 - write
   - interface vector에서 'write key' ,'write strength', 'write vector', 'erase vector'를 읽는다.
   - 'write key, write strength'를 가지고 content-based addressing을 수행해서 1개의 write weight vector를 얻는다.
   - 이제 'write weight vector', 'write vector', 'erase vector'를 가지고 memory content update를 수행(write)
 
   ![write-operation](https://dl.dropboxusercontent.com/u/5061852/write-operation.png)
+
 - dynamic memory allocation
   - interface vector에서 'R free gates'를 읽는다.(per read head)
   - 실수인 free gate 값은 가장 최근에 읽은 location을 free할지 말지 결정한다.
