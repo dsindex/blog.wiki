@@ -68,7 +68,7 @@
       - write 연산시 사용된 location의 usage값은 증가하고
       - read 연산 이후, 해당 location의 usage 값은 감소한다.
     - provide the write head with unused locations
-- 두뇌와 유사성
+- similarity to our brain
   - memory modification : 인간의 장기기억을 담당하는 해마(hippocampus)
   - temporal links : 절차기억(단기기억과 절차기억은 해마가 담당하지 않는다.)
   - usage-based memory allocation and sparse weightings : representation sparsity를 늘려서 기억용량을 확대하는 해마치아이랑(hippocampal dentate gyrus)
