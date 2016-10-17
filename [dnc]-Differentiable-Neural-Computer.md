@@ -74,9 +74,12 @@
 
   ![ntm-sharpen](https://dl.dropboxusercontent.com/u/5061852/ntm-sharpen.png)
 
-- training procedure
-  - [video](https://thumbs.gfycat.com/WelllitInferiorAndeancondor-mobile.mp4)
-  ![ntm-simulation](https://dl.dropboxusercontent.com/u/5061852/ntm-simulation.png)
+- training and test simulation
+  - [training video](https://thumbs.gfycat.com/WelllitInferiorAndeancondor-mobile.mp4)
+  ![ntm-train](https://dl.dropboxusercontent.com/u/5061852/ntm-train.png)
+  
+  - [test video](https://thumbs.gfycat.com/CarefulSecondaryHorsemouse-mobile.mp4)
+  ![ntm-test](https://dl.dropboxusercontent.com/u/5061852/ntm-test.png)
 
 ## DNC
 
