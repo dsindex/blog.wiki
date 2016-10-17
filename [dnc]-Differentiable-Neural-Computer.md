@@ -18,7 +18,7 @@
     - unique address to access a momory content
 - neural net
   - computational and memory resources mixed in weights and activity
-  - differentiable CPU = operation은 gradient descent를 통해서 학습
+  - differentiable CPU(operation can be trained by gradient descent)
   - drawbacks
     - `good at learning but not so good at storing data`
     - `You can't give normal neural networks a piece of information and let them keep it indefinitely in their internal state – at some point it will be overwritten and they will essentially forget it`
@@ -28,19 +28,22 @@
 - `Like a conventional computer, it can use its memory to represent and manipulate complex data structures, but, like a neural network, it can learn to do so from data`
 
 ## Similar Framework
-- Memory Network
+- End-to-End Memory Network
   - [paper](https://arxiv.org/pdf/1503.08895v5.pdf)
 - Neural Turing Machine
-  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
-  ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
   - [paper](https://arxiv.org/pdf/1410.5401v1.pdf)
   - presentations
     - [1](http://www.slideshare.net/yuzurukato/neural-turing-machines-43179669)
     - [2](http://www.robots.ox.ac.uk/~tvg/publications/talks/NeuralTuringMachines.pdf)
-  - code
+  - implementations
     - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow)
   - technical review
     - [MIT](https://www.technologyreview.com/s/532156/googles-secretive-deepmind-startup-unveils-a-neural-turing-machine/) 
+
+## NTM
+  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
+  ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
+  - `The Neural Turing Machine learns like a conventional neural network using the inputs it receives from the external world but it also learns how to store this information and when to retrieve it`
 
 ## DNC
 
@@ -56,14 +59,14 @@
   - M : size N x W
   - usage vector : size N
 - read-write head
-  - R read keys : real number, R개
-  - R read weight vector : size N, R개
-  - R read vector : size W, R개
-  - R read mode : [F,C,B], R개 -> [forward, content lookup, backward]
-  - write key : real number, 1개
-  - write weight vector : size N, 1개
-  - write vector : size W, 1개
-  - erase vector : size W, 1개
+  - R read keys : real number, R
+  - R read weight vector : size N, R
+  - R read vector : size W, R
+  - R read mode : [F,C,B], R -> [forward, content lookup, backward]
+  - write key : real number, 1
+  - write weight vector : size N, 1
+  - write vector : size W, 1
+  - erase vector : size W, 1
 - differential attention mechanism
   - content lookup
     - controller가 출력하는 read keys, write key를 가지고 모든 location과 유사도를 계산해서 read weight vector, write weight vector를 계산
