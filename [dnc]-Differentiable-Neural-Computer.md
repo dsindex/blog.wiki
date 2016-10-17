@@ -44,11 +44,10 @@
 
 ## NTM
 - briefs
-![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
-
-![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
-
   - `The Neural Turing Machine learns like a conventional neural network using the inputs it receives from the external world but it also learns how to store this information and when to retrieve it`
+
+  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
+  ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
 
 - controller network : LSTM (or FNN)
 
@@ -60,9 +59,13 @@
 
 - addressing mechanism
   - content addressing
+
   ![ntm-content-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-content-addressing.png)
+
   - interpolation
+
   ![ntm-interpolation](https://dl.dropboxusercontent.com/u/5061852/ntm-interpolation.png)
+
 
 ## DNC
 
