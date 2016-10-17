@@ -1,1 +1,0 @@
-- [The 7 Ways of Counting Characters](http://developers.linecorp.com/blog/?p=3473)
