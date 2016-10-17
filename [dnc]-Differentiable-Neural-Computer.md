@@ -76,7 +76,7 @@
 
 - simulation
 
-  ![simulation](https://thumbs.gfycat.com/WelllitInferiorAndeancondor-mobile.mp4)
+  ![ntm-simulation](https://dl.dropboxusercontent.com/u/5061852/ntm-simulation.png)
 
 ## DNC
 
