@@ -81,7 +81,7 @@
   - [test video](https://thumbs.gfycat.com/CarefulSecondaryHorsemouse-mobile.mp4)
   ![ntm-test](https://dl.dropboxusercontent.com/u/5061852/ntm-test.png)
 
-  - pseudocode
+  - eventually, NTM has been learned the pseudocode
   ![ntm-pseudocode](https://dl.dropboxusercontent.com/u/5061852/ntm-pseudocode.png)
 
 ## DNC
