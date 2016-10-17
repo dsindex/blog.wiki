@@ -74,8 +74,8 @@
 
   ![ntm-sharpen](https://dl.dropboxusercontent.com/u/5061852/ntm-sharpen.png)
 
-- simulation
-
+- training procedure
+  - [video](https://thumbs.gfycat.com/WelllitInferiorAndeancondor-mobile.mp4)
   ![ntm-simulation](https://dl.dropboxusercontent.com/u/5061852/ntm-simulation.png)
 
 ## DNC
