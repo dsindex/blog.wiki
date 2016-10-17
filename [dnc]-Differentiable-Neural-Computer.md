@@ -81,6 +81,9 @@
   - [test video](https://thumbs.gfycat.com/CarefulSecondaryHorsemouse-mobile.mp4)
   ![ntm-test](https://dl.dropboxusercontent.com/u/5061852/ntm-test.png)
 
+  - pseudocode
+  ![ntm-pseudocode](https://dl.dropboxusercontent.com/u/5061852/ntm-pseudocode.png)
+
 ## DNC
 
 ![DNC](https://dl.dropboxusercontent.com/u/5061852/DNC.png)
