@@ -34,20 +34,26 @@
   - [paper](https://arxiv.org/pdf/1410.5401v1.pdf)
   - presentations
     - [1](http://www.slideshare.net/yuzurukato/neural-turing-machines-43179669)
-    - [2](http://www.robots.ox.ac.uk/~tvg/publications/talks/NeuralTuringMachines.pdf)
+    - [2](http://www.robots.ox.ac.uk/~tvg/publications/talks/NeuralTuringMachines.pdf)  
   - implementations
     - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow)
-    - [NTM-Lasagne](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.99ivz8lq9)
+    - [NTM-Lasagne](https://github.com/snipsco/ntm-lasagne)
   - technical review
+    - [Snips](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.99ivz8lq9)
     - [MIT](https://www.technologyreview.com/s/532156/googles-secretive-deepmind-startup-unveils-a-neural-turing-machine/) 
 
 ## NTM
   ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
+
   ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
+
   - `The Neural Turing Machine learns like a conventional neural network using the inputs it receives from the external world but it also learns how to store this information and when to retrieve it`
   - controller network : LSTM or FNN
+
   ![ntm-lstm](https://dl.dropboxusercontent.com/u/5061852/ntm-lstm.png)
+
   - controller outputs : key vector, key strength, interpolation gate, shift weighting, sharpening weight
+
   ![ntm-interface-vector](https://dl.dropboxusercontent.com/u/5061852/ntm-interface-vector.png)
 
 ## DNC
