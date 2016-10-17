@@ -66,6 +66,14 @@
 
   ![ntm-interpolation](https://dl.dropboxusercontent.com/u/5061852/ntm-interpolation.png)
 
+  - convolutional shift
+
+  ![ntm-shift](https://dl.dropboxusercontent.com/u/5061852/ntm-shift.png)
+
+  - sharpening
+
+  ![ntm-sharpen](https://dl.dropboxusercontent.com/u/5061852/ntm-sharpen.png)
+
 
 ## DNC
 
