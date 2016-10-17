@@ -43,24 +43,26 @@
     - [MIT](https://www.technologyreview.com/s/532156/googles-secretive-deepmind-startup-unveils-a-neural-turing-machine/) 
 
 ## NTM
-  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
+- briefs
+![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
 
-  ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
+![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
 
   - `The Neural Turing Machine learns like a conventional neural network using the inputs it receives from the external world but it also learns how to store this information and when to retrieve it`
-  - controller network : LSTM (or FNN)
 
-  ![ntm-lstm](https://dl.dropboxusercontent.com/u/5061852/ntm-lstm.png)
+- controller network : LSTM (or FNN)
 
-  - controller outputs : key vector, key strength, interpolation gate, shift weighting, sharpening weight
+![ntm-lstm](https://dl.dropboxusercontent.com/u/5061852/ntm-lstm.png)
 
-  ![ntm-interface-vector](https://dl.dropboxusercontent.com/u/5061852/ntm-interface-vector.png)
+- controller outputs : key vector, key strength, interpolation gate, shift weighting, sharpening weight
 
-  - addressing mechanism
-    - content addressing
-    ![ntm-content-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-content-addressing.png)
-    - interpolation
-    ![ntm-interpolation](https://dl.dropboxusercontent.com/u/5061852/ntm-interpolation.png)
+![ntm-interface-vector](https://dl.dropboxusercontent.com/u/5061852/ntm-interface-vector.png)
+
+- addressing mechanism
+  - content addressing
+  ![ntm-content-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-content-addressing.png)
+  - interpolation
+  ![ntm-interpolation](https://dl.dropboxusercontent.com/u/5061852/ntm-interpolation.png)
 
 ## DNC
 
