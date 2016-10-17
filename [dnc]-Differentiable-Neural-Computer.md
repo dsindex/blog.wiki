@@ -23,7 +23,7 @@
     - `good at learning but not so good at storing data`
     - `You can't give normal neural networks a piece of information and let them keep it indefinitely in their internal state – at some point it will be overwritten and they will essentially forget it`
 
-## What is supposed to to?
+## What is supposed to do?
 - neural net with external memory matrix
 - `Like a conventional computer, it can use its memory to represent and manipulate complex data structures, but, like a neural network, it can learn to do so from data`
 
@@ -37,6 +37,7 @@
     - [2](http://www.robots.ox.ac.uk/~tvg/publications/talks/NeuralTuringMachines.pdf)
   - implementations
     - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow)
+    - [NTM-Lasagne](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.99ivz8lq9)
   - technical review
     - [MIT](https://www.technologyreview.com/s/532156/googles-secretive-deepmind-startup-unveils-a-neural-turing-machine/) 
 
@@ -44,6 +45,10 @@
   ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
   ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
   - `The Neural Turing Machine learns like a conventional neural network using the inputs it receives from the external world but it also learns how to store this information and when to retrieve it`
+  - controller network : LSTM or FNN
+  ![ntm-lstm](https://dl.dropboxusercontent.com/u/5061852/ntm-lstm.png)
+  - controller outputs : key vector, key strength, interpolation gate, shift weighting, sharpening weight
+  ![ntm-interface-vector](https://dl.dropboxusercontent.com/u/5061852/ntm-interface-vector.png)
 
 ## DNC
 
