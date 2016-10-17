@@ -18,7 +18,7 @@
     - static operations
   - RAM
     - read information, write new information, treat variables
-    - unique address to access momory content
+    - unique address to access a momory content
 - neural net
   - computational and memory resources mixed in weights and activity
   - differentiable CPU = operation은 gradient descent를 통해서 학습
@@ -31,8 +31,18 @@
 - `Like a conventional computer, it can use its memory to represent and manipulate complex data structures, but, like a neural network, it can learn to do so from data`
 
 ## Similar Framework
-- Memory Network, Point Network, Neural Turing Machine
- 
+- Memory Network
+  - [paper](https://arxiv.org/pdf/1503.08895v5.pdf)
+- Neural Turing Machine
+  - [paper](https://arxiv.org/pdf/1410.5401v1.pdf)
+  - presentations
+    - [1](http://www.slideshare.net/yuzurukato/neural-turing-machines-43179669)
+    - [2](http://www.robots.ox.ac.uk/~tvg/publications/talks/NeuralTuringMachines.pdf)
+  - code
+    - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow)
+  - technical review
+    - [MIT](https://www.technologyreview.com/s/532156/googles-secretive-deepmind-startup-unveils-a-neural-turing-machine/) 
+
 ## DNC
 
 ![DNC](https://dl.dropboxusercontent.com/u/5061852/DNC.png)
