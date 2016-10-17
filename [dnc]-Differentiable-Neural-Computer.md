@@ -31,6 +31,8 @@
 - Memory Network
   - [paper](https://arxiv.org/pdf/1503.08895v5.pdf)
 - Neural Turing Machine
+  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
+  ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
   - [paper](https://arxiv.org/pdf/1410.5401v1.pdf)
   - presentations
     - [1](http://www.slideshare.net/yuzurukato/neural-turing-machines-43179669)
@@ -39,8 +41,6 @@
     - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow)
   - technical review
     - [MIT](https://www.technologyreview.com/s/532156/googles-secretive-deepmind-startup-unveils-a-neural-turing-machine/) 
-  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
-  ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
 
 ## DNC
 
