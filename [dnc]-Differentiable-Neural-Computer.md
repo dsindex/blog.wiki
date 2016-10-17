@@ -39,6 +39,7 @@
     - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow)
   - technical review
     - [MIT](https://www.technologyreview.com/s/532156/googles-secretive-deepmind-startup-unveils-a-neural-turing-machine/) 
+  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
 
 ## DNC
 
