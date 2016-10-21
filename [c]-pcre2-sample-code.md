@@ -257,7 +257,7 @@ int main(int    argc, char  *argv[])
 만\s*\d+세
 utc\s*-\s*\d[\d:]*
 ```
-- i'd compare the output of pcre2 sample program to the output of [cre2](https://github.com/dsindex/blog/wiki/%5Bc%5D-using-re2-from-c,-c-wrapper)
+- i'd compared the output of pcre2 sample program to the output of [cre2](https://github.com/dsindex/blog/wiki/%5Bc%5D-using-re2-from-c,-c-wrapper)
   - example
   ```
 터키 외무장관인 압둘라 굴은 “터키가 조직적인 테러리스트들의 공격에 직면했다”고 밝혔다. 터키 연정 소속 모국당(mp)지도자인 메수트 일마즈 부총리는 9일 tv연설을 통해 "에체비트 총리의 건강문제가 정치위기의 원인"이라며 조기 총선 실시를 요구했다.그는 오는 12월 시작될 유럽연합(eu)가입협상을 위해 새 정부를 구성해야한다고 주장했다.집권 연정 지도자가 공개적으로 조기 총선을 요구한 것은 이번이 처음이며 다음 총선은 2004년 4월로 예정돼있었다.터키 에너지.천연자원부는 바쿠-트빌리시-케이한(btc) 원유 송유관과 바쿠 -트빌리시-에르주룸(bte) 천연가스 송>유관 건설 공사가 예정 기한내에 완공될 것이 라고 밝혔다. 터키 앙카라 소재의 중동공과대학의 연구진은 30명의 아마추어 축구 선수들과 축구를 하지 않는 일반인을 대상으로 x-선과 자기공명영상장치(mri) 촬영을 실시한 결과, 운동선수들의 목은 일반인보다 유연성이 떨어지고 척추 맨 위쪽 목 부위의 디스크는 움직임이 심하고 손상정도가 큰 것으로 나타났다고 '뉴사이어티스트'지에 보고했다.터키 앙카라 대학의 연구진이 호르몬 변화가 여성의 몸이나 입맛 에 어떤 영향을 미치는지 알아보기 위해 폐경이 지난 60대 여성 20명과 같은 나이의 남성 20명에게 단맛, 짠맛, >쓴맛, 신맛을 각 각 맛보게 한 결과, 다른 맛은 여성과 남성 모두 비슷한 것에 반 해 단맛은 여성이 덜 인지하는 경향을 보였다. 터키 물고기, 피부병에 탁월한 효능 ..터키 등 주한 외국 공관에 대한 경비를 강화한데 이어 이라크 파병국 공관에 대한 순찰도 강화해왔습니다. 터키 등 이슬람 국가들은 파병 결정을 철회하고 있는데.터키 당국과 건축업자들은 부실한 건축물 관리와 허>술한 공사로 인한 비판과 책임을 피해가기 어렵게 됐습니다.
@@ -288,3 +288,6 @@ utc\s*-\s*\d[\d:]*
   - how to resolve this problem?
     - first, repeat matching at the end of previous matching position
     - second, use POSIX regexec() for longest match 
+
+- other library
+  - [c++11 regex](http://en.cppreference.com/w/cpp/regex/regex_match)
