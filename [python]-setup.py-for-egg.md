@@ -1,5 +1,5 @@
 1. setup.sh
-```
+```shell
 libname=something
 rm -rf ${CDIR}/${libname}
 mkdir ${CDIR}/${libname}
@@ -12,7 +12,7 @@ ${python} ${CDIR}/setup.py bdist_egg
 ```
 
 2. setup.py
-```
+```python
 #!/usr/bin/env python
 
 import os
