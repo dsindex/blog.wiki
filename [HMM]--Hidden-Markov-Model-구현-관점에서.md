@@ -77,7 +77,7 @@ V(2,K) = P(x2 | y2=K) * max { a(i, 2) * V(1,K) } for all i=1...K
     unsigned int path_node; // back-tracking에 사용된다 
   } stack_entry_t;
   ``` 
-  - 어떤 문제에서는 'start state ~ end state'까지 경로길이가 다르게 표현되는 경우도 있다.(sparse lattice)
+  - 어떤 문제에서는 'start state ~ end state'까지 경로길이가 다르게 표현되는 경우도 있다.(async lattice)
     - 예를 들어서, 'abc' -> 'a b c'(3 states), 'ab c'(2 states), 'abc'(1 state)
     - 이런식으로 전이가 가능한 경우, 경유하는 상태의 수가 많으면 path_prob이 더 작아지는 경향이 있다. 즉, 짧은 path를 더 선호하게 된다.
     
