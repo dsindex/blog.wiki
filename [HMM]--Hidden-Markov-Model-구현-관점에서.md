@@ -79,9 +79,8 @@ V(2,K) = P(x2 | y2=K) * max { a(i, 2) * V(1,K) } for all i=1...K
   ``` 
   - 어떤 문제에서는 'start state ~ end state'까지 경로길이가 다르게 표현되는 경우도 있다.(sparse lattice)
     - 예를 들어서, 'abc' -> 'a b c'(3 states), 'ab c'(2 states), 'abc'(1 state)
-    - 이런식으로 전이가 가능한 경우, 경유하는 상태의 수가 많으면 path_prob이 더 작아지는 경향이 있다. 따라서, 길이에 따른 정규화를 시켜야 한다. 일반적으로는 start(begin) 상태에서 현재 상태까지 거리가 짧으면 panalty를 부여하는 방식을 사용한다.
-    - 또한, path_prob을 계산할때 sequence가 길어질수록 값이 작아지는 문제는 [이 글](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.334.1331&rep=rep1&type=pdf)에서 언급하는 `logarithm`이나 `normalization` 방법을 사용해서 해결할 수 있다. 
-
+    - 이런식으로 전이가 가능한 경우, 경유하는 상태의 수가 많으면 path_prob이 더 작아지는 경향이 있다. 즉, 짧은 path를 더 선호하게 된다.
+    
 * 그림출처
   1. http://www.cs.cmu.edu/~epxing/Class/10701-10s/recitation/recitation6.pdf  
   2. KISS ILVB Tutorial(한국정보과학회) 에서 발표( Dr. Sung-Jung Cho)된 내용 중 발췌
