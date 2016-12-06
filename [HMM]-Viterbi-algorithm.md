@@ -15,6 +15,7 @@
 5. back-tracking을 하면서 t=1 까지 돌아가면 해당 path가 최적의 해
 
 6. 만약,  n-best 개의 path를 찾으려면 어떻게 해야할까? 
+  - 아래 내용을 참조하자.
 ```
 - n-best path 등에 대한 간략한 정리
 ```
@@ -69,5 +70,4 @@ http://www.cs.rochester.edu/u/james/CSC248/Lec9.pdf
     - two-path search라고도 부른다.
     - 전이확률, 생성확률 등의 계산이 곤란한 경우
       뭔가 다른 방식으로 처리할때 필요해보인다
-``` 
-
+```
