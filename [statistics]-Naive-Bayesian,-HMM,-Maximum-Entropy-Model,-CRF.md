@@ -130,4 +130,7 @@ m개의 Lagrange multiplier(즉, lambda vector)를 training하는 방법은 생�
 
 ### CRF(Conditional Random Fields)
 
-CRF에 대해서는 [이 튜토리얼](http://people.cs.umass.edu/~mccallum/papers/crf-tutorial.pdf)로 대신하자. 
+CRF에 대해서는 
+
+[flexCRFs 매뉴얼](http://flexcrfs.sourceforge.net/flexcrfs.pdf)에 기술된 CRF 설명, 혹은
+[이 튜토리얼](http://people.cs.umass.edu/~mccallum/papers/crf-tutorial.pdf)로 대신하자. 
