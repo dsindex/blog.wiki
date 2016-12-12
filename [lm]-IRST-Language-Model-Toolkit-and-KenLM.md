@@ -9,6 +9,8 @@
     - [paper](http://www.kheafield.com/professional/avenue/kenlm.pdf)
   - [Other LMs, p232~](http://www.statmt.org/moses/manual/manual.pdf)
     - RandLM 등의 사용법을 볼 수 있음
+  - etc
+    - [LM and hadoop](http://blog.naver.com/PostView.nhn?blogId=wisereign&logNo=30177611181&beginTime=0&jumpingVid=&from=search&redirect=Log&widgetTypeCall=true)
 
 ### Build language model with IRSTLM
   - prepare corpus
