@@ -45,6 +45,7 @@ int main(void)
 $ g++ -c -Wall -Werror -fPIC CPPfile.cpp
 $ g++ -shared -o libCPPfile.so CPPfile.o
 $ nm libCPPfile.so
+$ ldd libCPPfile.so
 $ gcc -Wall main.c -o main -L. -lCPPfile
 $ ldd main
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:.
