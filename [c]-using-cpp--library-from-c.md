@@ -97,8 +97,8 @@ int main(int argc, char* argv[]) {
 }
 
 4. Make
-$ g++ -c MyClass.cc -o MyClass.o
-$ g++ -c MyMain_c++.cc -o MyMain_c++.o
+$ g++ -c -Wall -fPIC MyClass.cc -o MyClass.o
+$ g++ -c -Wall -fPIC MyMain_c++.cc -o MyMain_c++.o
 $ g++ MyMain_c++.o MyClass.o -o MyMain_c++
 $ ldd MyMain_c++
 $ nm MyMain_c++
@@ -132,8 +132,6 @@ void deleteMyClass(MyClass* v);
 #include "MyClass.h"
 #include "MyWrapper.h"
 
-extern "C" {
-
 MyClass* newMyClass() {
     return new MyClass();
 }
@@ -150,8 +148,6 @@ void deleteMyClass(MyClass* v) {
     delete v;
 }
 
-}
-
 7. MyMain_c.c
 #include "MyWrapper.h"
 #include <stdio.h>
@@ -165,16 +161,21 @@ int main(int argc, char* argv[]) {
 }
 
 8. Make
-$ g++ -c MyWrapper.cc -o MyWrapper.o
+$ g++ -c -Wall -fPIC MyWrapper.cc -o MyWrapper.o
 $ nm MyWrapper.o
-$ gcc -c MyMain_c.c -o MyMain_c.o
-$ gcc MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
-  => linking failure
+$ gcc -c -Wall -fPIC MyMain_c.c -o MyMain_c.o
 $ g++ MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
 $ ldd MyMain_c
 $ nm MyMain_c
 $ ./MyMain_c
 
+# how can we link using gcc? 
+$ gcc MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
+  => linking failure
+$ g++ -shared -o libMyWrapper.so MyWrapper.o MyClass.o
+$ nm libMyWrapper.so
+$ ldd libMyWrapper.so
+$ gcc MyMain_c.o -o MyMain_c -L. -lMyWrapper
 ```
 
 - other examples
