@@ -1,8 +1,4 @@
-- references
-  - [How to Call C Function in C++, C++ Function in C](http://www.thegeekstuff.com/2013/01/mix-c-and-cpp/?utm_source=feedburner)
-  - [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
-
-- basic example code from [a reference](http://www.thegeekstuff.com/2013/01/mix-c-and-cpp/?utm_source=feedburner)
+- basic example code from [How to Call C Function in C++, C++ Function in C](http://www.thegeekstuff.com/2013/01/mix-c-and-cpp/?utm_source=feedburner)
 ```c++
 1. CPPfile.h
 #ifndef __CPPFILE_H
@@ -56,6 +52,10 @@ $ ldd main
 $ nm main
 $ ./main
 
+```
+
+- basic example code from [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
+```c++
 ```
 
 - other examples
