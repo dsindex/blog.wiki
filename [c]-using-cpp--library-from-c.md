@@ -187,14 +187,24 @@ $ g++ MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
 $ ldd MyMain_c
 $ nm MyMain_c
 $ ./MyMain_c
-
-# how can we link using gcc? 
+ 
 $ gcc MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
-  => linking failure
+# linking failure
+# how can we link using gcc? use shared library!
 $ g++ -shared -o libMyWrapper.so MyWrapper.o MyClass.o
 $ nm libMyWrapper.so
 $ ldd libMyWrapper.so
 $ gcc MyMain_c.o -o MyMain_c -L. -lMyWrapper
+$ ldd MyMain_c
+$ ./MyMain_c
+
+# or
+$ g++ -shared -o libMyWrapper.so MyWrapper.o -L. -lMyClass
+$ ldd libMyWrapper.so
+$ gcc MyMain_c.o -o MyMain_c -L. -lMyWrapper
+$ ldd MyMain_c
+$ ./MyMain_c
+
 ```
 - as you see, create a dynamic library for using gcc!!
 
