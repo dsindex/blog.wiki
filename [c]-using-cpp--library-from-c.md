@@ -189,8 +189,10 @@ $ nm MyMain_c
 $ ./MyMain_c
  
 $ gcc MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
+
 # linking failure using gcc
 # how can we link with gcc? just use shared library!
+
 $ g++ -shared -o libMyWrapper.so MyWrapper.o MyClass.o
 $ nm libMyWrapper.so
 $ ldd libMyWrapper.so
@@ -207,6 +209,11 @@ $ ./MyMain_c
 
 ```
 - as you see, create a dynamic library for using gcc!!
+- if you want to distribute a dynamic library(c++) which can be integrated into c++ or c, then
+  - create a dynamic library including c wrapper
+  - inform two kind of header files
+    - c++ header
+    - c header(wrapper)
 
 ### other examples
 - [re2](https://github.com/google/re2) -> [cre2](https://github.com/marcomaggi/cre2)
