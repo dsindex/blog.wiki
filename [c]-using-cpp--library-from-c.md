@@ -1,4 +1,4 @@
-- basic example code from [How to Call C Function in C++, C++ Function in C](http://www.thegeekstuff.com/2013/01/mix-c-and-cpp/?utm_source=feedburner)
+- example code from [How to Call C Function in C++, C++ Function in C](http://www.thegeekstuff.com/2013/01/mix-c-and-cpp/?utm_source=feedburner)
 ```c++
 1. CPPfile.h
 #ifndef __CPPFILE_H
@@ -55,7 +55,7 @@ $ ./main
 
 ```
 
-- basic example code from [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
+- example code from [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
 ```c++
 1. MyClass.h
 #ifndef __MYCLASS_H
@@ -177,6 +177,8 @@ $ nm libMyWrapper.so
 $ ldd libMyWrapper.so
 $ gcc MyMain_c.o -o MyMain_c -L. -lMyWrapper
 ```
+
+- as you see, create a dynamic library for using gcc!!
 
 - other examples
   - [re2](https://github.com/google/re2) -> [cre2](https://github.com/marcomaggi/cre2)
