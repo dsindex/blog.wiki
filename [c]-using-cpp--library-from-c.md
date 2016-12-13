@@ -59,7 +59,9 @@ $ nm main
 $ ./main
 ```
 
-- example code from [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
+#### example code from [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
+
+- MyClass.h
 ```c++
 1. MyClass.h
 #ifndef __MYCLASS_H
@@ -74,8 +76,9 @@ class MyClass {
 };
 
 #endif
-
-2. MyClass.cc
+```
+- MyClass.cc
+```c++
 #include "MyClass.h"
 
 void MyClass::int_set(int i) {
@@ -85,8 +88,9 @@ void MyClass::int_set(int i) {
 int MyClass::int_get() {
     return m_i;
 }
-
-3. MyMain_c++.cc
+```
+- MyMain_c++.cc
+```c++
 #include "MyClass.h"
 #include <iostream>
 
@@ -99,8 +103,9 @@ int main(int argc, char* argv[]) {
     delete c;
     return 0;
 }
-
-4. Make(1)
+```
+- Make(1)
+```
 $ g++ -c -Wall -fPIC MyClass.cc -o MyClass.o
 $ g++ -c -Wall -fPIC MyMain_c++.cc -o MyMain_c++.o
 $ g++ MyMain_c++.o MyClass.o -o MyMain_c++
@@ -113,8 +118,9 @@ $ g++ -shared -o libMyClass.so MyClass.o
 $  g++ MyMain_c++.o MyClass.o -o MyMain_c++ -L. -lMyClass
 $ ldd MyMain_c++
 $ ./MyMain_c++
-
-5. MyWrapper.h
+```
+- MyWrapper.h
+```c++
 #ifndef __MYWRAPPER_H
 #define __MYWRAPPER_H
 
@@ -137,8 +143,9 @@ void deleteMyClass(MyClass* v);
 #endif
 
 #endif
-
-6. MyWrapper.cc
+```
+- MyWrapper.cc
+```c++
 #include "MyClass.h"
 #include "MyWrapper.h"
 
@@ -157,9 +164,9 @@ int MyClass_int_get(MyClass* v) {
 void deleteMyClass(MyClass* v) {
     delete v;
 }
-
-7. MyMain_c.c
-
+```
+- MyMain_c.c
+```c
 #include "MyWrapper.h"
 #include <stdio.h>
 
@@ -170,8 +177,9 @@ int main(int argc, char* argv[]) {
     deleteMyClass(c);
     return 0;
 }
-
-8. Make(2)
+```
+- Make(2)
+```
 $ g++ -c -Wall -fPIC MyWrapper.cc -o MyWrapper.o
 $ nm MyWrapper.o
 $ gcc -c -Wall -fPIC MyMain_c.c -o MyMain_c.o
@@ -188,9 +196,8 @@ $ nm libMyWrapper.so
 $ ldd libMyWrapper.so
 $ gcc MyMain_c.o -o MyMain_c -L. -lMyWrapper
 ```
-
 - as you see, create a dynamic library for using gcc!!
 
-- other examples
-  - [re2](https://github.com/google/re2) -> [cre2](https://github.com/marcomaggi/cre2)
-  - [kyfd](https://github.com/dsindex/kyfd) -> [ckyfd](https://github.com/dsindex/ckyfd)
+#### other examples
+- [re2](https://github.com/google/re2) -> [cre2](https://github.com/marcomaggi/cre2)
+- [kyfd](https://github.com/dsindex/kyfd) -> [ckyfd](https://github.com/dsindex/ckyfd)
