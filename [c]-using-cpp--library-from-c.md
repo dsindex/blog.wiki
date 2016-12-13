@@ -57,6 +57,124 @@ $ ./main
 
 - basic example code from [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
 ```c++
+1. MyClass.h
+#ifndef __MYCLASS_H
+#define __MYCLASS_H
+
+class MyClass {
+    private:
+        int m_i;
+    public:
+        void int_set(int i);
+        int int_get();
+};
+
+#endif
+
+2. MyClass.cc
+#include "MyClass.h"
+
+void MyClass::int_set(int i) {
+    m_i = i;
+}
+
+int MyClass::int_get() {
+    return m_i;
+}
+
+3. MyMain_c++.cc
+#include "MyClass.h"
+#include <iostream>
+
+using namespace std;
+
+int main(int argc, char* argv[]) {
+    MyClass *c = new MyClass();
+    c->int_set(3);
+    cout << c->int_get() << endl;
+    delete c;
+    return 0;
+}
+
+4. Make
+$ g++ -c MyClass.cc -o MyClass.o
+$ g++ -c MyMain_c++.cc -o MyMain_c++.o
+$ g++ MyMain_c++.o MyClass.o -o MyMain_c++
+$ ldd MyMain_c++
+$ nm MyMain_c++
+$ ./MyMain_c++
+
+5. MyWrapper.h
+#ifndef __MYWRAPPER_H
+#define __MYWRAPPER_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+typedef struct MyClass MyClass;
+
+MyClass* newMyClass();
+
+void MyClass_int_set(MyClass* v, int i);
+
+int MyClass_int_get(MyClass* v);
+
+void deleteMyClass(MyClass* v);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif
+
+6. MyWrapper.cc
+#include "MyClass.h"
+#include "MyWrapper.h"
+
+extern "C" {
+
+MyClass* newMyClass() {
+    return new MyClass();
+}
+
+void MyClass_int_set(MyClass* v, int i) {
+    v->int_set(i);
+}
+
+int MyClass_int_get(MyClass* v) {
+    return v->int_get();
+}
+
+void deleteMyClass(MyClass* v) {
+    delete v;
+}
+
+}
+
+7. MyMain_c.c
+#include "MyWrapper.h"
+#include <stdio.h>
+
+int main(int argc, char* argv[]) {
+    struct MyClass* c = newMyClass();
+    MyClass_int_set(c, 3);
+    printf("%i\n", MyClass_int_get(c));
+    deleteMyClass(c);
+    return 0;
+}
+
+8. Make
+$ g++ -c MyWrapper.cc -o MyWrapper.o
+$ nm MyWrapper.o
+$ gcc -c MyMain_c.c -o MyMain_c.o
+$ gcc MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
+  => linking failure
+$ g++ MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
+$ ldd MyMain_c
+$ nm MyMain_c
+$ ./MyMain_c
+
 ```
 
 - other examples
