@@ -189,8 +189,8 @@ $ nm MyMain_c
 $ ./MyMain_c
  
 $ gcc MyMain_c.o MyWrapper.o MyClass.o -o MyMain_c
-# linking failure
-# how can we link using gcc? use shared library!
+# linking failure using gcc
+# how can we link with gcc? just use shared library!
 $ g++ -shared -o libMyWrapper.so MyWrapper.o MyClass.o
 $ nm libMyWrapper.so
 $ ldd libMyWrapper.so
