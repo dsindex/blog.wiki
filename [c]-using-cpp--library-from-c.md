@@ -1,6 +1,7 @@
-- example code from [How to Call C Function in C++, C++ Function in C](http://www.thegeekstuff.com/2013/01/mix-c-and-cpp/?utm_source=feedburner)
+#### example code from [How to Call C Function in C++, C++ Function in C](http://www.thegeekstuff.com/2013/01/mix-c-and-cpp/?utm_source=feedburner)
+
+- CPPfile.h
 ```c++
-1. CPPfile.h
 #ifndef __CPPFILE_H
 #define __CPPFILE_H
 
@@ -15,8 +16,9 @@ void func(void);
 #endif
 
 #endif
-
-2. CPPfile.cpp
+```
+- CPPfile.cpp
+```c++
 #include <iostream>
 #include "CPPfile.h"
 
@@ -24,8 +26,9 @@ void func(void)
 {
     std::cout<<"\n This is a C++ code\n";
 }
-
-3. main.c
+```
+- main.c
+```c++
 #include <stdio.h>
 #include "CPPfile.h"
 
@@ -40,8 +43,10 @@ int main(void)
     f();
     return 0;
 }
+```
 
-4. Make
+- Make
+```
 $ g++ -c -Wall -Werror -fPIC CPPfile.cpp
 $ g++ -shared -o libCPPfile.so CPPfile.o
 $ nm libCPPfile.so
@@ -52,7 +57,6 @@ $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:.
 $ ldd main
 $ nm main
 $ ./main
-
 ```
 
 - example code from [Tutorial: HowTo integrate a C++ library/class into a C programm](https://www.teddy.ch/c++_library_in_c/)
@@ -96,12 +100,18 @@ int main(int argc, char* argv[]) {
     return 0;
 }
 
-4. Make
+4. Make(1)
 $ g++ -c -Wall -fPIC MyClass.cc -o MyClass.o
 $ g++ -c -Wall -fPIC MyMain_c++.cc -o MyMain_c++.o
 $ g++ MyMain_c++.o MyClass.o -o MyMain_c++
 $ ldd MyMain_c++
 $ nm MyMain_c++
+$ ./MyMain_c++
+
+# we can generate a library
+$ g++ -shared -o libMyClass.so MyClass.o
+$  g++ MyMain_c++.o MyClass.o -o MyMain_c++ -L. -lMyClass
+$ ldd MyMain_c++
 $ ./MyMain_c++
 
 5. MyWrapper.h
@@ -149,6 +159,7 @@ void deleteMyClass(MyClass* v) {
 }
 
 7. MyMain_c.c
+
 #include "MyWrapper.h"
 #include <stdio.h>
 
@@ -160,7 +171,7 @@ int main(int argc, char* argv[]) {
     return 0;
 }
 
-8. Make
+8. Make(2)
 $ g++ -c -Wall -fPIC MyWrapper.cc -o MyWrapper.o
 $ nm MyWrapper.o
 $ gcc -c -Wall -fPIC MyMain_c.c -o MyMain_c.o
