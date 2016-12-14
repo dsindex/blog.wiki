@@ -23,12 +23,21 @@ so, `posterior` is relative to `likelihood * prior`
 - example
 ```
 for example, get back to our coin example. 
-we have evidence X = '54 heads, 46 tails'. 
-and let's assume P(HEAD) = 0.4 for prior
-then,
-P(S) => P(HEAD) = 0.4, P(TAIL) = 0.6
-P(X | S) = P(HEAD)^54 * P(TAIL)^46 = 0.4^54 * 0.6^46
+we have evidence X = '54 heads, 46 tails'.
+ 
+let's assume P(HEAD) = 0.4 for prior S0.
+then, P(S0) => {P(HEAD) = 0.4, P(TAIL) = 0.6}
 
-hmm... wait
+and, let's pick a parameter from parameter search space( 0 <= P(HEAD) <= 1 ).
+S1 = {P(HEAD) = 0.3, P(TAIL) = 0.7}
+
+P(X | S1) = P(HEAD)^54 * P(TAIL)^46 = 0.3^54 * 0.7^46
+
+P(S1 | X) = P(X | S1) * P(S0)
+
+this should be a very small value. 
+anyway, we want to find the best parameter from available parameters(search space).
+there are two kind of techniques. 
+first is MLE(Maximum Likelihood Estimation).   
 
 ```
