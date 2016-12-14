@@ -1,0 +1,1 @@
+- http://stackoverflow.com/questions/17913871/c-forward-declaration-of-struct-in-header/27842521#27842521
