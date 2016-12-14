@@ -38,6 +38,13 @@ P(S1 | X) = P(X | S1) * P(S0)
 this should be a very small value. 
 anyway, we want to find the best parameter from available parameters(search space).
 there are two kind of techniques. 
-first is MLE(Maximum Likelihood Estimation).   
+
+MAP(Maximum A Posteriori)
+S' = argmax{ P(S | X)} = argmax{P(X | S) * P(S)} for all S
+
+MLE(Maximum Likelihood Estimation)
+S' = argmax{P(X | S)} for all S
+in our coin example, find S' is very easy. it can be computed directly from the observed data.
+P(HEAD) = 54/100, P(TAIL) = 46/100
 
 ```
