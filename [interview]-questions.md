@@ -34,3 +34,4 @@
 
 - references
   - [difference b/w probability and likelihood](https://www.quora.com/What-is-the-difference-between-probability-and-likelihood-1)
+  - [cached와 buffered 차이점](https://brunch.co.kr/@alden/25)
