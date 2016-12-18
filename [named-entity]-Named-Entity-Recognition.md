@@ -9,6 +9,34 @@
   - Neural Networks
     - [stanford lecutre note, neural networks for ner](http://nlp.stanford.edu/~socherr/pa4_ner.pdf)
     - [stanfor lecture note, supervised learning](http://cs229.stanford.edu/notes/cs229-notes1.pdf)
+  - rnn-crf
+  ```
+  rnn으로 sequence labeling(tagging) 할 때
+각 time step별로 output layer에서 softmax를
+적용해서 output tag를 구한다.
+이 때, memm처럼 label bias가 있을 수 있는데,
+이 문제를 crf와 결합해서 해결할 수 있다.
+더불어 crf처럼 predefined feature set을
+정의하지 않아도 되기 때문에 좀더 지능적이다.
+
+theano 기반으로 구현된 bilstm-crf 코드
+
+https://github.com/glample/tagger/blob/master/README.md
+
+ㅡ hmm, memm, crf 차이점
+
+http://web.donga.ac.kr/yjko/usefulthings/MEMM&CRF.pdf
+
+ㅡ rnn-crf
+
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf
+
+ㅡ lstm-crf
+
+https://arxiv.org/pdf/1603.01360v3.pdf
+
+https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf
+  ```
 
 - Korean Wikipedia
   - [dump](http://dumps.wikimedia.org/kowiki/latest/)
