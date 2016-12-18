@@ -9,7 +9,7 @@
   - Neural Networks
     - [stanford lecutre note, neural networks for ner](http://nlp.stanford.edu/~socherr/pa4_ner.pdf)
     - [stanfor lecture note, supervised learning](http://cs229.stanford.edu/notes/cs229-notes1.pdf)
-  - rnn-crf
+  - RNN-CRF
   ```
   rnn으로 sequence labeling(tagging) 할 때
 각 time step별로 output layer에서 softmax를
