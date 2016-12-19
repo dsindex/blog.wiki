@@ -1,7 +1,8 @@
 - Algorithms & Implementation
   - CRF
-    - [CRF++](http://taku910.github.io/crfpp/)
-    - [Wapiti](https://github.com/dsindex/Wapiti)
+    - implementation
+      - [CRF++](http://taku910.github.io/crfpp/)
+      - [Wapiti](https://github.com/dsindex/Wapiti)
   - Neural Networks
     - [Stanford lecutre note, Neural Networks for NER](http://nlp.stanford.edu/~socherr/pa4_ner.pdf)
   - RNN-CRF
@@ -15,11 +16,13 @@
     더불어 crf처럼 predefined feature set을
     정의하지 않아도 되기 때문에 좀더 지능적이다.
     ```
-    - [bilstm-crf implementation based on theano](https://github.com/glample/tagger/blob/master/README.md)
-    - [hmm, memm, crf](http://web.donga.ac.kr/yjko/usefulthings/MEMM&CRF.pdf)
-    - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
-    - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
-    - [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
+    - implementation
+      - [BiLSTM-CRF implementation based on theano](https://github.com/glample/tagger/blob/master/README.md)
+    - references
+      - [HMM, MEMM, CRF](http://web.donga.ac.kr/yjko/usefulthings/MEMM&CRF.pdf)
+      - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
+      - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
+      - [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
     
 - Acquisition of Named Entity tagged corpus
   - [Named Entity Corpus Construction using Wikipedia and DBpedia Ontology](http://www.lrec-conf.org/proceedings/lrec2014/pdf/688_Paper.pdf)
