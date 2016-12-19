@@ -4,8 +4,9 @@
 - ME를 sequence tagging 문제로 확장한 모델
 - 각 timestep에서 ME에 해당하는 exponential function을 계산, E(s | o)
 - 이전 상태 s'에 대해서 s'에서 전이 가능한 다음 상태 s1, s2, s3라고 하면
-  E(s1 | o), E(s2 | o), E(s3 | o)에 대해서 합이 1이 되도록 정규화하면
-  이것이 바로, P(s1 | s', o), P(s2 | s', o), P(s3 | s', o) 확률값이 된다.
-  : 이렇게 각 단계별로 정규화 하기 때문에 label bias가 생김
-- 단계별로 sequence의 확률값은 누적된다. 
+  E(s1 | o), E(s2 | o), E(s3 | o)
+  여기서 합이 1이 되도록 정규화하면
+  P(s1 | s', o), P(s2 | s', o), P(s3 | s', o) 확률값이 된다.
+  이렇게 각 단계별로 정규화 하기 때문에 label bias가 생김
+- 단계별로 sequence의 확률값은 누적된다.
 ```
