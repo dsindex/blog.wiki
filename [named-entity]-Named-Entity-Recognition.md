@@ -19,7 +19,6 @@
     - implementation
       - [BiLSTM-CRF implementation based on theano](https://github.com/glample/tagger/blob/master/README.md)
     - references
-      - [HMM, MEMM, CRF](http://web.donga.ac.kr/yjko/usefulthings/MEMM&CRF.pdf)
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
       - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
       - [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
