@@ -1,4 +1,4 @@
-[Classical Probabilistic Models and Conditional Random Fields](http://www.scai.fraunhofer.de/fileadmin/images/bio/data_mining/paper/crf_klinger_tomanek.pdf)
+[Classical Probabilistic Models and Conditional Random Fields](http://www.eng.utah.edu/~cs6961/papers/klinger-crf-intro.pdf)
 
 ![cmp_1](https://dl.dropboxusercontent.com/u/5061852/cmp_1.png)
 
