@@ -7,6 +7,7 @@
 - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/pdf/1301.3781.pdf)
 - [Distributed Representations of Words and Phrases and their Compositionality](https://arxiv.org/pdf/1310.4546.pdf)
 - [Enriching Word Vectors with Subword Information](https://arxiv.org/pdf/1607.04606v1.pdf)
+- [Bag of Tricks for Efficient Text Classification](https://arxiv.org/pdf/1607.01759v2.pdf)
 
 ### named entity recognition
 
@@ -27,3 +28,8 @@
 ### question answering
 
 - [Neural Generative Question Answering](https://arxiv.org/abs/1512.01337)
+
+### neural turing machine
+
+- [Neural Turing Machines](https://arxiv.org/pdf/1410.5401v1.pdf)
+- [Hybrid computing using a neural network with dynamic external memory](https://www.dropbox.com/s/0a40xi702grx3dq/2016-graves.pdf)
