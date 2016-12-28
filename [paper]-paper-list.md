@@ -24,10 +24,18 @@
 
 - [Globally Normalized Transition-Based Neural Networks](https://arxiv.org/abs/1603.06042)
 - [Simple and Accurate Dependency Parsing Using Bidirectional LSTM Feature Representations](https://arxiv.org/abs/1603.04351)
+- [Improved Transition-Based Parsing by Modeling Characters instead of Words with LSTMs](https://arxiv.org/abs/1508.00657)
 
-### question answering
+### question answering and understanding
 
 - [Neural Generative Question Answering](https://arxiv.org/abs/1512.01337)
+- [SQuAD: 100,000+ Questions for Machine Comprehension of Text](https://arxiv.org/pdf/1606.05250v1.pdf)
+- [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](http://jmlr.org/proceedings/papers/v48/kumar16.pdf)
+
+### natural language generation
+
+- [Semantically Conditioned LSTM-based Natural Language Generation for Spoken Dialogue Systems](https://arxiv.org/pdf/1508.01745v2.pdf)
+
 
 ### neural turing machine
 
