@@ -58,3 +58,7 @@
         -q : quiet mode (no outputs)
 """
 ```
+
+* NB-SVM
+  - https://github.com/mesnilgr/nbsvm
+  - svm의 feature로 unigram, bigram의 NB log count ratio를 사용하면 좀더 robust한 성능을 낼 수 있음.
