@@ -204,4 +204,7 @@ rdd에 대해서 check_topn()으로 검사해서 필터링하는 코드인데, c
 이렇게 groupby를 여러번 쪼개서 하는 기법은 pig에서 mapper에서 
 reducer의 역할을 먼저 수행하게 하는 트릭과 비슷하다. 
 (참고 https://github.com/dsindex/blog/wiki/%5Bpig%5D-map-reduce-for-unbalanced-key-distribution )
+
+사실 groupby가 아니라 reduceby로 처리할 수 있으면 이처럼 복잡한 과정을 거치지 않아도 된다.
+하지만, reduceby로는 처리하기 어려운 복잡도를 갖는 경우라면 유용할 것 같다.
 ```
