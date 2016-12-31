@@ -180,5 +180,28 @@ rdd에 대해서 check_topn()으로 검사해서 필터링하는 코드인데, c
 
 #### multiple groupby
 ```python
+예를 들어서, 웹사이트 로그를 분석한다고 하자. 
+하루에 쿼리가 1000만 이상 들어오고 쿼리 하나당 노출되는 컬렉션의 코드(뉴스, 동영상, 이미지, ...)가 찍힌다. 이런 상황에서
+특정 쿼리에 대해 노출되는 컬렉션 코드의 수를 병합해서 각 컬렉션별로 비율을 계산하려고 한다. 
+이런 종류의 작업은 보통 groupby를 사용하게 되는데, (key,value list)에서 value list가 어마어마하게 길어진다. 
+따라서, 긴 기간에 대해 groupby를 하면 대부분 out-of-memory 문제가 발생하게 된다. 
+이를 해결하는 방식은 대략 아래와 같다. 
 
+ p  = rdd.map(lambda x : x.split('\t')) \
+          .map(lambda x : func1(x)) \
+          .filter(lambda x : x) \
+          .groupByKey(numPartitions=1024) \
+          .map(lambda x : func2_1(x)) \
+          .groupByKey(numPartitions=1024) \
+          .map(lambda x : func2_2(x)) \
+
+즉, query 자체에 대해서 groupby하는 것이 아니라, 
+- (query,ymd) 등으로 하루씩 묶어서 groupby를 먼저하고
+- 그 개별 결과물에 대해서 부분적으로 통합한다.(func2_1)
+- 그리고나서, (query,ymd)로 통합된 결과물을 다시 query로 groupby
+- func2_2를 이용해서 최종처리한다.
+
+이렇게 groupby를 여러번 쪼개서 하는 기법은 pig에서 mapper에서 
+reducer의 역할을 먼저 수행하게 하는 트릭과 비슷하다. 
+(참고 https://github.com/dsindex/blog/wiki/%5Bpig%5D-map-reduce-for-unbalanced-key-distribution )
 ```
