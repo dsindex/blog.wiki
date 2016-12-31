@@ -116,7 +116,7 @@ pp.toDF().save('/path/to/hdfs', 'json')
 ```
 
 #### using external c extension
-```python
+```shell
 
 tri 사전을 빌드한다.
 $ python mktrie.py -p /local/topn.txt -b /local/topn.tri
