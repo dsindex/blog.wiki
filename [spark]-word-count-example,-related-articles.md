@@ -116,7 +116,7 @@ pp.toDF().save('/path/to/hdfs', 'json')
 ```
 
 #### using external c extension
-```shell
+```python
 
 tri 사전을 빌드한다.
 $ python mktrie.py -p /local/topn.txt -b /local/topn.tri
@@ -176,4 +176,9 @@ rdd에 대해서 check_topn()으로 검사해서 필터링하는 코드인데, c
 모든 것은 결국 check_topn() 내부에서 해결해야한다. 
 
 그런데, 모든 검사마다 trie를 load하는 것은 매우 비효율적이므로 한번 로드한 것을 재활용하게 하는 코드가 init_topn()이다.  
+```
+
+#### multiple groupby
+```python
+
 ```
