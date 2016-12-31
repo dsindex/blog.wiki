@@ -40,4 +40,5 @@
 ### neural turing machine
 
 - [Neural Turing Machines](https://arxiv.org/pdf/1410.5401v1.pdf)
+![image](https://drive.google.com/file/d/0Bx2MmN55TUM8VnVoMC1ja3pvVTg/view)
 - [Hybrid computing using a neural network with dynamic external memory](https://www.dropbox.com/s/0a40xi702grx3dq/2016-graves.pdf)
