@@ -10,3 +10,9 @@
   이렇게 각 단계별로 정규화 하기 때문에 label bias가 생김
 - 단계별로 sequence의 확률값은 누적된다.
 ```
+- [introduction to crf](http://blog.echen.me/2012/01/03/introduction-to-conditional-random-fields/)
+```
+- crf을 정말 직관적으로 잘 설명했다
+- hmm을 crf로도 동일하게 표현할 수 있다는 것을 
+  잘 풀이했음
+```
