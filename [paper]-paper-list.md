@@ -1,7 +1,3 @@
-### document classification and analysis
-
-- [What is Relevant in a Text Document?](https://arxiv.org/pdf/1612.07843v1.pdf)
-
 ### vector representation
 
 - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/pdf/1301.3781.pdf)
@@ -9,22 +5,27 @@
 - [Enriching Word Vectors with Subword Information](https://arxiv.org/pdf/1607.04606v1.pdf)
 - [Bag of Tricks for Efficient Text Classification](https://arxiv.org/pdf/1607.01759v2.pdf)
 
-### named entity recognition
+### language model
 
-- [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
-- [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
-- [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
-- [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
-
-### sequence to sequence learning
-
-- [Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation](https://arxiv.org/pdf/1406.1078v3.pdf)
+- [Contextual LSTM (CLSTM) models for Large scale NLP tasks](https://arxiv.org/pdf/1602.06291.pdf)
+- [A Neural Knowledge Language Model](https://arxiv.org/pdf/1608.00318.pdf)
 
 ### dependency parsing
 
 - [Globally Normalized Transition-Based Neural Networks](https://arxiv.org/abs/1603.06042)
 - [Simple and Accurate Dependency Parsing Using Bidirectional LSTM Feature Representations](https://arxiv.org/abs/1603.04351)
 - [Improved Transition-Based Parsing by Modeling Characters instead of Words with LSTMs](https://arxiv.org/abs/1508.00657)
+
+### combined model
+
+- [A JOINT MANY-TASK MODEL: GROWING A NEURAL NETWORK FOR MULTIPLE NLP TASKS](https://arxiv.org/pdf/1611.01587v3.pdf)
+
+### named entity recognition
+
+- [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
+- [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
+- [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
+- [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
 
 ### question answering and understanding
 
@@ -36,6 +37,13 @@
 
 - [Semantically Conditioned LSTM-based Natural Language Generation for Spoken Dialogue Systems](https://arxiv.org/pdf/1508.01745v2.pdf)
 
+### machine translation
+
+- [Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation](https://arxiv.org/pdf/1406.1078v3.pdf)
+
+### document classification and analysis
+
+- [What is Relevant in a Text Document?](https://arxiv.org/pdf/1612.07843v1.pdf)
 
 ### neural turing machine
 
