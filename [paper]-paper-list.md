@@ -1,12 +1,9 @@
-### vector representation
+### language model and distributed representation
 
 - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/pdf/1301.3781.pdf)
 - [Distributed Representations of Words and Phrases and their Compositionality](https://arxiv.org/pdf/1310.4546.pdf)
 - [Enriching Word Vectors with Subword Information](https://arxiv.org/pdf/1607.04606v1.pdf)
 - [Bag of Tricks for Efficient Text Classification](https://arxiv.org/pdf/1607.01759v2.pdf)
-
-### language model
-
 - [Contextual LSTM (CLSTM) models for Large scale NLP tasks](https://arxiv.org/pdf/1602.06291.pdf)
 - [A Neural Knowledge Language Model](https://arxiv.org/pdf/1608.00318.pdf)
 
