@@ -11,21 +11,39 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
   ![word2vec_5](https://dl.dropboxusercontent.com/u/5061852/word2vec_5.jpeg)
   - derivatives
   ```
-  softmax에서 주로 사용되는 미분
+  # softmax, loglikelihood에서 주로 사용되는 수식
 
   y = exp(x) / sum( exp(x') )
 
   log( y ) = log( exp(x) ) - log( sum( exp(x') ) )
-           = x - log( sum( exp(x') ) ) = -E
+           = x - log( sum( exp(x') ) ) 
+           = -E
 
+  # nagative sampling에서 주로 사용되는 수식
 
-  nagative sampling에서 주로 사용되는 미분
+  sig(x) = 1 /  (1+exp(-x) ) 
+         = 1 / ( 1 + ( 1/exp(x) ) ) 
+         = 1 / ( exp(x) + 1 ) / exp(x) 
+         = exp(x) / ( 1+exp(x) )
+
+  1 - sig(x) = 1 - ( 1 / ( 1+exp(-x) ) ) 
+             = ( ( 1 + exp(-x) ) - 1 ) / ( 1+exp(-x) )
+             = exp(-x) / ( 1+exp(-x) ) 
+             = ( 1 / exp(x) ) / ( 1 + ( 1/exp(x) ) )
+             = ( 1 / exp(x) ) / ( exp(x) + 1 ) / exp(x) 
+             = 1 / ( 1 + exp(x) )
+
+  sig(x)' = exp(x) / ( exp(x) + 1 )^2
+          = ( exp(x) / ( 1+exp(x) ) ) * ( 1 / ( 1+exp(x) ) )
+          = sig(x) * ( 1 - sig(x) )
+
 
   log( sig(x) ) = log( 1 / (1+exp(-x) )
 
   이걸 미분하면, 
 
-  ( 1 / sig(x) ) * sig'(x) = ( 1 / sig(x) ) * sig(x) * ( 1 - sig(x) ) = 1 - sig(x) 
+  ( 1 / sig(x) ) * sig'(x) = ( 1 / sig(x) ) * sig(x) * ( 1 - sig(x) ) 
+                           = 1 - sig(x)
 
   즉, log( sig(x) )' = 1 - sig(x)
 
@@ -34,22 +52,27 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
 
   이걸 미분하면
 
-  ( 1 / sig(-x) ) * sig'(-x) = ( 1 / sig(-x) ) * sig(-x) * ( 1 - sig(-x) ) = 1 - sig(-x) 
+  ( 1 / sig(-x) ) * sig'(-x) * (-1) 
+     = ( 1 / sig(-x) ) * sig(-x) * ( 1 - sig(-x) ) * (-1) 
+     = - 1 + sig(-x) 
+     = -( 1 - ( 1 / ( 1+exp(x) ) ) ) 
+     = -( ( 1+exp(x) ) - ( 1  / ( 1+exp(x) ) 
+     = -( exp(x) / ( 1+exp(x) ) )
+     = -sig(x)
 
-  1 - sig(-x)  = 1 - ( 1 / (1+exp(x) ) = ( (1+exp(x) ) - ( 1  / ( 1+exp(x) ) = exp(x) / ( 1+exp(x) ) 
-
-  여기서, 
-
-  sig(x) = 1 /  (1+exp(-x) ) = 1 / ( 1 + ( 1/exp(x) ) ) = 1 / ( exp(x) + 1 ) / exp(x) =   exp(x) / ( 1+exp(x) )
-
-  즉,  log( sig(-x) )' = sig(x)
+  즉,  log( sig(-x) )' = -sig(x)
 
 
   E = -log( sig(x) ) - log( sig(-x) )
 
   이걸 미분하면
 
-  E' = -( 1 - sig(x) ) - sig(x) = -1
+  E' = -( 1 - sig(x) ) + sig(x) = -1 + 2*sig(x)
+
+  ( exp(x) - 1 ) / ( exp(x) + 1 ) 
+      = exp(x) / ( exp(x) + 1 ) - ( 1 / ( exp(x) + 1 ) )
+      = sig(x) - ( 1 - sig(x) ) = -1 + 2*sig(x)
+
   ```
   - [word2vec 관련 이론 정리](https://shuuki4.wordpress.com/2016/01/27/word2vec-%EA%B4%80%EB%A0%A8-%EC%9D%B4%EB%A1%A0-%EC%A0%95%EB%A6%AC/)
   - [hierarchical softmax](https://yinwenpeng.wordpress.com/2013/09/26/hierarchical-softmax-in-neural-network-language-model/)
