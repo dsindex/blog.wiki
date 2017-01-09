@@ -64,6 +64,8 @@ static void add(const std::string& w) {
         e.word = w;
         e.count = 1;
         e.type = (w.find(PREFIX_LABEL) == 0) ? entry_type::label : entry_type::word;
+        if (e.type == entry_type::word) nwords_++;
+        if (e.type == entry_type::label) nlabels_++;
         words_.push_back(e);
         word2int_[h] = size_++;
     } else {
