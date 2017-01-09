@@ -9,6 +9,8 @@
 
 static const int32_t MAX_VOCAB_SIZE = 30000000;
 static const int32_t BUCKET_SIZE = 2000000;
+static const int32_t MIN_NGRAM_SIZE = 3;
+static const int32_t MAX_NGRAM_SIZE = 6;
 static std::string PREFIX_LABEL = "_label_";
 static const std::string EOS = "</s>";
 static const std::string BOW = "<";
@@ -96,12 +98,12 @@ static void computeNgrams(const std::string& word,
     for (size_t i = 0; i < word.size(); i++) {
         std::string ngram;
         if ((word[i] & 0xC0) == 0x80) continue;
-        for (size_t j = i, n = 1; j < word.size() && n <= 6; n++) {
+        for (size_t j = i, n = 1; j < word.size() && n <= MIN_NGRAM_SIZE; n++) {
             ngram.push_back(word[j++]);
             while (j < word.size() && (word[j] & 0xC0) == 0x80) {
                 ngram.push_back(word[j++]);
             }
-            if (n >= 3 && !(n == 1 && (i == 0 || j == word.size()))) {
+            if (n >= MIN_NGRAM_SIZE && !(n == 1 && (i == 0 || j == word.size()))) {
                 int32_t h = hash(ngram) % BUCKET_SIZE;
                 std::cout << ngram << "\t" << h << std::endl;
                 ngrams.push_back(nwords_ + h);
