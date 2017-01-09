@@ -102,7 +102,7 @@ static void computeNgrams(const std::string& word,
                 ngram.push_back(word[j++]);
             }
             if (n >= 3 && !(n == 1 && (i == 0 || j == word.size()))) {
-                int32_t h = hash(ngram) % 2000000;
+                int32_t h = hash(ngram) % BUCKET_SIZE;
                 std::cout << ngram << "\t" << h << std::endl;
                 ngrams.push_back(nwords_ + h);
             }
@@ -150,8 +150,8 @@ int main(int argc, char** argv) {
 }
 
 
-$ g++ -g t.cc -std=c++0x -o t
-$ ./t
+$ g++ -g ngram.cc -std=c++0x -o ngram
+$ ./ngram
 <카카	1387097
 <카카오	1620067
 <카카오1	1032470
