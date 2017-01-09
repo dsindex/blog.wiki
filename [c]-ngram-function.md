@@ -5,6 +5,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <assert.h>
 
 static const int32_t MAX_VOCAB_SIZE = 30000000;
 static std::string PREFIX_LABEL = "_label_";
@@ -68,6 +69,23 @@ static void add(const std::string& w) {
     } else {
         words_[word2int_[h]].count++;
     }
+}
+
+static int32_t getId(const std::string& w) {
+    int32_t h = find(w);
+    return word2int_[h];
+}
+
+static entry_type getType(int32_t id) {
+    assert(id >= 0);
+    assert(id < size_);
+    return words_[id].type;
+}
+
+static std::string getWord(int32_t id) {
+    assert(id >= 0);
+    assert(id < size_);
+    return words_[id].word;
 }
 
 static void computeNgrams(const std::string& word,
