@@ -1,4 +1,6 @@
 - tutorial
+  - Toronto lecture note
+    - [Neural Network](http://www.cs.toronto.edu/~urtasun/courses/CSC411/10_nn1.pdf)
   - Deep Learning for NLP
     - [Deep Learning for NLP, stanford](http://nlp.stanford.edu/courses/NAACL2013/NAACL2013-Socher-Manning-DeepLearning.pdf)
     - [Deep Learning for NLP, lecture note 1](http://cs224d.stanford.edu/lecture_notes/LectureNotes1.pdf)
@@ -7,7 +9,7 @@
     - [Deep Learning for NLP, introduction to word embeddings](http://www.slideshare.net/roelofp/041114-dl-nlpwordembeddings)
   - [RNN](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
   - [LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
-  - [Deep Learning,NLP,and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
+  - [NLP,RNNs,Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
   - Andrew Ng's lecture notes
     - [Supervised Learning](http://cs229.stanford.edu/notes/cs229-notes1.pdf)
     - [Generative Learning Algorithms](http://cs229.stanford.edu/notes/cs229-notes2.pdf)
@@ -15,19 +17,12 @@
     - [Learning Theory](http://cs229.stanford.edu/notes/cs229-notes4.pdf)
     - [Regularization and Model Selection](http://cs229.stanford.edu/notes/cs229-notes5.pdf)
     - [The perceptron and large margin classifiers](http://cs229.stanford.edu/notes/cs229-notes6.pdf)
-  - etc
-    - [must reading machine learning stuffs](http://sebastianraschka.com/blog/index.html)
-    - [Multilayer Perceptron - dtreg.com](http://www.dtreg.com/mlfn.htm)
-    - [Multilayer Perceptron - deeplearning.net](http://deeplearning.net/tutorial/mlp.html)
-    - [Gradient Descent and Linear Regression](http://spin.atomicobject.com/2014/06/24/gradient-descent-linear-regression/)
-    - [Gradient Descent vs Stochastic Gradient Descent](http://www.quora.com/Whats-the-difference-between-gradient-descent-and-stochastic-gradient-descent)
-    - [Word Embedding](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
-    - [A Neural Probabilistic Language Model](http://jmlr.org/papers/volume3/bengio03a/bengio03a.pdf)
-    - [NEURAL NETWORK BASED LANGUAGE MODELS FOR HIGHLY INFLECTIVE
+  - [Word Embedding](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
+  - [A Neural Probabilistic Language Model](http://jmlr.org/papers/volume3/bengio03a/bengio03a.pdf)
+  - [NEURAL NETWORK BASED LANGUAGE MODELS FOR HIGHLY INFLECTIVE
 LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2009_nnlm_4.pdf)
-    - [Hierarchical Probabilistic Neural Network Language Model](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.9794&rep=rep1&type=pdf)
-    - [RNN Language Model](http://rnnlm.org/)
-    - [Neural Generative Question Answering](https://arxiv.org/abs/1512.01337)
+  - [RNN Language Model](http://rnnlm.org/)
+  - [CNN for visual recognition](http://cs231n.github.io/neural-networks-1/)
 
 - implementations
   - [libdeep](https://github.com/bashrc/libdeep)
