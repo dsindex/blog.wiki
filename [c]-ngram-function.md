@@ -8,10 +8,11 @@
 #include <assert.h>
 
 static const int32_t MAX_VOCAB_SIZE = 30000000;
+static const int32_t BUCKET_SIZE = 2000000;
 static std::string PREFIX_LABEL = "_label_";
-const std::string EOS = "</s>";
-const std::string BOW = "<";
-const std::string EOW = ">";
+static const std::string EOS = "</s>";
+static const std::string BOW = "<";
+static const std::string EOW = ">";
 
 enum class entry_type : int8_t {word=0, label=1};
 struct entry {
