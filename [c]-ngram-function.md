@@ -118,6 +118,22 @@ static void initNgrams() {
     }
 }
 
+static const std::vector<int32_t>& getNgrams(int32_t i) {
+    assert(i >= 0);
+    assert(i < nwords_);
+    return words_[i].subwords;
+}
+
+static const std::vector<int32_t> getNgrams(const std::string& word) {
+    int32_t i = getId(word);
+    if (i >= 0) {
+        return getNgrams(i);
+    }
+    std::vector<int32_t> ngrams;
+    computeNgrams(BOW + word + EOW, ngrams);
+    return ngrams;
+}
+
 int main(int argc, char** argv) {
 
     init();
