@@ -6,6 +6,38 @@
 #include <string>
 #include <vector>
 
+static const int32_t MAX_VOCAB_SIZE = 30000000;
+static std::string PREFIX_LABEL = "_label_";
+const std::string EOS = "</s>";
+const std::string BOW = "<";
+const std::string EOW = ">";
+
+enum class entry_type : int8_t {word=0, label=1};
+struct entry {
+    std::string word;
+    int64_t count;
+    entry_type type;
+    std::vector<int32_t> subwords;
+};
+
+std::vector<entry> words_;
+int32_t size_ = 0;
+int32_t nwords_ = 0;
+int32_t nlabels_ = 0;
+int32_t ntokens_ = 0;
+std::vector<int32_t> word2int_;
+
+static void init() {
+  size_ = 0;
+  nwords_ = 0;
+  nlabels_ = 0;
+  ntokens_ = 0;
+  word2int_.resize(MAX_VOCAB_SIZE);
+  for (int32_t i = 0; i < MAX_VOCAB_SIZE; i++) {
+    word2int_[i] = -1;
+  }
+}
+
 static uint32_t hash(const std::string& str) {
     uint32_t h = 2166136261;
     for (size_t i = 0; i < str.size(); i++) {
@@ -15,11 +47,31 @@ static uint32_t hash(const std::string& str) {
     return h;
 }
 
-int main(int argc, char** argv) {
-    std::string word = "다음abc검색";
-    std::vector<int32_t> ngrams;
-    int32_t nwords_ = 0;
+static int32_t find(const std::string& w) {
+    int32_t h = hash(w) % MAX_VOCAB_SIZE;
+    while (word2int_[h] != -1 && words_[word2int_[h]].word != w) {
+        h = (h + 1) % MAX_VOCAB_SIZE;
+    }
+    return h;
+}
 
+static void add(const std::string& w) {
+    int32_t h = find(w);
+    ntokens_++;
+    if (word2int_[h] == -1) {
+        entry e;
+        e.word = w;
+        e.count = 1;
+        e.type = (w.find(PREFIX_LABEL) == 0) ? entry_type::label : entry_type::word;
+        words_.push_back(e);
+        word2int_[h] = size_++;
+    } else {
+        words_[word2int_[h]].count++;
+    }
+}
+
+static void computeNgrams(const std::string& word,
+                    std::vector<int32_t>& ngrams) {
     for (size_t i = 0; i < word.size(); i++) {
         std::string ngram;
         if ((word[i] & 0xC0) == 0x80) continue;
@@ -30,29 +82,48 @@ int main(int argc, char** argv) {
             }
             if (n >= 3 && !(n == 1 && (i == 0 || j == word.size()))) {
                 int32_t h = hash(ngram) % 2000000;
-                ngrams.push_back(nwords_ + h);
                 std::cout << ngram << "\t" << h << std::endl;
+                ngrams.push_back(nwords_ + h);
             }
         }
     }
+}
+
+static void initNgrams() {
+    for (size_t i = 0; i < size_; i++) {
+        std::string word = BOW + words_[i].word + EOW;
+        words_[i].subwords.push_back(i);
+        computeNgrams(word, words_[i].subwords);
+    }
+}
+
+int main(int argc, char** argv) {
+
+    init();
+
+    std::string word1 = "카카오12검색";
+    std::string word2 = "ab네이버구글34";
+
+    add(word1);
+    add(word2);
+
+    initNgrams();
+
     return 0;
 }
 
+
 $ g++ -g t.cc -std=c++0x -o t
 $ ./t
-다음a	1654113
-다음ab	1531961
-다음abc	324142
-다음abc검	1639534
-음ab	1312073
-음abc	1585822
-음abc검	1507422
-음abc검색	1500818
-abc	920331
-abc검	1809385
-abc검색	778471
-bc검	572426
-bc검색	133630
-c검색	676766
-
+<카카	1387097
+<카카오	1620067
+<카카오1	1032470
+<카카오12	1407148
+카카오	1151521
+카카오1	815408
+카카오12	1371046
+카카오12검	1181318
+카오1	449865
+카오12	1959841
+...
 ```
