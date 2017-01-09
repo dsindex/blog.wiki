@@ -1,3 +1,5 @@
+- generate ngrams(minsize=3, maxsize=6) from a given word(utf-8)
+
 - code snippet from [fasttext](https://github.com/facebookresearch/fastText)
 ```c++
 #include <iostream>
