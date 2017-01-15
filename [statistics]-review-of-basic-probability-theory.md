@@ -133,9 +133,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     - 다시 'n-x(1)'에서 x(2)개를 선택하는 경우의 수는 <sub>n-x(1)</sub>C<sub>x(2)</sub>
     - 이런식으로 해서 모든 경우의 수를 곱하면 된다.
   - multinomial distribution은 [gamma function](http://en.wikipedia.org/wiki/Gamma_function)을 사용해서 아래와 같이 표현 가능하다.   
-    ![multinomial_distribution_gamma](http://upload.wikimedia.org/math/a/9/8/a98d4e9f38e21f4e40f090b2771cddb2.png)
-  - 아래 그림은 n=10, k=3, p<sub>i</sub> = [1/2,1/3,1/6] 일때 trinomial distribution을 MATLAB으로 그려본 결과이다.([출처](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/))
-    ![trinomial distribution](http://smlv.cc.gatech.edu/wp-content/uploads/2010/08/trinomial.jpg)    
+    ![multinomial_distribution_gamma](http://upload.wikimedia.org/math/a/9/8/a98d4e9f38e21f4e40f090b2771cddb2.png)    
   - a sample drawn from pmf f(x(1),x(2),...,x(k); n; p(1),p(2),...,p(k))
     - sample = {'11223...','23432...','554324...',...}, size=m
   - n=1 일때 categorical distribution
