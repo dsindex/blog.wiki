@@ -6,7 +6,8 @@
     - delta t ( j ) 값 : 1개
     - delta 값은 최대값이므로 그러한 조건을 만족하는 이전 상태는 psi t ( j ) :  1개
 
-2.  마지막 time T에서  delta T ( 1 ), delta T ( 2 ), ... , delta T ( N ) 중에서 최대값인 상태가 우리가 구하고자 하는 상태열(state sequence)의 마지막 상태
+2.  마지막 time T에서  delta T ( 1 ), delta T ( 2 ), ... , delta T ( N ) 중에서 
+    최대값인 상태가 우리가 구하고자 하는 상태열(state sequence)의 마지막 상태
 
 3. 이 상태를 q* ( T ) 라고 하자
 
@@ -52,12 +53,13 @@ http://www.cs.rochester.edu/u/james/CSC248/Lec9.pdf
 4. n-best viterbi
     - 모든 state에 path_info(back_pointer, prob)을 하나씩
       유지하는 것이 1-best viterbi인데
-    - 이러한 path_info를 n개로 늘른다.
+    - 이러한 path_info를 배열로 n개 생성해야한다.
       [(back_pointer1, path_info_index1, prob1), (back_pointer2, path_info_index2, prob2), ...] 
     - 각각의 state에서 '(들어오는 state의 수) x n' 번 확률을 계산해서 정렬하고
-      상위 n개에 해당하는 path_info('이전 state', '해당 path_info에서의 index')를 생성한다. 
+      상위 n개에 해당하는
+      path_info('이전 state', '이전 state의 path_info에서 index', '누적 prob')를 생성한다. 
     - 마지막 timestep(</s>)에서 정렬된 path_info n개에 대해
-      backtracking을 하면 n-best path를 구성
+      backtracking을 하면 n-best path를 구성.
       여기서 주의할 점은, 마지막에서 back_pointer를 따라서 돌아갈 때
       path_info_index의 위치에 해당하는 path_info를 참조해야한다는 것이다. 
       예를 들면, 이전 timestep에서는 path_info 배열의 0번째가 아니라 1번째에서 그 이전 timestep으로 연결될 수 있다.
