@@ -128,7 +128,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
     X = [x(1),x(2),x(3),...,x(k)], x(i) = {0,1,2,...,n}, sum{x(i)} = n for i=1,..,k
     random vector X는 multinomial distribution을 따른다고 말한다.   
     ![multinomial_distribution](http://upload.wikimedia.org/math/4/7/f/47f3344c0d641fa910088ca66cd1ecf8.png)
-  - 위 수식에서 경우의 수가 어째서 그렇게 나오는지는 [이 문서](http://smlv.cc.gatech.edu/2010/08/24/the-multinomial-distribution/)를 보면 알 수 있다. 
+  - 위 수식에서 경우의 수가 어째서 그렇게 나오는가?
     - 기본 개념은 n개에서 x(1)개를 선택하는 경우의 수는 <sub>n</sub>C<sub>x(1)</sub>, 이렇게 선택한 이후에 남아있는 칸은 'n-x(1)'
     - 다시 'n-x(1)'에서 x(2)개를 선택하는 경우의 수는 <sub>n-x(1)</sub>C<sub>x(2)</sub>
     - 이런식으로 해서 모든 경우의 수를 곱하면 된다.
