@@ -50,14 +50,17 @@ http://www.cs.rochester.edu/u/james/CSC248/Lec9.pdf
       보정 가능하다.
 
 4. n-best viterbi
-    - 모든 state에 (back pointer, prob)을 하나씩
+    - 모든 state에 path_info(back_pointer, prob)을 하나씩
       유지하는 것이 1-best viterbi인데
-    - 이를 n개로 늘리고 
-    - 각 timestep에서 (state의 수) x n 번 확률을 계산해서
-      상위 n개를 선택한다.
-      그러면 back pointer는 n개만큼 생긴다.
-    - 마지막 timestep에서 정렬하고 n개에 대해
-       backtracking을 하면 n-best path를 구성
+    - 이러한 path_info를 n개로 늘른다.
+      [(back_pointer1, path_info_index1, prob1), (back_pointer2, path_info_index2, prob2), ...] 
+    - 각각의 state에서 '(들어오는 state의 수) x n' 번 확률을 계산해서 정렬하고
+      상위 n개에 해당하는 path_info('이전 state', '해당 path_info에서의 index')를 생성한다. 
+    - 마지막 timestep(</s>)에서 정렬된 path_info n개에 대해
+      backtracking을 하면 n-best path를 구성
+      여기서 주의할 점은, 마지막에서 back_pointer를 따라서 돌아갈 때
+      path_info_index의 위치에 해당하는 path_info를 참조해야한다는 것이다. 
+      예를 들면, 이전 timestep에서는 path_info 배열의 0번째가 아니라 1번째에서 그 이전 timestep으로 연결될 수 있다.
     - sync, async lattice에 무관하게 처리 가능하다.
     - n-best viterbi beam search라는 것도 있다
        : 단순히 beam 컨셉을 적용하면 되는데
