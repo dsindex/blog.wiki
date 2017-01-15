@@ -19,7 +19,7 @@
   - 아래 내용을 참조하자.
 ```
 - n-best path 등에 대한 간략한 정리
-```
+```c++
 http://www.cs.rochester.edu/u/james/CSC248/Lec9.pdf
 
 1. viterbi와 beam search 차이점
