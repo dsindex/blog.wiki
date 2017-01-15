@@ -24,7 +24,7 @@
   - stack의 entry는 이러한 state 관련 정보를 구조체로 담고 있어야 한다. 예를 들어서,  
   typedef struct {
     int index;
-    state_t state;
+    state_t state; // state 자체의 정보, begin/end offset, term의 begin/end pointer 등등
     int     next;
     int     child;
     double  path_prob;
