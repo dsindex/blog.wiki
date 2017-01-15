@@ -22,7 +22,6 @@
     stack에 모든 가능한 state를 `push`한다. 
     push하면서 path_prob, path_node를 계산한다. 
   - stack의 entry는 이러한 state 관련 정보를 구조체로 담고 있어야 한다. 예를 들어서,  
-  ```c
   typedef struct {
     int index;
     state_t state;
@@ -31,7 +30,6 @@
     double  path_prob;
     int     path_node; // back-tracking에 사용된다 
   } stack_entry_t;
-  ``` 
   - 어떤 문제에서는 'start state ~ end state'까지 경로길이가 다르게 표현되는 경우도 있다.(async lattice)
     - 예를 들어서, 'abc' -> 'a b c'(3 states), 'ab c'(2 states), 'abc'(1 state)
     - 이런식으로 전이가 가능한 경우, 경유하는 상태의 수가 많으면 path_prob이 더 작아지는 경향이 있다. 
