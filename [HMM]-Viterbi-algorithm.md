@@ -62,7 +62,8 @@ http://www.cs.rochester.edu/u/james/CSC248/Lec9.pdf
       backtracking을 하면 n-best path를 구성.
       여기서 주의할 점은, 마지막에서 back_pointer를 따라서 돌아갈 때
       path_info_index의 위치에 해당하는 path_info를 참조해야한다는 것이다. 
-      예를 들면, 이전 timestep에서는 path_info 배열의 0번째가 아니라 1번째에서 그 이전 timestep으로 연결될 수 있다.
+      예를 들면, 이전 timestep에서는 path_info 배열의 0번째가 아니라 
+      1번째에서 그 이전 timestep으로 연결될 수 있다.
     - sync, async lattice에 무관하게 처리 가능하다.
     - n-best viterbi beam search라는 것도 있다
        : 단순히 beam 컨셉을 적용하면 되는데
