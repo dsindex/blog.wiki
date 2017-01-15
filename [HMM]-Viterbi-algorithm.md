@@ -68,6 +68,27 @@ http://www.cs.rochester.edu/u/james/CSC248/Lec9.pdf
     - n-best viterbi beam search라는 것도 있다
        : 단순히 beam 컨셉을 적용하면 되는데
          async lattice에서는 사용하기 곤란하다
+    - n-best viterbi decoding을 위한 lattice stack 자료구조는 대략 아래와 같다. 
+
+      /* path info for n-best decoding */
+      typedef struct path_info {
+	double	path_prob;	// accumulated prob
+	int	path_node[2];	// back lattice no, its corresponding index of path_infos
+      } path_info_t;
+
+     /* lattice entry */
+     typedef struct lattice {
+	int	no;
+	int	boff;	// begin offset
+	int	eoff;	// end offset
+	term_t*	bterm;	// begin term
+	term_t*	eterm;	// end term
+	int	next;		// next sibling on the stack
+	int	child;		// child on the stack
+	etype_info_t*	etype_info;	// link to etype info
+	int		ipath_infos;	// top of path_infos
+	path_info_t*	path_infos;	// for n-best path,  malloc(size=nbest+1)
+     } lattice_t;
 
 5. multipath search
     - lattice에서 러프한 방식으로 n-best path를 찾는다
