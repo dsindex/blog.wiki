@@ -3,6 +3,7 @@
     - implementation
       - [CRF++](http://taku910.github.io/crfpp/)
       - [Wapiti](https://github.com/dsindex/Wapiti)
+        - [ner2016 in Korean](https://github.com/dsindex/Wapiti/blob/master/ner2016/REAME.md)
   - Neural Networks
     - [Stanford lecutre note, Neural Networks for NER](http://nlp.stanford.edu/~socherr/pa4_ner.pdf)
   - RNN-CRF
