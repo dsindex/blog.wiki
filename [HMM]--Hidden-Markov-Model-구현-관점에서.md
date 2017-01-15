@@ -61,25 +61,6 @@ V(2,K) = P(x2 | y2=K) * max { a(i, 2) * V(1,K) } for all i=1...K
 5. 이런식으로 시간 1까지 backtracking하면 most probable state sequence가 계산된다. 
 
 위에서 언급한 path node까지 고려한 space complexity는 T*K*2가 될 것이고, time complexity는 그대로이다. V값을 계산할 때, 확률은 0~1 사이 값이므로 곱했을 때, 매우 작아질 수 있다. 따라서, 구현시에는 log값을 취해서 계산하는 트릭을 사용한다.     
-
-* coding skill
-  - viterbi algorithm을 실제로 코딩한다고 생각해보자. lattice는 어떤 자료구조로 만들어야할까? 일반적으로 state stack을 사용한다.즉, 관측가능한 output sequences를 왼쪽에서 오른쪽으로 스캔하면서 stack에 모든 가능한 state를 `push`한다. push하면서 path_prob, path_node를 계산한다. 
-  - stack의 entry는 이러한 state 관련 정보를 구조체로 담고 있어야 한다. 예를 들어서,  
-  ```c
-  typedef struct {
-    unsigned int index;
-    state_t state;
-    unsigned int next;
-    unsigned int child;
-    float transition_prob;
-    float emission_prob;
-    float path_prob;
-    unsigned int path_node; // back-tracking에 사용된다 
-  } stack_entry_t;
-  ``` 
-  - 어떤 문제에서는 'start state ~ end state'까지 경로길이가 다르게 표현되는 경우도 있다.(async lattice)
-    - 예를 들어서, 'abc' -> 'a b c'(3 states), 'ab c'(2 states), 'abc'(1 state)
-    - 이런식으로 전이가 가능한 경우, 경유하는 상태의 수가 많으면 path_prob이 더 작아지는 경향이 있다. 즉, 짧은 path를 더 선호하게 된다.
     
 * 그림출처
   1. http://www.cs.cmu.edu/~epxing/Class/10701-10s/recitation/recitation6.pdf  
