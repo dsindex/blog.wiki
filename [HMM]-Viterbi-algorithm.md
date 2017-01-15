@@ -1,7 +1,7 @@
 - [Hidden Markov Model](http://blog.daum.net/hazzling/15669927) 
 - 히든 마코브 모델에서 비터비 디코딩을 구현하는 방법에 대한 스케치. 
 ![viterbi algorithm](https://dl.dropboxusercontent.com/u/5061852/viterbi.png)
-```
+```c++
 1. 시간 t ( 1 ~ T )에서 각 상태 j ( 1 ~ N )별로  
     - delta t ( j ) 값 : 1개
     - delta 값은 최대값이므로 그러한 조건을 만족하는 이전 상태는 psi t ( j ) :  1개
