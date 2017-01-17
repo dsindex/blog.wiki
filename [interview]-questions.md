@@ -57,6 +57,7 @@
   - strcat, str reverse
   - tree에서 common ancestor
   - atoi
+  - utf-8 string에서 n-gram 생성
 
 - system implementation
   - python, c/c++, go
