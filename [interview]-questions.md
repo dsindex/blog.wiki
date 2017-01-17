@@ -28,7 +28,7 @@
     - RNN에서 label bias가 생기는 문제
   - beam search와 viterbi search 차이점
     - best first search는?
-  - support vector machine
+  - support vector machine, decision tree, random forest
   - linear/logistic/multinomial logistic regression
   - multi layer perceptron
   - sigmoid 미분, relu
@@ -50,7 +50,10 @@
   - tree에서 common ancestor
   - atoi
 
-- system
+- system implementation
+  - python, c/c++, go
+  - web server, api
+  - relational db, nosql db
   - hadoop, pig, spark
   - tensorflow
 
