@@ -1,4 +1,3 @@
-- [면접 질문 목록](https://www.careercup.com/page)
 
 - algorithm 
   - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
@@ -22,6 +21,9 @@
   - naive bayes와 hidden markov model의 차이점?
   - maximum entropy model과 conditional random field의 차이점?
     - 언제 conditional random field를 사용할까?
+  - hidden markov model을 crf로 표현한다면?
+  - beam search와 viterbi search 차이점
+    - best first search는?
   - linear/logistic/multinomial logistic regression 설명
   - multi layer perceptron
   - CNN, RNN
@@ -29,8 +31,17 @@
 - network
   - time_wait, close_wait socket 차이점을 설명
 
-- data scientist
-  - [넘버웍스 면접 질문 목록](https://docs.google.com/document/d/1zFE15QNo7XyG1zNqLkvNLvf6MiqyOpTpGTc6do8ZVHY/mobilebasic)
+- simple coding
+  - strcat, str reverse
+  - tree에서 common ancestor
+  - atoi
+
+- other question list
+  - [ace the coding interview every time](https://www.linkedin.com/pulse/20141120061048-6976444-ace-the-coding-interview-every-time)
+  - [top-10 algorithms for coding interview](http://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+  - [top-10 algorithms in interview questions](http://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/)
+  - [careercup](https://www.careercup.com/page)
+  - [numberworks](https://docs.google.com/document/d/1zFE15QNo7XyG1zNqLkvNLvf6MiqyOpTpGTc6do8ZVHY/mobilebasic)
 
 - references
   - [difference b/w probability and likelihood](https://www.quora.com/What-is-the-difference-between-probability-and-likelihood-1)
