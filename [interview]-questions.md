@@ -40,6 +40,7 @@
   - sigmoid 미분, relu
   - softmax
     - 언제 문제가 되는가?
+    - hierarchical softmax, negative sampling
   - cost function
   - cnn, rnn
   - vanishing gradient
