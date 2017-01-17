@@ -1,4 +1,6 @@
 
+- nlp
+
 - algorithm 
   - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
   - 주어진 string을 역순으로 출력하는 코드 작성
@@ -20,21 +22,38 @@
     - marginal probability, conditional probability, mutual information과 비교해보면? 
   - naive bayes와 hidden markov model의 차이점?
   - maximum entropy model과 conditional random field의 차이점?
-    - 언제 conditional random field를 사용할까?
   - hidden markov model을 crf로 표현한다면?
+  - maximum entropy markov model과 crf의 차이점?
+    - label bias 문제란?
+    - RNN에서 label bias가 생기는 문제
   - beam search와 viterbi search 차이점
     - best first search는?
-  - linear/logistic/multinomial logistic regression 설명
+  - support vector machine
+  - linear/logistic/multinomial logistic regression
   - multi layer perceptron
-  - CNN, RNN
-
-- network
-  - time_wait, close_wait socket 차이점을 설명
+  - sigmoid 미분, relu
+  - softmax
+    - 언제 문제가 되는가?
+  - cost function
+  - cnn, rnn
+  - vanishing gradient
+  - regularization, dropout
+  - lstm
+  - seq2seq model with attention
+  - language model
+  - word2vec
+    - k-nearest neighbor
+      - fast version?
 
 - simple coding
   - strcat, str reverse
   - tree에서 common ancestor
   - atoi
+
+- system
+  - hadoop, pig, spark
+  - tensorflow
+  - 
 
 - other question list
   - [ace the coding interview every time](https://www.linkedin.com/pulse/20141120061048-6976444-ace-the-coding-interview-every-time)
