@@ -51,6 +51,7 @@
   - word2vec
     - k-nearest neighbor
       - fast version?
+    - subword information을 이용하면?
 
 - simple coding
   - strcat, str reverse
