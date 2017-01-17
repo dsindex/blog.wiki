@@ -1,13 +1,21 @@
 
 - nlp
+  - morphological analyzer
+  - POS tagging
+  - chunking
+  - named entity recognition
+  - syntactic parsing
+  - semantic parsing
 
 - algorithm 
   - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
   - 주어진 string을 역순으로 출력하는 코드 작성
   - quick sort와 heap sort의 차이점 설명. in-place 알고리즘이란?
   - btree, trie, hash
+  - BM
   - KMP, aho-corasick
   - suffix tree, suffix array
+  - segment tree, range minimum query
   - viterbi algorithm 코딩
     - POS 태깅, 띄어쓰기 등등
 
@@ -15,11 +23,9 @@
   - 중심극한정리(central limit theorem)?
   - why sample mean is unbiased estimator? 어째서 sample mean이 global mean의 unbiased estimator인가?
   - bayesian 정리
-    - prior, evidence, likelihood, posterior
-    - frequentist와 bayesian이 확률을 대하는 관점의 차이?
+    - prior, evidence, likelihood, posterior, maximum likelihood, maximum a posteriori
     - likelihood와 probability의 차이점?
-  - association rule의 support, confidence, lift? 
-    - marginal probability, conditional probability, mutual information과 비교해보면? 
+  - entropy, relative entropy, mutual information
   - naive bayes와 hidden markov model의 차이점?
   - maximum entropy model과 conditional random field의 차이점?
   - hidden markov model을 crf로 표현한다면?
