@@ -14,4 +14,4 @@
     2) m과 m'의 차이가 작은 경우 : 가정했던 m이 그럴듯하다. null hypothesis를 accept한다.
   - 이를 계량적으로 표현하면 `m'이 m보다 어느 정도 큰가`로 바꿀 수 있는데, 이것이 p-value이다. 
 ```
-![p-value](https://en.wikipedia.org/wiki/P-value#/media/File:P-value_in_statistical_significance_testing.svg)
+![p-value](https://dl.dropboxusercontent.com/u/5061852/p-value.png)
