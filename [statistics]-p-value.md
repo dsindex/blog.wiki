@@ -1,6 +1,8 @@
 - [p-value란 무엇인가?](http://adnoctum.tistory.com/332)
+
 - [p-value](https://en.wikipedia.org/wiki/P-value)
 ![p-value](https://dl.dropboxusercontent.com/u/5061852/p-value.png)
+
 - summary
 ```
 - real statistic(예를 들면, 평균 m)은 모르는 값(unknown)이므로 이 값이 어떨 것이다 라고 가정(hypothesis)할 수 있다.
