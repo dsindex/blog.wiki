@@ -1,5 +1,6 @@
 - [p-value란 무엇인가?](http://adnoctum.tistory.com/332)
 - [p-value](https://en.wikipedia.org/wiki/P-value)
+![p-value](https://dl.dropboxusercontent.com/u/5061852/p-value.png)
 - summary
 ```
 - real statistic(예를 들면, 평균 m)은 모르는 값(unknown)이므로 이 값이 어떨 것이다 라고 가정(hypothesis)할 수 있다.
@@ -12,6 +13,7 @@
   - 우선 이렇게 생각해 볼 수 있다. 
     1) m과 m'의 차이가 큰 경우   : 가정했던 m이 잘못되었을 것이다. 이를 null hypothesis를 reject한다. 
     2) m과 m'의 차이가 작은 경우 : 가정했던 m이 그럴듯하다. null hypothesis를 accept한다.
-  - 이를 계량적으로 표현하면 `m'이 m보다 어느 정도 큰가`로 바꿀 수 있는데, 이것이 p-value이다. 
+  - 이를 계량적으로 표현하면 `m'이 m보다 어느 정도 큰가`로 바꿀 수 있는데, 이것이 p-value이다.
+    우리가 가정했던 m이 정규분포를 따른다면, 위 그림과 같은 정규분포를 그려볼 수 있는 데, 
+    여기서 관측된 m'보다 더 큰 영역이 바로 `m'이 m보다 큰 확률`이 될 것이다.   
 ```
-![p-value](https://dl.dropboxusercontent.com/u/5061852/p-value.png)
