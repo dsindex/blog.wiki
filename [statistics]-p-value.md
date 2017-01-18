@@ -1,6 +1,7 @@
 - [p-value란 무엇인가?](http://adnoctum.tistory.com/332)
 
 - [p-value](https://en.wikipedia.org/wiki/P-value)
+
 ![p-value](https://dl.dropboxusercontent.com/u/5061852/p-value.png)
 
 - summary
