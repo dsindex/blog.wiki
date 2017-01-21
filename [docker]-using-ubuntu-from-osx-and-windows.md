@@ -2,6 +2,7 @@
 ### OS X
 
   - http://blog.saltfactory.net/docker/running-docker-on-mac-using-with-docker-machine.html
+
   ```
   $ docker-machine create --driver virtualbox dev
   $ docker-machine ls
@@ -10,6 +11,7 @@
   $ docker-machine ls
   $ docker images
   ```
+
   - run ubutu 14.0.4 with data volume(shared directory with host)
   ```
   * ubuntu image가 없으면 다운받아서 실행한다.
