@@ -73,5 +73,9 @@ $ docker-machine scp test.md dev:~/test.md
 
 - 앞서 OS X에서 사용했던 방법과 [이 링크](http://solarisailab.com/archives/384)를 참조해서 진행하면 된다.
   - 만약 OS X에 설치된 parallels에 windows를 설치한 상태에서, windows 가상화 가능 여부를 체크하면 지원하지 않는다는 메시지를 볼 수 도 있음. 이 때는 'QuickStart Terminal'에서 실패한다.
-  - 좀 더 자세한 설치 과정은 [이 글](http://blog.ggaman.com/997)을 참조하자.
+  - [이 글](http://statkclee.github.io/r-docker/00-install.html)에 나온 것 처럼
+  ```
+  시작 -> 작업관리자 -> 성능 탭에서 '가상화'가 활성화 됐는지 확인해봐야함
+  ```
+  - [이 글](http://blog.ggaman.com/997)도 비슷하게 설치과정에 대해 설명하고 있는데, 비교해보면 좋다.
 
