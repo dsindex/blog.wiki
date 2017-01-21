@@ -74,3 +74,5 @@ $ docker-machine scp test.md dev:~/test.md
 - [윈도우(Windows) 환경에서 Docker를 이용해서 Tensorflow 설치하기](http://solarisailab.com/archives/384)
 
 - 앞서 OS X에서 사용했던 방법과 위 링크를 참조해서 진행하면 된다.
+  - 만약 OS X에 설치된 parallels에 windows를 설치한 상태에서, windows 가상화 가능 여부를 체크하면 지원하지 않는다는 메시지를 볼 수 도 있음.
+  - 좀 더 자세한 설치 과정은 [이 글](http://blog.ggaman.com/997)을 참조하자.
