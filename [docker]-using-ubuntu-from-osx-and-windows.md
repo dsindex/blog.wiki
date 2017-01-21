@@ -14,7 +14,7 @@ $ docker images
 
 - run ubutu 14.0.4 with data volume(shared directory with host)
 ```
-* ubuntu image가 없으면 다운받아서 실행한다.
+* ubuntu image가 없으면 (자동으로)다운받아서 실행한다.
 * host와 데이터 공유를 위해서 data volumne path 설정(':' 왼쪽은 host쪽 경로, 오른쪽은 ubuntu에서 경로)
 $ docker run -it -v /host/directory/:/data ubuntu:trusty /bin/bash
 
