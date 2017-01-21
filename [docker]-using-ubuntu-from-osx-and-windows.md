@@ -61,7 +61,7 @@
   * 사실 이렇게 안해도, `/Users/your_home_directory/` 경로 밑에 파일을 만들고 
     `/home/docker` 디렉토리에 파일을 복사하면 된다.
   ```
+  - [port forwarding 관련 참조](https://github.com/dsindex/blog/wiki/%5Bspark%5D-installation-and-test-on-Ubuntu,-docker,-OS-X)
 
 - windows
 
-- [port forwarding 관련 참조](https://github.com/dsindex/blog/wiki/%5Bspark%5D-installation-and-test-on-Ubuntu,-docker,-OS-X)
