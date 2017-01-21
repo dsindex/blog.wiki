@@ -1,5 +1,6 @@
 
-- os x
+### OS X
+
   - http://blog.saltfactory.net/docker/running-docker-on-mac-using-with-docker-machine.html
   ```
   $ docker-machine create --driver virtualbox dev
@@ -63,5 +64,5 @@
   ```
   - [port forwarding 관련 참조](https://github.com/dsindex/blog/wiki/%5Bspark%5D-installation-and-test-on-Ubuntu,-docker,-OS-X)
 
-- windows
+### Windows
 
