@@ -47,7 +47,7 @@ docker@dev:~$ docker commit c7fb979cb4c4 ubuntu:trusty
 
 * 원래 터미널에서 exit한 다음 다시 들어가보자.
 $ exit
-$ docker run -it -v /Users/donghwon/Desktop:/data ubuntu:trusty /bin/bash
+$ docker run -it -v /host/directory:/data ubuntu:trusty /bin/bash
 * 생성했던 파일이 있는 지 확인한다.
 root@253d7bd30886:/# cd ~/; ls -al
   ...
