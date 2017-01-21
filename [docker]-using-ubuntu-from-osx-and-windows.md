@@ -14,9 +14,12 @@
   * ubuntu image가 없으면 다운받아서 실행한다.
   * host와 데이터 공유를 위해서 data volumne path 설정(':' 왼쪽은 host쪽 경로, 오른쪽은 ubuntu에서 경로)
   $ docker run -it -v /host/directory/:/data ubuntu:trusty /bin/bash
+
   root@d941cf478cb5:/# ls
   bin  boot  data  dev  etc  home  lib  lib64  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  var
+
   root@d941cf478cb5:/# cd data
+
   * ls 하면 현재 host의 해당 경로에 있는 파일들이 보여야함  
   root@d941cf478cb5:/# ls
   ```
@@ -25,16 +28,19 @@
   * 한글이 깨져서 보이므로 몇가지 설정이 필요하다.
   $ export LANG=ko_KR.UTF-8
   * export 정보는 `~/.bashrc`에 추가한다.
-  $ cd ~/
+
   * .vimrc 파일도 간단하게 편집한다.
+  $ cd ~/
   $ vi .vimrc
     set enc=utf8
     set fenc=utf8
+
   * .bashrc, .vimrc 파일이 변경/추가되었으므로, 변경된 docker image를 commit해줘야한다.
   * 다른 터미널 창을 열어서 
   $ docker-machine ssh dev
   docker@dev:~$ docker ps
   docker@dev:~$ docker commit c7fb979cb4c4 ubuntu:trusty
+
   * 원래 터미널에서 exit한 다음 다시 들어가보자.
   $ exit
   $ docker run -it -v /Users/donghwon/Desktop:/data ubuntu:trusty /bin/bash
