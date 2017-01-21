@@ -20,6 +20,31 @@
   * ls 하면 현재 host의 해당 경로에 있는 파일들이 보여야함  
   root@d941cf478cb5:/# ls
   ```
+  - configuation
+  ```
+  * 한글이 깨져서 보이므로 몇가지 설정이 필요하다.
+  $ export LANG=ko_KR.UTF-8
+  * export 정보는 `~/.bashrc`에 추가한다.
+  $ cd ~/
+  * .vimrc 파일도 간단하게 편집한다.
+  $ vi .vimrc
+    set enc=utf8
+    set fenc=utf8
+  * .bashrc, .vimrc 파일이 변경/추가되었으므로, 변경된 docker image를 commit해줘야한다.
+  * 다른 터미널 창을 열어서 
+  $ docker-machine ssh dev
+  docker@dev:~$ docker ps
+  docker@dev:~$ docker commit c7fb979cb4c4 ubuntu:trusty
+  * 원래 터미널에서 exit한 다음 다시 들어가보자.
+  $ exit
+  $ docker run -it -v /Users/donghwon/Desktop:/data ubuntu:trusty /bin/bash
+  * 생성했던 파일이 있는 지 확인한다.
+  root@253d7bd30886:/# cd ~/; ls -al
+    ...
+    -rw-r--r--  1 root root 3131 Jan 21 05:22 .bashrc
+    -rw-r--r--  1 root root  140 Feb 20  2014 .profile
+    -rw-r--r--  1 root root   27 Jan 21 05:23 .vimrc
+  ```
   - etc
   ```
   * 다른 터미널 창을 열어서, docker machine 'dev'에 접속하기
