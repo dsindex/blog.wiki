@@ -77,3 +77,5 @@
   Training mini-batch number 78000
   ...
   ```
+
+- [back propagation for CNN(same notation)](https://metamath1.github.io/cnn/index.html)
