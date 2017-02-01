@@ -5,7 +5,23 @@
   - [Hbase](http://hbase.apache.org/)
 - document
   - [MongoDB](https://www.mongodb.org/)
-    - [mongodb 설치 및 간단 설정](http://hellogk.tistory.com/127)
+  ```
+  $ curl -OL https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-amazon-3.4.1.tgz
+  $ tar -zxvf mongodb-linux-x86_64-amazon-3.4.1.tgz
+  $ mv mongodb-linux-x86_64-amazon-3.4.1 mongodb
+  $ cd mongodb; mkdir data; mkdir log; mkdir config; cd ..
+  $ vi mongodb/config/mongo.conf
+    dbpath=/pathto/develop/mongodb/data
+    logpath=/pathto/develop/mongodb/log/mongodb.log
+    logappend=true
+    port=5050
+    verbose=true
+    fork=true
+    rest=true
+    httpinterface=true
+  $ cd bin
+  $ ./mongod --config /pathto/develop/mongodb/config/mongodb.conf
+  ```
   - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
     - [요약 1](http://bcho.tistory.com/867)
