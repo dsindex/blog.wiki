@@ -5,6 +5,7 @@
   - [Hbase](http://hbase.apache.org/)
 - document
   - [MongoDB](https://www.mongodb.org/)
+    - [mongodb 설치 및 간단 설정](http://hellogk.tistory.com/127)
   - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
     - [요약 1](http://bcho.tistory.com/867)
