@@ -46,3 +46,35 @@ def main():
 
 log의 경우는 [mongodb를 사용하는 방법](http://joet3ch.com/blog/2011/09/08/alternative-tornado-logging/)을 참고해서,
 mongodb로 바로 저장하는 방법을 사용하자.
+
+```python
+log = logging.getLogger('tornado.application')
+
+def setupMongoLogger() :
+    log.addHandler(MongoHandler.to(db='mongolog', collection='log', host='host:port'))
+    return log
+
+class Application(tornado.web.Application):
+    def __init__(self):
+        ...
+        self.log = setupMongoLogger()
+
+    # overrided
+    def log_request(self, handler):
+        if handler.get_status() :
+            log_method = log.info
+        elif handler.get_status() :
+            log_method = log.warn
+        else:
+            log_method = log.error
+        request_time = 1000.0 * handler.request.request_time()
+        log_message = '%d %s %.2fms' % (handler.get_status(), handler._request_summary(), request_time)
+        log_method(log_message)
+
+class QHandler(BaseHandler):
+    def get(self) :
+        ...
+        self.log.info(ret)
+        self.write(ret)
+        self.finish()
+```
