@@ -32,6 +32,7 @@
   > use mongolog
   > db.createCollection('log', {capped:true, size:100000})
   * use mongodb-log ( https://github.com/puentesarrin/mongodb-log )
+  * replace tornado log to mongodb-log ( http://joet3ch.com/blog/2011/09/08/alternative-tornado-logging/ )
   ```
   - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
