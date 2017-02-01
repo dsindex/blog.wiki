@@ -22,6 +22,12 @@
   $ cd bin
   $ ./mongod --config /pathto/develop/mongodb/config/mongodb.conf
   $ ./mongo localhost:5050
+  > db
+  > use test
+  > db.createCollection('person')
+  > db.person.insert({'name':'송중기', 'gender':'male'})
+  > db.person.insert({'name':'송혜교', 'gender':'female'})
+  > db.person.find()
   ```
   - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
