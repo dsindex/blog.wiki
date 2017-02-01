@@ -43,3 +43,6 @@ def main():
     tornado.ioloop.IOLoop.instance().start()
     ....
 ```
+
+log의 경우는 [mongodb를 사용하는 방법](http://joet3ch.com/blog/2011/09/08/alternative-tornado-logging/)을 참고해서,
+mongodb로 바로 저장하는 방법을 사용하자.
