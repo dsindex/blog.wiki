@@ -29,6 +29,8 @@
   > db.person.insert({'name':'송혜교', 'gender':'female'})
   > db.person.find()
   > db.person.find({name:'송중기'})
+  > use mongolog
+  > db.createCollection('log')
   ```
   - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
