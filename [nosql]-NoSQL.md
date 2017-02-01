@@ -21,6 +21,7 @@
     httpinterface=true
   $ cd bin
   $ ./mongod --config /pathto/develop/mongodb/config/mongodb.conf
+  $ ./mongo localhost:5050
   ```
   - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
