@@ -31,6 +31,7 @@
   > db.person.find({name:'송중기'})
   > use mongolog
   > db.createCollection('log', {capped:true, size:100000})
+  * use mongodb-log ( https://github.com/puentesarrin/mongodb-log )
   ```
   - [CouchBase(CouchDB+Memcached)](http://www.couchbase.com/)
   - [CouchDB](http://couchdb.apache.org/)
