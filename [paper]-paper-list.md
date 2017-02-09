@@ -7,6 +7,9 @@
 - [Bag of Tricks for Efficient Text Classification](https://arxiv.org/pdf/1607.01759v2.pdf)
 - [Contextual LSTM (CLSTM) models for Large scale NLP tasks](https://arxiv.org/pdf/1602.06291.pdf)
 - [A Neural Knowledge Language Model](https://arxiv.org/pdf/1608.00318.pdf)
+- [Knowledge Graph Embedding by Translating on Hyperplanes](http://www.aaai.org/ocs/index.php/AAAI/AAAI14/paper/viewFile/8531/8546)
+  - [Learning Structured Embeddings of Knowledge Bases](https://ronan.collobert.com/pub/matos/2011_knowbases_aaai.pdf)
+  - [Signature Verification using a "Siamese" Time Delay Neural Network](https://papers.nips.cc/paper/769-signature-verification-using-a-siamese-time-delay-neural-network.pdf)
 
 ### dependency parsing
 
