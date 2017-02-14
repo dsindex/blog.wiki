@@ -30,9 +30,17 @@
 
 ### question answering and understanding
 
+- [Using Recurrent Neural Networks for Slot Filling in Spoken Language Understanding](http://www.iro.umontreal.ca/~lisa/pointeurs/taslp_RNNSLU_final_doubleColumn.pdf)
+- [Multi-Domain Joint Semantic Frame Parsing using Bi-directional RNN-LSTM](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/06/IS16_MultiJoint.pdf)
+- [Xser@QALD-4: Answering Natural Language Questions via Phrasal Semantic Parsing](http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-XuEt2014.pdf)
 - [Neural Generative Question Answering](https://arxiv.org/abs/1512.01337)
 - [SQuAD: 100,000+ Questions for Machine Comprehension of Text](https://arxiv.org/pdf/1606.05250v1.pdf)
 - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](http://jmlr.org/proceedings/papers/v48/kumar16.pdf)
+- traditional
+  - [THE EPHYRA QA SYSTEM AT TREC 2006](http://www.cs.cmu.edu/~nico/pubs/trec2006_schlaefer.pdf)
+  - [SENTENCE SIMPLIFICATION FOR SPOKEN LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2011/05/icassp11-1.pdf)
+  - [Transformation-based Learning for Semantic parsing](http://mi.eng.cam.ac.uk/~brmt2/papers/jgkm09.pdf)
+  - [Building a Semantic Parser Overnight](http://nlp.stanford.edu/pubs/wang-berant-liang-acl2015.pdf)
 
 ### natural language generation
 
