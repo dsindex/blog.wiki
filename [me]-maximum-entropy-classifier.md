@@ -1,0 +1,2 @@
+- [maxent toolkit](http://homepages.inf.ed.ac.uk/lzhang10/maxent_toolkit.html)
+- [simple maxent](http://www.logos.ic.i.u-tokyo.ac.jp/~tsuruoka/maxent/)
