@@ -53,6 +53,7 @@
 ### document classification and analysis
 
 - [What is Relevant in a Text Document?](https://arxiv.org/pdf/1612.07843v1.pdf)
+  - [Visualizing and Understanding Convolutional Networks](https://arxiv.org/pdf/1311.2901.pdf)
 
 ### neural turing machine
 
