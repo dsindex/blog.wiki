@@ -59,3 +59,8 @@
 
 - [Neural Turing Machines](https://arxiv.org/pdf/1410.5401v1.pdf)
 - [Hybrid computing using a neural network with dynamic external memory](https://www.dropbox.com/s/0a40xi702grx3dq/2016-graves.pdf)
+
+### gan(generative adversarial network)
+
+- [Wasserstein GAN](https://arxiv.org/abs/1701.07875)
+  - [Read-through: Wasserstein GAN](http://www.alexirpan.com/2017/02/22/wasserstein-gan.html)
