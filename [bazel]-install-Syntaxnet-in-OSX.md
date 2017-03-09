@@ -1,0 +1,27 @@
+- how to install
+```
+#1) bazel 0.4.3 
+$ curl -OL https://github.com/bazelbuild/bazel/releases/download/0.4.3/bazel-0.4.3-installer-darwin-x86_64.sh
+$ chmod +x bazel-0.4.3-installer-darwin-x86_64.sh
+$ ./bazel-0.4.3-installer-darwin-x86_64.sh --user
+$ vi .bash_profile
+  source ${HOME}/.bazelrc
+  export PATH=${PATH}:${HOME}/bin
+
+#2) swig
+$ brew install swig
+
+# 3) protobuf, mock, asciitree, numpy
+$ sudo easy_install pip
+$ pip install -U protobuf==3.0.0b2 --user
+$ pip install mock --user
+$ pip install asciitree --user
+$ pip install numpy --user
+
+# 4) clone and compile
+$ git clone --recursive https://github.com/tensorflow/models.git
+$ cd models/syntaxnet/tensorflow
+$ ./configure
+$ cd ..
+$ bazel test --linkopt=-headerpad_max_install_names syntaxnet/... util/utf8/...
+```
