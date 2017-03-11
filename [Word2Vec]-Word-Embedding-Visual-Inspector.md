@@ -12,4 +12,4 @@ drink^juice|apple,eat^apple|orange,drink^juice|rice,drink^milk|juice,drink^rice|
 king|kindom,queen|kindom,king|palace,queen|palace,king|royal,queen|royal,king|George,queen|Mary,man|rice,woman|rice,man|farmer,woman|farmer,man|house,woman|house,man|George,woman|Mary
 왕|왕국,여왕|왕국,왕|왕궁,여왕|왕궁,왕|왕가,여왕|왕가,왕|조지,여왕|메리,남자|쌀,여자|쌀,남자|농부,여자|농부,남자|집,여자|집,남자|조지,여자|메리
 ```
-![word2vec visualizer](https://dl.dropboxusercontent.com/u/5061852/wor2vec_visualizer.png)
+![word2vec visualizer](https://raw.githubusercontent.com/dsindex/blog/master/images/wor2vec_visualizer.png)
