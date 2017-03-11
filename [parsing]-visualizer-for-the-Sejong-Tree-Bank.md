@@ -7,4 +7,5 @@
     (VP (VP 달라지/VV + 고/EC)
         (VP 있/VX + 다/EF + ./SF)))
 ```
+![sample view](https://github.com/dsindex/blog/tree/master/images/pstree.png)
 ![sampe view](https://dl.dropboxusercontent.com/u/5061852/pstree.png)
