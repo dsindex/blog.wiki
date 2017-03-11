@@ -8,4 +8,3 @@
         (VP 있/VX + 다/EF + ./SF)))
 ```
 ![sample view](https://raw.githubusercontent.com/dsindex/blog/master/images/pstree.png)
-![samlpe view](https://dl.dropboxusercontent.com/u/5061852/pstree.png)
