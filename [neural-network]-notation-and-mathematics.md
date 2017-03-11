@@ -54,12 +54,12 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 
 ### mathematics
 - BP1
-![nn_1](https://dl.dropboxusercontent.com/u/5061852/nn_1.jpeg)
-![nn_2](https://dl.dropboxusercontent.com/u/5061852/nn_2.jpeg)
+![nn_1](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_1.jpeg)
+![nn_2](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_2.jpeg)
 - BP2
-![nn_3](https://dl.dropboxusercontent.com/u/5061852/nn_3.jpeg)
+![nn_3](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_3.jpeg)
 - BP3, BP4
-![nn_4](https://dl.dropboxusercontent.com/u/5061852/nn_4.jpeg)
+![nn_4](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_4.jpeg)
 - [derivative of softmax function](http://peterroelants.github.io/posts/neural_network_implementation_intermezzo02/)
   - combined form : http://stats.stackexchange.com/a/92309
-![nn_5](https://dl.dropboxusercontent.com/u/5061852/nn_5.jpeg)
+![nn_5](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_5.jpeg)
