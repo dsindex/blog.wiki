@@ -71,47 +71,47 @@
 - briefs
   - `The Neural Turing Machine learns like a conventional neural network using the inputs it receives from the external world but it also learns how to store this information and when to retrieve it`
 
-  ![ntm](https://dl.dropboxusercontent.com/u/5061852/ntm.png)
-  ![ntm-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-addressing.png)
+  ![ntm](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm.png)
+  ![ntm-addressing](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-addressing.png)
 
 - controller network : LSTM (or FNN)
 
-![ntm-lstm](https://dl.dropboxusercontent.com/u/5061852/ntm-lstm.png)
+![ntm-lstm](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-lstm.png)
 
 - controller outputs : key vector, key strength, interpolation gate, shift weighting, sharpening weight
 
-![ntm-interface-vector](https://dl.dropboxusercontent.com/u/5061852/ntm-interface-vector.png)
+![ntm-interface-vector](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-interface-vector.png)
 
 - addressing mechanism
   - content addressing
 
-  ![ntm-content-addressing](https://dl.dropboxusercontent.com/u/5061852/ntm-content-addressing.png)
+  ![ntm-content-addressing](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-content-addressing.png)
 
   - interpolation
 
-  ![ntm-interpolation](https://dl.dropboxusercontent.com/u/5061852/ntm-interpolation.png)
+  ![ntm-interpolation](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-interpolation.png)
 
   - convolutional shift
 
-  ![ntm-shift](https://dl.dropboxusercontent.com/u/5061852/ntm-shift.png)
+  ![ntm-shift](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-shift.png)
 
   - sharpening
 
-  ![ntm-sharpen](https://dl.dropboxusercontent.com/u/5061852/ntm-sharpen.png)
+  ![ntm-sharpen](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-sharpen.png)
 
 - training and test simulation
   - [training video](https://thumbs.gfycat.com/WelllitInferiorAndeancondor-mobile.mp4)
-  ![ntm-train](https://dl.dropboxusercontent.com/u/5061852/ntm-train.png)
+  ![ntm-train](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-train.png)
   
   - [test video](https://thumbs.gfycat.com/CarefulSecondaryHorsemouse-mobile.mp4)
-  ![ntm-test](https://dl.dropboxusercontent.com/u/5061852/ntm-test.png)
+  ![ntm-test](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-test.png)
 
   - eventually, NTM has been learned the pseudocode
-  ![ntm-pseudocode](https://dl.dropboxusercontent.com/u/5061852/ntm-pseudocode.png)
+  ![ntm-pseudocode](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-pseudocode.png)
 
 ## DNC
 
-![DNC](https://dl.dropboxusercontent.com/u/5061852/DNC.png)
+![DNC](https://raw.githubusercontent.com/dsindex/blog/master/images/DNC.png)
 
 ### briefs
 - controller network(differentiable CPU)
@@ -174,14 +174,14 @@
   - interface vector에서 'R read keys', 'R read strengths', 'R read modes'를 읽는다.
   - 개별 'read key, read strength'를 가지고 `content-based addressing`
 
-  ![content-based-addressing](https://dl.dropboxusercontent.com/u/5061852/content-based-addressing.png)
+  ![content-based-addressing](https://raw.githubusercontent.com/dsindex/blog/master/images/content-based-addressing.png)
 
   - 일단, 'read key'와 각각의 memory location content에 대한 cosine similarity를 계산하고 이것에 read strength를 곱한다.
   - 이걸 vector로 만들면 size N의 read weight vector가 만들어진다.
   - R개에 대해서 모두 수행하면, R개의 read weight vector가 만들어진다.
   - 이제 R개의 read weight vector(size N)를 가지고 R개의 read vector(size W)를 얻는다.
   
-  ![read-vector](https://dl.dropboxusercontent.com/u/5061852/read-vector.png)
+  ![read-vector](https://raw.githubusercontent.com/dsindex/blog/master/images/read-vector.png)
 
   - 결국, N개의 memory location content와 read weight vector의 matrix multiplication을 해서 size W인 read vector를 얻는 셈이다.
   - 이렇게 얻는 R개의 read vector는 다시 controller network으로 들어가게 된다.
@@ -191,25 +191,25 @@
   - 'write key, write strength'를 가지고 content-based addressing을 수행해서 1개의 write weight vector를 얻는다.
   - 이제 'write weight vector', 'write vector', 'erase vector'를 가지고 memory content update를 수행(write)
 
-  ![write-operation](https://dl.dropboxusercontent.com/u/5061852/write-operation.png)
+  ![write-operation](https://raw.githubusercontent.com/dsindex/blog/master/images/write-operation.png)
 
 - dynamic memory allocation
   - interface vector에서 'R free gates'를 읽는다.(per read head)
   - 실수인 free gate 값은 가장 최근에 읽은 location을 free할지 말지 결정한다.
   - 'R free gates', 'R read weight vector'를 가지고 'retention vector'를 만든다.
   
-  ![retention-vector](https://dl.dropboxusercontent.com/u/5061852/retention-vector.png)
+  ![retention-vector](https://raw.githubusercontent.com/dsindex/blog/master/images/retention-vector.png)
   
   - retention vecotr의 특정 위치에 있는 값이 1에 가까울수록 해당 location은 유지된다. 1에 가깝다는 것은 free gate 값과 read weight 값의 곱이 0에 가깝다는 말이다. 즉, free gate 값이 0에 가깝거나 거의 읽히지 않아서 read weight가 0에 가까운 경우다.
   - 'write weight vector', 'retention vector', 이전 시간의 'usage vector'를 가지고 usage vector를 업데이트한다.
 
-  ![usage-vector](https://dl.dropboxusercontent.com/u/5061852/usage-vector.png)  
+  ![usage-vector](https://raw.githubusercontent.com/dsindex/blog/master/images/usage-vector.png)  
 
   - 'free list'는 usage vector의 index를 값의 오름차순으로 정렬한 리스트이다. 따라서, free list의 첫번째 원소는 가장 usage가 낮은 location이다. 즉, `least used location`. 
 
   - 'usage vector', 'free list'를 가지고 `allocation weight vector`를 계산한다. 이 vecotr가 바로 새롭게 데이터를 쓸 위치를 결정해준다고 할 수 있다.
 
-  ![allocation-weighting](https://dl.dropboxusercontent.com/u/5061852/allocation-weighting.png)
+  ![allocation-weighting](https://raw.githubusercontent.com/dsindex/blog/master/images/allocation-weighting.png)
 
   - usage 값이 1에 가까울수록 allocation weight가 0에 가까워진다. 만약, 모든 usage 값이 1이면 allocation weight vector 값은 0이어서 더이상 write를 할 수 없다. 이런 경우는 'least used location'을 free해야한다는 의미. 
   - read, write operation에서도 눈치챘겠지만 normal computer에서 memory를 할당하는 것처럼 특정 memory block을 리턴하는 의미가 아니다. 일종의 soft allocation이라고 해야할까? allocation weight vector를 통해서 memory에 데이터를 쓸 위치를 확률적으로 할당한다고 봐야한다.  
@@ -218,7 +218,7 @@
   - 앞서 'write'에 대해서 설명할 때, 'write weight vector'를 언급했었다. 하지만 사실 이것은 'write content weight vector'이고, 여기에 약간의 연산을 더 해야 실제 'write weight vector'가 얻어진다. 
   - write content weight vector와 allocation weight vector, write gate를 사용해서 interpolation하면 'write weight vector' 
 
-  ![write-weight-vector](https://dl.dropboxusercontent.com/u/5061852/write-weight-vector.png)
+  ![write-weight-vector](https://raw.githubusercontent.com/dsindex/blog/master/images/write-weight-vector.png)
 
 - temporal memory linkage
 
@@ -227,7 +227,7 @@
 
 #### traversal the London underground
 
-![traversal-london](https://dl.dropboxusercontent.com/u/5061852/traversal_london.png)
+![traversal-london](https://raw.githubusercontent.com/dsindex/blog/master/images/traversal_london.png)
 
 ### Etc
 - `The information is stored in a memory matrix, and is operated on by read and write functions. The interaction between the read and write functions with the memory gives the DNC an associative memory. Data going into the neural network is read and the information can be stored by writing it to a location in the memory matrix. How the DNC reads and writes memory to get right output. All the information written to the memory matrix is assigned a weighting to see how related it is to other strands of information stored in other locations, which gives a handy way for the machine to remember the order in which the information was stored. This associative nature allows the neural network to find the right information to read so it can produce the answer or output information. Since the DNC also remembers where it has stored information, it can write new information to locations that are free or rewrite over memory that is no longer required. The system can then retain the information it has learned, and doesn’t need to be retrained if developers want to add more space to the memory matrix.`
