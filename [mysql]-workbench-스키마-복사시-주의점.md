@@ -11,7 +11,7 @@ a.mwb 파일을 복사해서 비슷한 모양의 schema 'b'를 만들려고 할 
 
 이 때, 아래와 같은 창이 뜨게된다.   
 
-![WorkBench](https://dl.dropboxusercontent.com/u/5061852/workbench_fatal.png)
+![WorkBench](https://raw.githubusercontent.com/dsindex/blog/master/images/workbench_fatal.png)
 
 workbench가 유저 편의를 위해서   
 '복사해서 만들었으니 기존에 만들었던 스키마로 알아서 동기화시켜줄께, 다만 기존 데이터는 삭제될거야'  
