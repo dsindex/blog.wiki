@@ -2,7 +2,7 @@
 
 - [p-value](https://en.wikipedia.org/wiki/P-value)
 
-![p-value](https://dl.dropboxusercontent.com/u/5061852/p-value.png)
+![p-value](https://raw.githubusercontent.com/dsindex/blog/master/images/p-value.png)
 
 - summary
 ```
