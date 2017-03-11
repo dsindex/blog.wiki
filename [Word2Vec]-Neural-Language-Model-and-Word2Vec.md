@@ -4,11 +4,11 @@ Vector Space](http://arxiv.org/pdf/1301.3781.pdf)
   - [Distributed Representations of Words and Phrases
 and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
   - [word2vec Parameter Learning Explained](http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf)
-  ![word2vec_1](https://dl.dropboxusercontent.com/u/5061852/word2vec_1.jpeg)
-  ![word2vec_2](https://dl.dropboxusercontent.com/u/5061852/word2vec_2.jpeg)
-  ![word2vec_3](https://dl.dropboxusercontent.com/u/5061852/word2vec_3.jpeg)
-  ![word2vec_4](https://dl.dropboxusercontent.com/u/5061852/word2vec_4.jpeg)
-  ![word2vec_5](https://dl.dropboxusercontent.com/u/5061852/word2vec_5.jpeg)
+  ![word2vec_1](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_1.jpeg)
+  ![word2vec_2](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_2.jpeg)
+  ![word2vec_3](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_3.jpeg)
+  ![word2vec_4](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_4.jpeg)
+  ![word2vec_5](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_5.jpeg)
   - derivatives
   ```
   # softmax, loglikelihood에서 주로 사용되는 수식
