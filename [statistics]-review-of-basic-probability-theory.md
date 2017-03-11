@@ -25,7 +25,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - 다른 말 : 분할
   - A(i)<sub>i=1,2,...,N</sub>가 sample space에서의 event라고 하자., A(i) != A(j)이고 'sum{P(A(i))}<sub>i=1,2,...,N</sub> = 1'을 만족할 경우, A(i)<sub>i=1,2,...,N</sub>를 sample space의 partition이라고 한다. 
   - partition은 여러 응용에서 사용되는 개념인데, 대표적인 것은 아래와 같다. 
-    ![partition](https://dl.dropboxusercontent.com/u/5061852/partition.png)   
+    ![partition](https://raw.githubusercontent.com/dsindex/blog/master/images/partition.png)   
 
 * random variable
   - 다른 말 : stochastic variable, 확률변수 -> support, probability function의 x축
@@ -45,7 +45,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
   - 다른 말 : cumulative distribution function(`cdf`)
   - random variable X가 어떤 x보다 작거나 같은 경우, [-infinite,x], 이것의 확률값
   - 보통 F(x)라고 표현한다. 
-    ![distribution_function](https://dl.dropboxusercontent.com/u/5061852/distribution_function.png)
+    ![distribution_function](https://raw.githubusercontent.com/dsindex/blog/master/images/distribution_function.png)
 
 * probability function(of a random variable)
   - 다른 말 : frequency function, f(x), probability distribution function, probability distribution
@@ -56,13 +56,13 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
 
 * expectation(of a random variable)
   - 다른 말 : 기대값, statistical mean of random variable(stochastic variable), mean  
-    ![expectation](https://dl.dropboxusercontent.com/u/5061852/expectation.png)
+    ![expectation](https://raw.githubusercontent.com/dsindex/blog/master/images/expectation.png)
   - X ~ f(X)에서 E(X)는 결국 random variable X의 확률적 무게중심이라고 볼수도 있다. 어쨌든 x축에 존재
 
 * variance
   - 다른 말 : 분산
   - mean과 차이의 제곱에 대한 expectation으로 정의한다. 
-    ![variance](https://dl.dropboxusercontent.com/u/5061852/variance.png)
+    ![variance](https://raw.githubusercontent.com/dsindex/blog/master/images/variance.png)
   - variance는 standard deviation(표준편차)의 제곱이다. 
 
 * [Bernoulli distribution](http://en.wikipedia.org/wiki/Bernoulli_distribution)
