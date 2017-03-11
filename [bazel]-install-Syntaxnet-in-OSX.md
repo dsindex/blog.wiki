@@ -22,6 +22,7 @@ $ pip install numpy --user
 $ git clone --recursive https://github.com/tensorflow/models.git
 $ cd models/syntaxnet/tensorflow
 $ ./configure
+* you should set python library path to your local(ex, /Users/donghwon/Library/Python/2.7/lib/python/site-packages/)
 $ cd ..
 $ bazel test --linkopt=-headerpad_max_install_names syntaxnet/... util/utf8/...
 ```
