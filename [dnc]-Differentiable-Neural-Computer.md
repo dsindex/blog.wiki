@@ -37,6 +37,7 @@
     - [2](http://www.robots.ox.ac.uk/~tvg/publications/talks/NeuralTuringMachines.pdf)  
   - implementations
     - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow)
+
     ```
  true output :
         #
@@ -62,6 +63,7 @@
   # #  #
  Loss : 0.000003
     ```
+
     - [NTM-Lasagne](https://github.com/snipsco/ntm-lasagne)
   - technical review
     - [Snips](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.99ivz8lq9)
