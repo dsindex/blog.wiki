@@ -16,3 +16,6 @@
 - hmm을 crf로도 동일하게 표현할 수 있다는 것을 
   잘 풀이했음
 ```
+- CRF training, HMM에서 forward-backward variable과 연관성
+![forward-alpha](https://raw.githubusercontent.com/dsindex/blog/master/images/forward-alpha.jpeg)
+![backward-beta](https://raw.githubusercontent.com/dsindex/blog/master/images/forward-beta.jpeg)
