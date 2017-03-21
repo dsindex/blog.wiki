@@ -24,8 +24,8 @@
     - references
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
       - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
-      ![lstm-crf-1](https://raw.githubusercontent.com/dsindex/blog/master/images/lstm-crf-1.jpeg)
-      ![lstm-crf-2](https://raw.githubusercontent.com/dsindex/blog/master/images/lstm-crf-2.jpeg)
+      ![lstm-crf-1](https://raw.githubusercontent.com/dsindex/blog/master/images/lstm-crf-1.jpeg&)
+      ![lstm-crf-2](https://raw.githubusercontent.com/dsindex/blog/master/images/lstm-crf-2.jpeg&)
       - [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
       - [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
