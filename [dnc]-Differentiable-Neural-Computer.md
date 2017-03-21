@@ -74,6 +74,7 @@
   ![ntm](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm.png)
   ![ntm-addressing](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-addressing.png)
 
+- [summary of NTM by distill.pub](http://distill.pub/2016/augmented-rnns/)
 - controller network : LSTM (or FNN)
 
 ![ntm-lstm](https://raw.githubusercontent.com/dsindex/blog/master/images/ntm-lstm.png)
