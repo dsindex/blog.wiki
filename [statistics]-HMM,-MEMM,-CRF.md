@@ -16,6 +16,3 @@
 - hmm을 crf로도 동일하게 표현할 수 있다는 것을 
   잘 풀이했음
 ```
-- CRF를 Neural Net과 결합
-  - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)
-  - [Bidirectional LSTM-CRF Models for Sequence Tagging](https://arxiv.org/pdf/1508.01991.pdf)
