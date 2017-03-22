@@ -12,7 +12,7 @@
   - LSTM-CRF
     - implementation
       - [tagger(theano)](https://github.com/glample/tagger/blob/master/README.md)
-      - [NeuroNER(tensorflow)](https://github.com/Franck-Dernoncourt/NeuroNER)
+      - [NeuroNER(tensorflow, python3.5)](https://github.com/Franck-Dernoncourt/NeuroNER)
         - [summary](http://stackoverflow.com/a/42869710)
     - references
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
