@@ -8,7 +8,7 @@
         - [ner2016 in Korean](https://github.com/dsindex/Wapiti/blob/master/ner2016/REAME.md)
   - LSTM
     - implementation
-      - [ner-lstm](https://github.com/monikkinom/ner-lstm)
+      - [ner-lstm(tensorflow)](https://github.com/monikkinom/ner-lstm)
   - LSTM-CRF
     - implementation
       - [tagger(theano)](https://github.com/glample/tagger/blob/master/README.md)
