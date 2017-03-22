@@ -9,18 +9,10 @@
   - Neural Networks
     - [Stanford lecutre note, Neural Networks for NER](http://nlp.stanford.edu/~socherr/pa4_ner.pdf)
   - RNN-CRF
-    - intro
-    ```
-    rnn으로 sequence labeling(tagging) 할 때
-    각 time step별로 output layer에서 softmax를
-    적용해서 output tag를 구한다.
-    이 때, memm처럼 label bias가 있을 수 있는데,
-    이 문제를 crf와 결합해서 해결할 수 있다.
-    더불어 crf처럼 predefined feature set을
-    정의하지 않아도 되기 때문에 좀더 지능적이다.
-    ```
     - implementation
-      - [BiLSTM-CRF implementation based on theano](https://github.com/glample/tagger/blob/master/README.md)
+      - [BiLSTM-CRF(theano)](https://github.com/glample/tagger/blob/master/README.md)
+      - [NeuroNER(tensorflow)](https://github.com/Franck-Dernoncourt/NeuroNER)
+        - [summary](http://stackoverflow.com/a/42869710)
     - references
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
       - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
@@ -30,9 +22,6 @@
       - [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
 
-- Acquisition of Named Entity tagged corpus
-  - [Named Entity Corpus Construction using Wikipedia and DBpedia Ontology](http://www.lrec-conf.org/proceedings/lrec2014/pdf/688_Paper.pdf)
-  - [Automatic Acquisition of Named Entity Tagged Corpus from World Wide](http://isoft.postech.ac.kr/publication/iconf/acl03_an.pdf)
 
 ### Wikipedia
 
