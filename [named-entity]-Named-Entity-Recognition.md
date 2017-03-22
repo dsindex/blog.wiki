@@ -6,11 +6,12 @@
       - [CRF++](http://taku910.github.io/crfpp/)
       - [Wapiti](https://github.com/dsindex/Wapiti)
         - [ner2016 in Korean](https://github.com/dsindex/Wapiti/blob/master/ner2016/REAME.md)
-  - Neural Networks
-    - [Stanford lecutre note, Neural Networks for NER](http://nlp.stanford.edu/~socherr/pa4_ner.pdf)
-  - RNN-CRF
+  - LSTM
     - implementation
-      - [BiLSTM-CRF(theano)](https://github.com/glample/tagger/blob/master/README.md)
+      - [ner-lstm](https://github.com/monikkinom/ner-lstm)
+  - LSTM-CRF
+    - implementation
+      - [tagger(theano)](https://github.com/glample/tagger/blob/master/README.md)
       - [NeuroNER(tensorflow)](https://github.com/Franck-Dernoncourt/NeuroNER)
         - [summary](http://stackoverflow.com/a/42869710)
     - references
