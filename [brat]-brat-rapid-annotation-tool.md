@@ -7,8 +7,11 @@
     AllowOverride Options Indexes FileInfo Limit
     AddType application/xhtml+xml .xhtml
     AddType font/ttf .ttf
+    Addtype image/x-icon .ico
     AddHandler cgi-script .cgi
     AddHandler php-script .xhtml
+    AddHandler php-script .ico
+    AddHandler php-script .png
     Order allow,deny
     Allow from all
 </Directory>
