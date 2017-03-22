@@ -12,6 +12,8 @@
     AddHandler php-script .xhtml
     AddHandler php-script .ico
     AddHandler php-script .png
+    AddHandler php-script .ttf
+    AddHandler php-script .gif
     Order allow,deny
     Allow from all
 </Directory>
