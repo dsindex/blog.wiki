@@ -1,3 +1,4 @@
 - [annoy](https://github.com/spotify/annoy)
 - [NGT](https://github.com/yahoojapan/NGT/blob/master/README.md)
 - [faiss](https://github.com/facebookresearch/faiss)
+- [NMSLIB](https://github.com/searchivarius/NMSLIB)
