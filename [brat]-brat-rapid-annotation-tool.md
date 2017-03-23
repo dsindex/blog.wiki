@@ -1,5 +1,5 @@
 - [brat](http://brat.nlplab.org/)
-- [installation](http://brat.nlplab.org/installation.html)
+- [git](https://github.com/nlplab/brat)
 - apache conf
 ```
 <Directory /hanmail/develop/brat-v1.3_Crunchy_Frog>
@@ -18,3 +18,5 @@
     Allow from all
 </Directory>
 ```
+- there is an error related `relation annotation`
+  - [#1221](https://github.com/nlplab/brat/issues/1221)
