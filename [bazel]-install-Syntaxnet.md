@@ -46,7 +46,6 @@ $ mkdir bazel-0.2.2b
 $ cd -
 $ ./bazel-0.2.2b-installer-linux-x86_64.sh --prefix=${HOME}/bazel-0.2.2b --bazelrc=${HOME}/bazel-0.2.2b/lib/bazel/etc/bazelrc
 ```
-
   - bashrc
 ```
 # bazel
