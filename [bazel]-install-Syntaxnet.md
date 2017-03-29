@@ -29,4 +29,8 @@ $ bazel test --linkopt=-headerpad_max_install_names syntaxnet/... util/utf8/...
 
 - CentOS 7
 ```
+# basically same as 'OS X'
+# except
+$ sudo yum install swig.x86_64
+$ bazel test ...
 ```
