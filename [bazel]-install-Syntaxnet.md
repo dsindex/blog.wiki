@@ -34,3 +34,14 @@ $ bazel test --linkopt=-headerpad_max_install_names syntaxnet/... util/utf8/...
 $ sudo yum install swig.x86_64
 $ bazel test ...
 ```
+
+- etc
+```
+# install bazel 0.2.2b in CentOS
+$ curl -OL https://github.com/bazelbuild/bazel/releases/download/0.2.2b/bazel-0.2.2b-installer-linux-x86_64.sh
+$ chmod +x bazel-0.2.2b-installer-linux-x86_64.sh
+$ cd ~
+$ mkdir bazel-0.2.2b
+$ cd -
+$ ./bazel-0.2.2b-installer-linux-x86_64.sh --prefix=${HOME}/bazel-0.2.2b --bazelrc=${HOME}/bazel-0.2.2b/lib/bazel/etc/bazelrc
+```
