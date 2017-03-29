@@ -35,7 +35,7 @@ $ sudo yum install swig.x86_64
 $ bazel test ...
 ```
 
-- etc
+- bazel 0.2.2b
 ```
 # install bazel 0.2.2b in CentOS
 $ curl -OL https://github.com/bazelbuild/bazel/releases/download/0.2.2b/bazel-0.2.2b-installer-linux-x86_64.sh
@@ -44,4 +44,16 @@ $ cd ~
 $ mkdir bazel-0.2.2b
 $ cd -
 $ ./bazel-0.2.2b-installer-linux-x86_64.sh --prefix=${HOME}/bazel-0.2.2b --bazelrc=${HOME}/bazel-0.2.2b/lib/bazel/etc/bazelrc
+```
+
+- bashrc
+```
+# bazel
+source ${HOME}/.bazel/bin/bazel-complete.bash
+export PATH=${HOME}/bin:${PATH}
+
+# bazel 0.2.2b
+#BAZEL_HOME=${HOME}/bazel-0.2.2b
+#source ${BAZEL_HOME}/lib/bazel/bin/bazel-complete.bash
+#export PATH=${BAZEL_HOME}/bin:${PATH}
 ```
