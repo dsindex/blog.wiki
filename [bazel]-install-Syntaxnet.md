@@ -1,4 +1,4 @@
-- how to install
+- OS X
 ```
 #1) bazel 0.4.3 
 $ curl -OL https://github.com/bazelbuild/bazel/releases/download/0.4.3/bazel-0.4.3-installer-darwin-x86_64.sh
@@ -25,4 +25,8 @@ $ ./configure
 * you should set python library path to your local(ex, /Users/donghwon/Library/Python/2.7/lib/python/site-packages/)
 $ cd ..
 $ bazel test --linkopt=-headerpad_max_install_names syntaxnet/... util/utf8/...
+```
+
+- CentOS 7
+```
 ```
