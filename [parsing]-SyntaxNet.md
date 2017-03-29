@@ -1,8 +1,6 @@
 - [SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet)
 - [how to install](https://github.com/dsindex/blog/wiki/%5Bbazel%5D-install-Syntaxnet)
 - [test code](https://github.com/dsindex/syntaxnet)
-- build and test
-```
 - train other corpus
   - detail code is [here](https://github.com/dsindex/syntaxnet)
   - train UD_English Corpus from Universal Treebank
