@@ -1,4 +1,6 @@
 - [SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet)
+- [how to install](https://github.com/dsindex/blog/wiki/%5Bbazel%5D-install-Syntaxnet)
+- [test code](https://github.com/dsindex/syntaxnet)
 - build and test
 ```
 $ bazel test syntaxnet/... util/utf8/...
