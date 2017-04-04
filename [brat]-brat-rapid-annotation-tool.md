@@ -28,6 +28,14 @@
 ### conllu to brat format
 
 - [conllu.py](https://github.com/spyysalo/conllu.py)
+
+### Sejong corpus
+
+- sejong corpus to dependency corpus(conllu)
+  - [c2d](https://github.com/dsindex/syntaxnet/tree/master/sejong)
+- conllu to brat format
+  - mentioned above
+  ![brat_sejong.png](https://github.com/dsindex/blog/blob/master/images/brat_sejong.png?raw=true)
 - annotation.conf for Sejong corpus 
 ```
 # span and dependency types for Sejong corpus
