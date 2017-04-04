@@ -28,9 +28,8 @@
 ### conllu to brat format
 
 - [conllu.py](https://github.com/spyysalo/conllu.py)
-- brat configuration for Sejong corpus
-  - annotation.conf
-  ```
+- annotation.conf for Sejong corpus 
+```
 # span and dependency types for Sejong corpus
 
 [spans]
@@ -103,9 +102,10 @@ X_OBJ Arg1:Span, Arg2:Span
 [events]
 
 [attributes]
-  ```
-  - visual.conf
-  ```
+```
+
+- - brat visual.conf for Sejong corpus
+```
 # visual configuration for Sejong corpus
 
 [labels]
@@ -217,4 +217,4 @@ XR  bgColor:#adf6a2
 XSA bgColor:#adf6a2
 XSN bgColor:white
 XSV bgColor:#adf6a2
-  ```
+```
