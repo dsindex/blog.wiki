@@ -1,3 +1,5 @@
+### installation
+
 - [brat](http://brat.nlplab.org/)
 - [git](https://github.com/nlplab/brat)
 - apache conf
@@ -22,11 +24,13 @@
 ```
 - there is an error related `relation annotation`
   - [#1221](https://github.com/nlplab/brat/issues/1221)
-- conllu to brat format
-  - [conllu.py](https://github.com/spyysalo/conllu.py)
+
+### conllu to brat format
+
+- [conllu.py](https://github.com/spyysalo/conllu.py)
 - brat configuration for Sejong corpus
   - annotation.conf
-```
+  ```
 # span and dependency types for Sejong corpus
 
 [spans]
@@ -99,9 +103,9 @@ X_OBJ Arg1:Span, Arg2:Span
 [events]
 
 [attributes]
-```
+  ```
   - visual.conf
-```
+  ```
 # visual configuration for Sejong corpus
 
 [labels]
@@ -213,4 +217,4 @@ XR  bgColor:#adf6a2
 XSA bgColor:#adf6a2
 XSN bgColor:white
 XSV bgColor:#adf6a2
-```
+  ```
