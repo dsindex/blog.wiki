@@ -22,3 +22,5 @@
 ```
 - there is an error related `relation annotation`
   - [#1221](https://github.com/nlplab/brat/issues/1221)
+- conllu to brat format
+  - [conllu.py](https://github.com/spyysalo/conllu.py)
