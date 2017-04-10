@@ -24,12 +24,12 @@ LANGUAGES](http://www.fit.vutbr.cz/research/groups/speech/publi/2009/mikolov_ic2
   - [RNN Language Model](http://rnnlm.org/)
   - [CNN for visual recognition](http://cs231n.github.io/neural-networks-1/)
 
-- implementations
+- frameworks
   - [tensorflow](https://www.tensorflow.org/)
+  - [pytorch](http://pytorch.org/)
+  - [caffe](http://caffe.berkeleyvision.org/)
   - [theano](https://github.com/dsindex/blog/wiki/%5Btheano%5D--Deep-Learning,-Jumpto-with-Theano)
   - [keras](https://github.com/fchollet/keras)
-  - [caffe](http://caffe.berkeleyvision.org/)
 
 - etc
-  - [how to set number of hidden neurons](http://stats.stackexchange.com/questions/181/how-to-choose-the-number-of-hidden-layers-and-nodes-in-a-feedforward-neural-netw)
   - [awesome RNN](https://github.com/kjw0612/awesome-rnn)
