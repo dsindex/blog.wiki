@@ -6,4 +6,4 @@
 - reference 1을 읽으면 잠시 고민이 생기다가 reference 2을 읽으면 해결될 것이다. 
 - node.js, nginx 같은 `event-driven` architecture에 대한 설명은 [이것](http://berb.github.io/diploma-thesis/original/042_serverarch.html)을 참조.
 - [asyncronous programming in Tornado](http://stackoverflow.com/questions/13051591/tornado-blocking-asynchronous-requests)
-ㅡ [가장 알기 쉬운 정리](http://homoefficio.github.io/2017/02/19/Blocking-NonBlocking-Synchronous-Asynchronous/index.html)
+- [가장 알기 쉬운 정리](http://homoefficio.github.io/2017/02/19/Blocking-NonBlocking-Synchronous-Asynchronous/index.html)
