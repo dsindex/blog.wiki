@@ -62,3 +62,8 @@
 * NB-SVM
   - https://github.com/mesnilgr/nbsvm
   - svm의 feature로 unigram, bigram의 NB log count ratio를 사용하면 좀더 robust한 성능을 낼 수 있음.
+
+* thundersvm
+  - https://github.com/zeyiwen/thundersvm/blob/master/README.md
+  - gpu, multi cpu 사용 가능
+  - libsvm과 동일한 interface, 두배 정도 빠른 성능
