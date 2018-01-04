@@ -27,5 +27,8 @@
     - references
       - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
       ![ner_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention.jpg)
-      
+      ![ner_attention_math1](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math1.jpg)
+      ![ner_attention_math2](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math2.jpg)
+      - [seq2seq attention mechanism](https://talbaumel.github.io/attention/)
+      ![seq2seq_attention_mechanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_mechanism.jpg)
 
