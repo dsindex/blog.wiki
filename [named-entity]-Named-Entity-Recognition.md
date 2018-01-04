@@ -30,5 +30,5 @@
       ![ner_attention_math1](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math1.jpg)
       ![ner_attention_math2](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math2.jpg)
       - [seq2seq attention mechanism](https://talbaumel.github.io/attention/)
-      ![seq2seq_attention_mechanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_mechanism.jpg)
+      ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.jpg)
 
