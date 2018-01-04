@@ -26,4 +26,6 @@
       - [NFGEC](https://github.com/shimaokasonse/NFGEC)
     - references
       - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
+      ![ner_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention.jpeg)
+      
 
