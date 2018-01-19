@@ -1,6 +1,9 @@
 - [annoy](https://github.com/spotify/annoy)
 - [NGT](https://github.com/yahoojapan/NGT/blob/master/README.md)
 - [faiss](https://github.com/facebookresearch/faiss)
+  - facebook
 - [NMSLIB](https://github.com/searchivarius/NMSLIB)
 - [hdidx](https://pypi.python.org/pypi/hdidx/)
+  - vector to strings ?
 - [n2](https://github.com/kakao/n2)
+  - kakao
