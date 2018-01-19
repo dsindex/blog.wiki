@@ -2,3 +2,4 @@
 - [NGT](https://github.com/yahoojapan/NGT/blob/master/README.md)
 - [faiss](https://github.com/facebookresearch/faiss)
 - [NMSLIB](https://github.com/searchivarius/NMSLIB)
+- [hdidx]https://pypi.python.org/pypi/hdidx/)
