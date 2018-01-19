@@ -3,3 +3,4 @@
 - [faiss](https://github.com/facebookresearch/faiss)
 - [NMSLIB](https://github.com/searchivarius/NMSLIB)
 - [hdidx](https://pypi.python.org/pypi/hdidx/)
+- [n2](https://github.com/kakao/n2)
