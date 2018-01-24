@@ -8,6 +8,7 @@
     - [Deep Learning for NLP, lecture note 3](http://cs224d.stanford.edu/lecture_notes/LectureNotes3.pdf)
     - [Deep Learning for NLP, introduction to word embeddings](http://www.slideshare.net/roelofp/041114-dl-nlpwordembeddings)
   - [RNN](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
+    - [intrinsic description of RNN](http://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
   - [LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
   - [NLP,RNNs,Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
   - Andrew Ng's lecture notes
