@@ -72,7 +72,10 @@
 - quick sort는 space complexity가 log(n)인데 비해서 heap sort는 추가적인 공간 없이 배열에서 swap 연산으로 정렬  
   [in-place 알고리즘](http://en.wikipedia.org/wiki/In-place_algorithm)    
   heap을 만들때는 largest value가 root에 있지만, 만든 이후 배열의 마지막으로 보내면 가장 마지막 원소가 largest value가 된다. 즉, 배열은 heap 영역과 sorted 영역으로 구분된다.   
-- 기본적으로 recursive 방식이 아니다.  
+- 기본적으로 recursive 방식이 아니다.
+- 참고
+  - [max heap](https://en.wikipedia.org/wiki/Binary_heap)
+  - [tree as array](https://webdocs.cs.ualberta.ca/~holte/T26/tree-as-array.html)
 
 ### 3. [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
 
