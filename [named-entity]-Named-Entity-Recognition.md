@@ -21,6 +21,7 @@
       - [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
       - [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
+      - [rnn with crf and tensorflow](https://guillaumegenthial.github.io/sequence-tagging-with-tensorflow.html)
   - biLSTM-Attention
     - implementation
       - [NFGEC](https://github.com/shimaokasonse/NFGEC)
@@ -50,4 +51,3 @@ a segment which are tagged with an I- tag. It is unclear which tagging scheme is
 Collobert et al. (2011) decided to use the most expressive IOBES tagging scheme for all their tasks. The
 results of our evaluations can be found in section 7.5.
 ```
-
