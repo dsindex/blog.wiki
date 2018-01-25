@@ -22,6 +22,7 @@
       - [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
       - [rnn with crf and tensorflow](https://guillaumegenthial.github.io/sequence-tagging-with-tensorflow.html)
+        - best pick ever!!
   - biLSTM-Attention
     - implementation
       - [NFGEC](https://github.com/shimaokasonse/NFGEC)
