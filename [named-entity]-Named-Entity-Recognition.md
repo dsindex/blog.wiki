@@ -13,6 +13,7 @@
     - implementation
       - [tagger(theano)](https://github.com/glample/tagger/blob/master/README.md)
       - [NeuroNER(tensorflow, python3.5)](https://github.com/Franck-Dernoncourt/NeuroNER)
+      - [sequence_tagging(tensorflow)](https://github.com/guillaumegenthial/sequence_tagging)
     - references
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
       - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
@@ -22,7 +23,8 @@
       - [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
       - [rnn with crf and tensorflow](https://guillaumegenthial.github.io/sequence-tagging-with-tensorflow.html)
-        - best pick ever!!
+        - best tutorial!!
+        - how to learn crf layer with rnn
   - biLSTM-Attention
     - implementation
       - [NFGEC](https://github.com/shimaokasonse/NFGEC)
