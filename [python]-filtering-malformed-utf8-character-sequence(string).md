@@ -1,5 +1,5 @@
 - malformed utf8
-```
+```python
 # filtering malformed utf8 sequence
 try : n_line = line.decode('utf-8','ignore').encode('utf-8')
 except Exception, e :
@@ -11,7 +11,7 @@ if n_line != line :
 ```
 
 - invalid utf8mb4
-```
+```python
 def check_invalid_utf8mb4(s) :
     invalid = False
     i = 0
