@@ -270,4 +270,7 @@ done
   - [language models](http://www.umiacs.umd.edu/~jbg/teaching/INFM_718_2011/lecture_6.pdf)에서 map-reduce를 사용(with stupid back-off)하는 방법이 설명되어 있는데, 데이터의 규모가 커지면 복잡한 방법보다는 심플한 방법이 더 효율적이라는 결론. 따라서, 대용량 corpus로부터 LM을 학습할때는 MR을 이용한 직접 구현을 추천
 
 ### Perplexity
-  - [cross entropy and perplexity](https://courses.engr.illinois.edu/cs498jh/Slides/Lecture04.pdf)
+  - [perplexity](https://en.wikipedia.org/wiki/Perplexity)
+    - perplexity of p(probability distribution itself)
+    - perplexity of q(a model)
+  - [cross entropy](https://en.wikipedia.org/wiki/Cross_entropy)
