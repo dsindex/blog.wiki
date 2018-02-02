@@ -47,6 +47,10 @@
 
 - [Semantically Conditioned LSTM-based Natural Language Generation for Spoken Dialogue Systems](https://arxiv.org/pdf/1508.01745v2.pdf)
 
+### chit-chat
+
+- [PERSONALIZING DIALOGUE AGENTS](https://arxiv.org/pdf/1801.07243.pdf)
+
 ### machine translation
 
 - [Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation](https://arxiv.org/pdf/1406.1078v3.pdf)
