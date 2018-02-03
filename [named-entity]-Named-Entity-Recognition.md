@@ -35,6 +35,8 @@
       ![ner_attention_math2](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math2.jpg)
       - [seq2seq attention mechanism](https://talbaumel.github.io/attention/)
       ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.jpg)
+      - [feed forward neural network with attention](http://colinraffel.com/publications/iclr2016feed.pdf)
+      - [embed, encode, attend, decode](https://explosion.ai/blog/deep-learning-formula-nlp)
 
 - References
   - [Optimal Hyperparameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
