@@ -100,14 +100,24 @@
 * [perplexity](https://en.wikipedia.org/wiki/Perplexity)
 * 정의를 읽어보면, DK distance와 cross-entropy는 비슷하면서도 다르다는 것을 알 수 있다. 또한, 학습데이터(sample)로 학습한 어떤 모델 q와 empirical distribution p' 사이의 cross-entropy를 어떻게 계산하는 지도 알 수 있음.
 ```
+하나의 sample에 대해서,
+(예, { 비, 눈, 우박, 눈, 눈, 비 } )
 H(p', q) = -SUM{ p'(x) * log(q(x)) } for all x
-여기서, p'(x)는 학습데이터(sample) 사이즈가 N이고 x가 거기서 n번 등장했다면, maximum likelihood estimator로 간단하게
+여기서, p'(x)는 sample 사이즈가 N이고 x가 거기서 n번 등장했다면, maximum likelihood estimator로 간단하게
 p'(x) = n/N ( empirical distribution )
 만약 1회씩만 등장했다면, 1/N으로 계산하면 된다.
 
 corss-entropy(q) = -(1/N) * SUM{ log(q(x)) } for all x
 
 가끔 보면, 위와같이 계산되는 수식이 있는데, 이것은 uniform하게 등장했다는 가정이 들어가 있음.
+
+binary cross entropy의 경우, 
+하나의 sample에 대해서,
+x가 가질 수 있는 값이 두개이므로, 수식을 풀어쓰면
+H(p’, q) = -a * log(b) - (1-a) * log(1-b)
+만약 M개의 sample이 있다면
+(학습데이터가 M개)
+전체 cross entropy = 1/M * SUM( H(p’, q) )
 
 perplexity는 cross-entropy가 지수로 오게되는 measurement라서 거의 cross-entropy와 비례한다고 생각하면 된다. 
 학습된 language model이 실제 distribution에 얼마나 근사할지를 계산할 때, 보통 perplexity를 사용하는데, 
