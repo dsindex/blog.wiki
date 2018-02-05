@@ -98,7 +98,7 @@
 
 * [cross-entropy](https://en.wikipedia.org/wiki/Cross_entropy)
 * [perplexity](https://en.wikipedia.org/wiki/Perplexity)
-* 정의를 읽어보면, DK distance와 cross-entropy는 비슷하면서도 다르다는 것을 알 수 있다. 또한, 학습데이터(sample)로 학습한 어떤 모델 q와 empirical distribution p 사이의 cross-entropy를 어떻게 계산하는 지도 알 수 있음.
+* 정의를 읽어보면, DK distance와 cross-entropy는 비슷하면서도 다르다는 것을 알 수 있다. 또한, 학습데이터(sample)로 학습한 어떤 모델 q와 empirical distribution p' 사이의 cross-entropy를 어떻게 계산하는 지도 알 수 있음.
 ```
 H(p', q) = -SUM{ p'(x) * log(q(x)) } for all x
 여기서, p'(x)는 학습데이터(sample) 사이즈가 N이고 x가 거기서 n번 등장했다면, maximum likelihood estimator로 간단하게
