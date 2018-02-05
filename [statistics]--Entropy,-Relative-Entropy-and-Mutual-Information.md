@@ -106,10 +106,8 @@ H(p', q) = -SUM{ p'(x) * log(q(x)) } for all x
 여기서, p'(x)는 sample 사이즈가 N이고 x가 거기서 n번 등장했다면, maximum likelihood estimator로 간단하게
 p'(x) = n/N ( empirical distribution )
 만약 1회씩만 등장했다면, 1/N으로 계산하면 된다.
-
-corss-entropy(q) = -(1/N) * SUM{ log(q(x)) } for all x
-
-가끔 보면, 위와같이 계산되는 수식이 있는데, 이것은 uniform하게 등장했다는 가정이 들어가 있음.
+corss-entropy(q) = -SUM{ (1/N) * log(q(x)) } for all x
+가끔 보면, 위와같이 계산되는 수식이 있는데, 이것은 uniform하게 등장한 경우다.
 
 binary cross entropy의 경우, 
 하나의 sample에 대해서,
@@ -119,7 +117,19 @@ H(p’, q) = -a * log(b) - (1-a) * log(1-b)
 (학습데이터가 M개)
 전체 cross entropy = 1/M * SUM( H(p’, q) )
 
-perplexity는 cross-entropy가 지수로 오게되는 measurement라서 거의 cross-entropy와 비례한다고 생각하면 된다. 
-학습된 language model이 실제 distribution에 얼마나 근사할지를 계산할 때, 보통 perplexity를 사용하는데, 
-이것은 결국 cross-entropy를 최소화시키는 모델 q를 찾아내는 일이라 할 수 있다.  
+perplexity는 cross-entropy가 지수로 오게되는 measurement라서 
+거의 cross-entropy와 비례한다고 생각하면 된다. 좀더 정확히 말하자면,
+true distribution p는 고정되어 있으므로 사실상 동일하다.
+학습된 language model이 실제 distribution에 얼마나 근사할지를 계산할 때, 
+보통 perplexity를 사용하는데, 
+이것은 결국 cross-entropy를 최소화시키는 모델 q를 찾아내는 일이라 할 수 있다. 
+
+여기까지 보면, softmax regression의 경우,
+정답데이타의 output y와 prediction y’에 대해서,
+
+cross entropy = -SUM( y * log(y’) ) for all x
+
+모든 학습데이터에서 이 값을 계산해서 평균하는지 이해가 가능하다.
+(batch size별로 계산)
+ 
 ```
