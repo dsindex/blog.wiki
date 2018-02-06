@@ -100,36 +100,46 @@
 * [perplexity](https://en.wikipedia.org/wiki/Perplexity)
 * 정의를 읽어보면, KL distance와 cross-entropy는 비슷하면서도 다르다는 것을 알 수 있다. 또한, 학습데이터(sample)로 학습한 어떤 모델 q와 empirical distribution p' 사이의 cross-entropy를 어떻게 계산하는 지도 알 수 있음.
 ```
-하나의 sample에 대해서,
-(예, { 비, 눈, 우박, 눈, 눈, 비 } )
+하나의 sample에 대해서(예, { 비, 눈, 우박, 눈, 눈, 비 } ) : 
+
 H(p', q) = -SUM{ p'(x) * log(q(x)) } for all x
-여기서, p'(x)는 sample 사이즈가 N이고 x가 거기서 n번 등장했다면, maximum likelihood estimator로 간단하게
-p'(x) = n/N ( empirical distribution )
+
+여기서, p'(x)는 sample 사이즈가 N이고 x가 거기서 n번 등장했다면, 
+maximum likelihood estimator로 간단하게 계산 가능하다. 
+p'(x) = n/N ( empirical distribution, 예, p'(비) = 2/6 )
 만약 1회씩만 등장했다면, 1/N으로 계산하면 된다.
-corss-entropy(q) = -SUM{ (1/N) * log(q(x)) } for all x
+
+H(p', q) = -SUM{ (1/N) * log(q(x)) } for all x
+
 가끔 보면, 위와같이 계산되는 수식이 있는데, 이것은 uniform하게 등장한 경우다.
 
-binary cross entropy의 경우, 
-하나의 sample에 대해서,
-x가 가질 수 있는 값이 두개이므로, 수식을 풀어쓰면
+하나의 sample에 대해서 : 
+binary cross entropy의 경우는 위 cross entropy 수식을 그대로 사용해도 되지만,
+x가 가질 수 있는 값이 두개이므로 변수를 줄여서 표현 가능하다. 
+
 H(p’, q) = -a * log(b) - (1-a) * log(1-b)
-만약 M개의 sample이 있다면
-(학습데이터가 M개)
-전체 cross entropy = 1/M * SUM( H(p’, q) )
+여기서 a = p'(x=1), b = q(x=1)
+
+위에서는 하나의 sample에 대해서 cross entropy를 어떻게 계산하는 지 알아봤는데,
+만약 M개의 sample이 있다면 어떻게 계산되는가?
+
+cross entropy = 1/M * SUM( H(p’, q) )
+
+softmax regression의 경우를 생각해보자. 
+M개의 학습데이터가 있고, 개별 학습데이터에 대해서는
+real output p'와 prediction p가 주어진다면 : 
+
+H(p', q) = -SUM( p' * log(p) ) for all x
+
+하나의 학습데이터에 대한 cross entropy는 이렇게 계산되며,
+모든 학습데이터에 대해서는 이 값들을 전부 더해서 학습데이터의 개수 M으로 나눠주면 된다. 
+
+cross entropy = 1/M * SUM( H(p', q) )
+(batch size별로 계산 가능)
 
 perplexity는 cross-entropy가 지수로 오게되는 measurement라서 
-거의 cross-entropy와 비례한다고 생각하면 된다. 좀더 정확히 말하자면,
-true distribution p는 고정되어 있으므로 사실상 동일하다.
+거의 cross-entropy와 비례한다고 생각하면 된다.
 학습된 language model이 실제 distribution에 얼마나 근사할지를 계산할 때, 
 보통 perplexity를 사용하는데, 
-이것은 결국 cross-entropy를 최소화시키는 모델 q를 찾아내는 일이라 할 수 있다. 
-
-여기까지 보면, softmax regression의 경우,
-정답데이타의 output y와 prediction y’에 대해서,
-
-cross entropy = -SUM( y * log(y’) ) for all x
-
-모든 학습데이터에서 이 값을 계산해서 평균하는지 이해가 가능하다.
-(batch size별로 계산)
- 
+이것은 결국 cross-entropy를 최소화시키는 모델 q를 찾아내는 일이라 할 수 있다.  
 ```
