@@ -40,6 +40,8 @@
       - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf)
       ![multi_head_self_attention](https://raw.githubusercontent.com/dsindex/dsindex.github.io/master/images/mult_head_self_attention.png)
       - [Embed, encode, attend, predict: The new deep learning formula for state-of-the-art NLP models](https://explosion.ai/blog/deep-learning-formula-nlp)
+      - sequence tagging with biLSTM-attention
+      ![bilstm_multi_head_attention](https://raw.githubusercontent.com/dsindex/dsindex.github.io/master/images/bilstm_multi_head_attention.jpg)
 
 - References
   - [Optimal Hyperparameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
