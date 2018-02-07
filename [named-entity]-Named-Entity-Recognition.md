@@ -36,7 +36,9 @@
       - [Sequence To Sequence Attention Models In DyNet](https://talbaumel.github.io/attention/)
       ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.jpg)
       - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
+      ![self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self_attention.png)
       - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf)
+      ![multi_head_self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_head_self_attention.png)
       - [Embed, encode, attend, predict: The new deep learning formula for state-of-the-art NLP models](https://explosion.ai/blog/deep-learning-formula-nlp)
 
 - References
