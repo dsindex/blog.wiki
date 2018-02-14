@@ -86,10 +86,13 @@ ctypes exports the byref() function which is used to pass parameters by referenc
 c++의 reference type을 내부적으로 
 어떻게 구현했을까?
 https://stackoverflow.com/a/2323402/2289445
+https://stackoverflow.com/a/2323203/2289445
 
 본질적으로 pointer와는 다르다는 것을
 알 수 있다. 하지만, 실제 구현에서는
 pointer를 사용했을 것이라고 유추는 가능하다.
+(reference는 compile time feature이며
+ 사실상 포인터)
 
 그렇다면 ctypes가 c로 구현되었다면
 reference type응 사용 못해야 정상인데
