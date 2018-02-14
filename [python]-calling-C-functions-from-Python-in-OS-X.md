@@ -72,12 +72,15 @@
 ```
 c++로 구현한 라이브러리를 ctypes를 이용해서
 python에서 사용하려고 할 때, 
-extern c를 사용해서 c interface를 만드는데,
-여기서 파라미터에 ‘c++ reference type’이
+'extern C'를 사용해서 c interface를 만드는데,
+여기서 parameter에 ‘c++ reference type’이
 있는 경우가 있다. 언듯 보면 ctypes에서는
 사용이 안될것 같은데도 byref로 넘기면 정상적으로
 동작하는 것을 알 수 있다.
-어째서? 
+어째서? ctypes는 c로 구현되어 있는데?
+
+아래와 같이 ctypes의 byref()에 대한 설명이 있지만, 
+의문은 해소되지 않고 있다. 뭔가 이상하다. 
 
 Sometimes a C api function expects a pointer to a data type as parameter, 
 probably to write into the corresponding location, or if the data is too large to be passed by value. 
@@ -87,8 +90,7 @@ The same effect can be achieved with the pointer() function,
 although pointer() does a lot more work since it constructs a real pointer object, 
 so it is faster to use byref() if you don’t need the pointer object in Python itself.
 
-c++의 reference type을 내부적으로 
-어떻게 구현했을까?
+그렇다면, c++의 reference type을 내부적으로 어떻게 구현했을까?
 
 https://stackoverflow.com/a/2323402/2289445
 https://stackoverflow.com/a/2323203/2289445
@@ -96,9 +98,41 @@ https://stackoverflow.com/a/2323203/2289445
 본질적으로 pointer와는 다르다는 것을
 알 수 있다. 하지만, 실제 구현에서는
 pointer를 사용했을 것이라고 유추는 가능하다.
-(reference는 compile time feature이며 사실상 포인터)
+reference는 compile time feature이며 사실상 포인터라고 보면, 
 
-그렇다면 ctypes가 c로 구현되었다면
-reference type응 사용 못해야 정상인데
-사용인 가능하다? 
+/*
+ * We must return something which can be converted to a parameter,
+ * but still has a reference to self.
+ */
+static PyObject *
+byref(PyObject *self, PyObject *obj)
+{
+    PyCArgObject *parg;
+    if (!CDataObject_Check(obj)) {
+        PyErr_Format(PyExc_TypeError,
+                 "byref() argument must be a ctypes instance, not '%s'",
+                 obj->ob_type->tp_name);
+        return NULL;
+    }
+
+    parg = new_CArgObject();
+    if (parg == NULL)
+        return NULL;
+
+    parg->tag = 'P';
+    parg->pffi_type = &ffi_type_pointer;
+    Py_INCREF(obj);
+    parg->obj = obj;
+    parg->value.p = ((CDataObject *)obj)->b_ptr;
+    return (PyObject *)parg;
+}
+
+ctypes에서 byref()로 넘겨진 python object의 pointer가 
+c++의 reference parameter로 바인딩되고, 
+동작되었다고 볼 수 있다. 
+
+즉, c++ reference parameter에 대해서 ctypes에서 뭔가
+특별하게 처리한게 없지만, pointer로 넘겨줘도 c++에서는 
+runtime에 적절하게 처리되었다는 의미. 
+
 ```
