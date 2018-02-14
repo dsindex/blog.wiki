@@ -65,3 +65,21 @@
   libpyxxx_la_CFLAGS = -Wall -fno-strict-aliasing  -I$(python_inc)
   ```
   - copy libpyxxx.dylib to libpyxxx.so and import
+
+- using ctypes for c++
+  - http://www.auctoris.co.uk/2017/04/29/calling-c-classes-from-python-with-ctypes/
+  - byref
+```
+c++로 구현한 라이브러리를 ctypes를 이용해서
+python에서 사용하려고 할 때, 
+extern c를 사용해서 c interface를 만드는데,
+여기서 파라미터에 ‘c++ reference type’이
+있는 경우가 있다. 언듯 보면 ctypes에서는
+사용이 안될것 같은데도 byref로 넘기면 정상적으로
+동작하는 것을 알 수 있다.
+어째서? 
+
+Sometimes a C api function expects a pointer to a data type as parameter, probably to write into the corresponding location, or if the data is too large to be passed by value. This is also known as passing parameters by reference.
+
+ctypes exports the byref() function which is used to pass parameters by reference. The same effect can be achieved with the pointer() function, although pointer() does a lot more work since it constructs a real pointer object, so it is faster to use byref() if you don’t need the pointer object in Python itself
+```
