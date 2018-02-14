@@ -79,20 +79,24 @@ extern c를 사용해서 c interface를 만드는데,
 동작하는 것을 알 수 있다.
 어째서? 
 
-Sometimes a C api function expects a pointer to a data type as parameter, probably to write into the corresponding location, or if the data is too large to be passed by value. This is also known as passing parameters by reference.
-
-ctypes exports the byref() function which is used to pass parameters by reference. The same effect can be achieved with the pointer() function, although pointer() does a lot more work since it constructs a real pointer object, so it is faster to use byref() if you don’t need the pointer object in Python itself
+Sometimes a C api function expects a pointer to a data type as parameter, 
+probably to write into the corresponding location, or if the data is too large to be passed by value. 
+This is also known as passing parameters by reference.
+ctypes exports the byref() function which is used to pass parameters by reference. 
+The same effect can be achieved with the pointer() function, 
+although pointer() does a lot more work since it constructs a real pointer object, 
+so it is faster to use byref() if you don’t need the pointer object in Python itself.
 
 c++의 reference type을 내부적으로 
 어떻게 구현했을까?
+
 https://stackoverflow.com/a/2323402/2289445
 https://stackoverflow.com/a/2323203/2289445
 
 본질적으로 pointer와는 다르다는 것을
 알 수 있다. 하지만, 실제 구현에서는
 pointer를 사용했을 것이라고 유추는 가능하다.
-(reference는 compile time feature이며
- 사실상 포인터)
+(reference는 compile time feature이며 사실상 포인터)
 
 그렇다면 ctypes가 c로 구현되었다면
 reference type응 사용 못해야 정상인데
