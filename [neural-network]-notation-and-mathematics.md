@@ -60,6 +60,8 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 ![nn_3](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_3.jpeg)
 - BP3, BP4
 ![nn_4](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_4.jpeg)
+- BP1 ~ 4(four equations)
+![four_equation](https://raw.githubusercontent.com/dsindex/blog/master/images/four_equation.png)
 - [derivative of softmax function](http://peterroelants.github.io/posts/neural_network_implementation_intermezzo02/)
   - combined form : http://stats.stackexchange.com/a/92309
 ![nn_5](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_5.jpeg)
