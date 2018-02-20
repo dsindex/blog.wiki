@@ -1,7 +1,9 @@
-- [paper](https://arxiv.org/pdf/1802.05365.pdf)
+- embedding from language model
+  - [paper](https://arxiv.org/pdf/1802.05365.pdf)
+  - [git](https://github.com/allenai/bilm-tf/blob/master/README.md)
   ![embedding_from_lm](https://github.com/dsindex/blog/blob/master/images/embedding_from_lm.png?raw=true)
-- [git](https://github.com/allenai/bilm-tf/blob/master/README.md)
-- etc
+
+- references
   - [Character-Aware Neural Language Models](https://arxiv.org/pdf/1508.06615.pdf)
   ![ngram_cnn_highway_1](https://raw.githubusercontent.com/dsindex/blog/master/images/ngram_cnn_highway_1.png)
   ![ngram_cnn_highway_2](https://raw.githubusercontent.com/dsindex/blog/master/images/ngram_cnn_highway_2.png)
