@@ -1,6 +1,6 @@
 - [xgboost](https://xgboost.readthedocs.io/en/latest/)
 - for python
-```
+```python
 1) install 
 $ pip install xgboost
 
