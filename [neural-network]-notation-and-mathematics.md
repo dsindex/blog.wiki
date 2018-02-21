@@ -1,4 +1,5 @@
 #### basic notation
+
 - [reference](https://github.com/dsindex/blog/wiki/%5Bneural-network%5D-neural-network-and-deep-learning)
 ```
 논문이나 tensorflow같은 툴에서 neural net으로 forward, backward 계산할때, 
@@ -53,6 +54,7 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 ```
 
 ### mathematics
+
 - BP1
 ![nn_1](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_1.jpeg)
 ![nn_2](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_2.jpeg)
@@ -70,4 +72,5 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 ![nn_5](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_5.jpeg)
 
 ### matrix calculus you need for deep learning
-  - [matrix calculus](https://arxiv.org/pdf/1802.01528v2.pdf)
+
+- [matrix calculus](https://arxiv.org/pdf/1802.01528v2.pdf)
