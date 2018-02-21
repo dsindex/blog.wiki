@@ -68,3 +68,6 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 - [derivative of softmax function](http://peterroelants.github.io/posts/neural_network_implementation_intermezzo02/)
   - combined form : http://stats.stackexchange.com/a/92309
 ![nn_5](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_5.jpeg)
+
+### matrix calculus you need for deep learning
+  - [matrix calculus](https://arxiv.org/pdf/1802.01528v2.pdf)
