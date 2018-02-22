@@ -3,7 +3,7 @@
 Vector Space](http://arxiv.org/pdf/1301.3781.pdf) 
   - [Distributed Representations of Words and Phrases
 and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
-  - [word2vec Parameter Learning Explained](http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf)
+  - [word2vec Parameter Learning Explained](https://arxiv.org/pdf/1411.2738.pdf)
   ![word2vec_1](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_1.jpeg)
   ![word2vec_2](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_2.jpeg)
   ![word2vec_3](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_3.jpeg)
