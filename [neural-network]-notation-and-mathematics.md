@@ -69,6 +69,7 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 ![cross_entropy_loss_many_output](https://raw.githubusercontent.com/dsindex/blog/master/images/cross_entropy_loss_many_output.png)
 - [derivative of softmax function](https://eli.thegreenplace.net/2016/the-softmax-function-and-its-derivative/)
 ![nn_5](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_5.jpeg)
+- [softplus function](https://sefiks.com/2017/08/11/softplus-as-a-neural-networks-activation-function/)
 
 ### matrix calculus you need for deep learning
 
