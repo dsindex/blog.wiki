@@ -18,7 +18,6 @@ loss = tf.reduce_mean(cross_entropy)
 cross_entropy  = tf.nn.sigmoid_cross_entropy_with_logits(labels = train_label, logits = output)
 
 multi-class multi-label 문제를 풀 경우 사용. 
-tf.reduce_mean()은 사용하지 않는다.
 
 # multi class, sequence classification
 * https://www.tensorflow.org/api_docs/python/tf/contrib/seq2seq/sequence_loss
