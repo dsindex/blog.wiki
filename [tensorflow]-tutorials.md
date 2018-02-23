@@ -1,6 +1,6 @@
 - [my own collection of tutorial codes for tensorflow](https://github.com/dsindex/tensorflow)
 
-- loss
+- loss(cost)
 ```python
 # multi class classification
 prediction = tf.nn.softmax(output)
