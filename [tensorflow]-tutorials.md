@@ -11,23 +11,31 @@ softmax 이후 log likelihood loss를 사용하는 것이 일반적이지만, �
 
 # multi class classification
 * https://www.tensorflow.org/api_docs/python/tf/nn/softmax_cross_entropy_with_logits
-cross_entropy = tf.nn.softmax_cross_entropy_with_logits()
+cross_entropy = tf.nn.softmax_cross_entropy_with_logits(labels=train_label, logits=output)
 loss = tf.reduce_mean(cross_entropy)
 
+logits : [batch_size, num_classes]
+
+labels : [batch_size, num_classes]
+
+return은 각 example별 softmax cross entropy loss(log likelihood cost)를 계산해둔 [batch_size]
 
 # multi class, multi label classification
 * https://www.tensorflow.org/api_docs/python/tf/nn/sigmoid_cross_entropy_with_logits
 cross_entropy  = tf.nn.sigmoid_cross_entropy_with_logits(labels = train_label, logits = output)
+loss = tf.reduce_mean(cross_entropy)
 
-multi-class multi-label 문제를 풀 경우 사용. 
+logits : [num_classes], ex) float vector
 
+lables : [num_classes], ex) float vector
+
+return은 component-wise logistic loss(binary cross-entropy) vector라고 보면 된다. 
+따라서, reduce해서 scalar 값으로 만들어준다. 
 
 # multi class, sequence classification
 * https://www.tensorflow.org/api_docs/python/tf/contrib/seq2seq/sequence_loss
 sequence_loss = tf.contrib.seq2seq.sequence_loss(logits=outputs, targets=Y, weights=weights)
-loss = tf.reduce_mean(sequence_loss)
-
-LSTM 등을 사용해서 sequence tagging하는 경우, 두 리스트에서 같은 index간 loss를 계산한다. 
+loss = sequence_loss
 
 logits : [batch_size, sequence_length, num_decoder_symbols]
   => ex) (?, 3, 2)
