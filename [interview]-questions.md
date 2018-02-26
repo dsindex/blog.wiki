@@ -36,8 +36,8 @@
   - maximum entropy model과 conditional random field의 차이점?
   - hidden markov model을 crf로 표현한다면?
   - maximum entropy markov model과 crf의 차이점?
-    - label bias 문제란?
-    - RNN에서 label bias가 생기는 문제
+    - label bias?
+    - RNN에서 label bias?
   - beam search와 viterbi search 차이점
     - best first search는?
   - precision, recall, f-measure, accuracy
@@ -47,7 +47,7 @@
   - sigmoid derivative
   - softmax
     - softmax derivative
-    - 언제 문제가 되는가?
+    - what will be happened for large output node?
     - hierarchical softmax and negative sampling
   - cost function
   - learning slow down problem, why?
