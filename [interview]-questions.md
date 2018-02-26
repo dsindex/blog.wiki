@@ -53,7 +53,10 @@
   - learning slow down problem, why?
   - overfitting, underfitting
     - regularization, dropout
+  - weight initialization
+    - why do we prefer sharpened truncated normal distribution?
   - vanishing gradient, why?
+    - relu activation function
   - cnn, rnn, lstm
   - attention
   - language model
