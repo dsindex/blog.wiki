@@ -55,6 +55,8 @@
     - regularization, dropout
   - weight initialization
     - why do we prefer sharpened truncated normal distribution?
+  - hyper parameters
+    - early stoping, schedule learning rate
   - vanishing gradient, why?
     - relu activation function
   - cnn, rnn, lstm
