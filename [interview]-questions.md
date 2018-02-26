@@ -58,8 +58,8 @@
   - hyper parameters
     - epoch(early stoping), schedule learning rate, regularization factor, mini-batch size
   - variation of gradient descent
-    - Hessian technique
-    - momentum-based gradient descent
+    - Hessian technique(gradient of gradient)
+    - momentum-based gradient descent(velocity)
   - vanishing gradient, why?
     - relu activation function
   - cnn, rnn, lstm
