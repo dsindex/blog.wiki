@@ -55,14 +55,11 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 
 ### mathematics
 
-- BP1
+- BP1 ~ BP4
 ![nn_1](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_1.jpeg)
 ![nn_2](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_2.jpeg)
-- BP2
 ![nn_3](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_3.jpeg)
-- BP3, BP4
 ![nn_4](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_4.jpeg)
-- BP1 ~ 4(four equations)
 ![four_equation](https://raw.githubusercontent.com/dsindex/blog/master/images/four_equation.png)
 - cross entropy loss
 ![cross_entropy_loss](https://raw.githubusercontent.com/dsindex/blog/master/images/cross_entropy_loss.png)
@@ -70,6 +67,8 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 - [derivative of softmax function](https://eli.thegreenplace.net/2016/the-softmax-function-and-its-derivative/)
 ![nn_5](https://raw.githubusercontent.com/dsindex/blog/master/images/nn_5.jpeg)
 - [softplus function](https://sefiks.com/2017/08/11/softplus-as-a-neural-networks-activation-function/)
+- regularization
+![regularization](https://raw.githubusercontent.com/dsindex/blog/master/images/regularization.jpeg)
 
 ### matrix calculus you need for deep learning
 
