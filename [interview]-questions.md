@@ -56,7 +56,7 @@
   - weight initialization
     - why do we prefer sharpened truncated normal distribution?
   - hyper parameters
-    - early stoping, schedule learning rate
+    - epoch(early stoping), schedule learning rate, regularization factor, mini-batch size
   - vanishing gradient, why?
     - relu activation function
   - cnn, rnn, lstm
