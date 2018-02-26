@@ -7,7 +7,7 @@
   - syntactic parsing
   - semantic parsing
 
-- algorithm 
+- algorithm
   - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
   - 주어진 string을 역순으로 출력하는 코드 작성
   - quick sort와 heap sort의 차이점 설명. in-place 알고리즘이란?
@@ -19,13 +19,19 @@
   - viterbi algorithm 코딩
     - POS 태깅, 띄어쓰기 등등
 
+- simple coding
+  - strcat, str reverse
+  - tree에서 common ancestor
+  - atoi
+  - utf-8 string에서 n-gram 생성
+
 - machine learning
   - 중심극한정리(central limit theorem)?
   - why sample mean is unbiased estimator? 어째서 sample mean이 global mean의 unbiased estimator인가?
   - bayesian 정리
     - prior, evidence, likelihood, posterior, maximum likelihood, maximum a posteriori
     - likelihood와 probability의 차이점?
-  - entropy, relative entropy, mutual information
+  - entropy, relative entropy, cross entropy, mutual information
   - naive bayes와 hidden markov model의 차이점?
   - maximum entropy model과 conditional random field의 차이점?
   - hidden markov model을 crf로 표현한다면?
@@ -34,37 +40,27 @@
     - RNN에서 label bias가 생기는 문제
   - beam search와 viterbi search 차이점
     - best first search는?
+  - precision, recall, f-measure, accuracy
   - support vector machine, decision tree, random forest
   - linear/logistic/multinomial logistic regression
   - multi layer perceptron
-  - sigmoid 미분, relu
+  - sigmoid derivative
   - softmax
+    - softmax derivative
     - 언제 문제가 되는가?
-    - hierarchical softmax, negative sampling
+    - hierarchical softmax and negative sampling
   - cost function
-  - cnn, rnn
-  - vanishing gradient
-  - regularization, dropout
-  - lstm
-  - seq2seq model with attention
+  - learning slow down problem, why?
+  - overfitting, underfitting
+    - regularization, dropout
+  - vanishing gradient, why?
+  - cnn, rnn, lstm
+  - attention
   - language model
   - word2vec
     - k-nearest neighbor
       - fast version?
-    - subword information을 이용하면?
-
-- simple coding
-  - strcat, str reverse
-  - tree에서 common ancestor
-  - atoi
-  - utf-8 string에서 n-gram 생성
-
-- system implementation
-  - python, c/c++, go
-  - web server, api
-  - relational db, nosql db
-  - hadoop, pig, spark
-  - tensorflow
+    - subword information을 이용하려면?
 
 - other question list
   - [ace the coding interview every time](https://www.linkedin.com/pulse/20141120061048-6976444-ace-the-coding-interview-every-time)
