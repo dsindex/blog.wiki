@@ -67,8 +67,9 @@
   - language model
   - word2vec
     - k-nearest neighbor
-      - fast version?
+      - how to implement?
     - subword information을 이용하려면?
+    - lookup-based word embedding과 RNN-based LM word embedding의 차이
 
 - other question list
   - [ace the coding interview every time](https://www.linkedin.com/pulse/20141120061048-6976444-ace-the-coding-interview-every-time)
