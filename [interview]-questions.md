@@ -10,6 +10,7 @@
 - algorithm
   - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
   - 주어진 string을 역순으로 출력하는 코드 작성
+  - BST 순회(http://minjang.github.io/2016/05/03/finding-subtle-mistake/)
   - quick sort와 heap sort의 차이점 설명. in-place 알고리즘이란?
   - btree, trie, hash
   - BM
