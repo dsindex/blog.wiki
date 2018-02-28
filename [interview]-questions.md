@@ -43,6 +43,8 @@
     - best first search는?
   - precision, recall, f-measure, accuracy
   - support vector machine, decision tree, random forest
+  - linear algebra
+    - eigen vector, eigen value, SVD
   - linear/logistic/multinomial logistic regression
   - multi layer perceptron
   - sigmoid derivative
