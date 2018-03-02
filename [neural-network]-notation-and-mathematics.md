@@ -69,6 +69,8 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 - [softplus function](https://sefiks.com/2017/08/11/softplus-as-a-neural-networks-activation-function/)
 - regularization
 ![regularization](https://raw.githubusercontent.com/dsindex/blog/master/images/regularization.jpeg)
+- convolutional neural network
+![conv_1](https://raw.githubusercontent.com/dsindex/blog/master/images/conv_1.jpeg)
 
 ### matrix calculus you need for deep learning
 
