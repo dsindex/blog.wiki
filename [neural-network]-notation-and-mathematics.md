@@ -71,7 +71,7 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 ![regularization](https://raw.githubusercontent.com/dsindex/blog/master/images/regularization.jpeg)
 - convolutional neural network
 ![conv_1](https://raw.githubusercontent.com/dsindex/blog/master/images/conv_1.jpeg)
-```
+```python
 def weight_variable(shape):
         initial = tf.truncated_normal(shape, stddev=0.1)
         return tf.Variable(initial)
