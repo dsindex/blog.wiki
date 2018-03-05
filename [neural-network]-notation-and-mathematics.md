@@ -112,9 +112,11 @@ h_pool2 = max_pool_2x2(h_conv2)                          # 14 x 14 x 64 -> 7 x 7
   - 이런 feature map이 64개이므로 [14, 14, 64]가 최종적인 output tensor
   - 즉, receptive field가 3차원이 된다는 점에서 차이가 있음
   - 그런데 어째서 tf.nn.conv2d()일까?
+    https://stackoverflow.com/a/44628011/2289445
     https://www.tensorflow.org/api_docs/python/tf/nn/conv2d
 
 * max-pooling은 보통 하나의 feature map에 대해서만 적용되어, 3차원으로 적용하지는 않는다.
+  그래서, conv 이후 channel의 크기는 같고 width, height만 다름.
 ```
 
 ### matrix calculus you need for deep learning
