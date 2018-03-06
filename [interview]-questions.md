@@ -68,6 +68,7 @@
   - cnn
     - what is convolutional operator?
     - differences b/w conv1d, conv2d, conv3d
+    - why does each filters learn different features?
   - rnn
   - lstm
   - attention
