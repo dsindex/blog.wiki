@@ -1,7 +1,7 @@
 - references
-  - https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/
-  - http://jtoday.tistory.com/m/75
-  - https://machinelearningmastery.com/develop-n-gram-multichannel-convolutional-neural-network-sentiment-analysis/?utm_content=bufferde1df&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer
-  - https://arxiv.org/pdf/1408.5882.pdf
-  - https://stackoverflow.com/questions/42883547/what-do-you-mean-by-1d-2d-and-3d-convolutions-in-cnn/44628011
-  - https://www.quora.com/Why-does-each-filter-learn-different-features-in-a-convolutional-neural-network
+  - [intuitive explanation of CNN](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/)
+  - [CNN tutorial in Korean](http://jtoday.tistory.com/m/75)
+  - [develop ngram multichannel CNN for sentiment analysis](https://machinelearningmastery.com/develop-n-gram-multichannel-convolutional-neural-network-sentiment-analysis/?utm_content=bufferde1df&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
+  - [Convolutional Neural Networks for Sentence Classification](https://arxiv.org/pdf/1408.5882.pdf)
+  - [what do you mean by conv1d, conv2d, conv3d in CNN](https://stackoverflow.com/questions/42883547/what-do-you-mean-by-1d-2d-and-3d-convolutions-in-cnn/44628011)
+  - [why does each filter learn different features in CNN](https://www.quora.com/Why-does-each-filter-learn-different-features-in-a-convolutional-neural-network)
