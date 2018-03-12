@@ -4,7 +4,7 @@
   - [sequence tagging with tensorflow](https://guillaumegenthial.github.io/sequence-tagging-with-tensorflow.html)
   - [TRAINING RNNS AS FAST AS CNNS](https://arxiv.org/pdf/1709.02755.pdf)
   - [NEURAL SPEED READING VIA SKIM-RNN](https://arxiv.org/pdf/1711.02085.pdf)
-  - seq2seq
+  - seq2seq autoencoders
     - [building autoencoders in keras](https://blog.keras.io/building-autoencoders-in-keras.html)
     - [simple seq2seq autoencoder with tensorflow](https://github.com/beld/Tensorflow-seq2seq-autoencoder/blob/master/simple_seq2seq_autoencoder.py)
     - [simple dynamic seq2seq](https://github.com/ematvey/tensorflow-seq2seq-tutorials/blob/master/1-seq2seq.ipynb)
