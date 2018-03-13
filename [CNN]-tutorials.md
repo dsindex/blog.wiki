@@ -5,3 +5,4 @@
   - [Convolutional Neural Networks for Sentence Classification](https://arxiv.org/pdf/1408.5882.pdf)
   - [what do you mean by conv1d, conv2d, conv3d in CNN](https://stackoverflow.com/questions/42883547/what-do-you-mean-by-1d-2d-and-3d-convolutions-in-cnn/44628011)
   - [why does each filter learn different features in CNN](https://www.quora.com/Why-does-each-filter-learn-different-features-in-a-convolutional-neural-network)
+  - [keras.js](https://transcranial.github.io/keras-js/#/)
