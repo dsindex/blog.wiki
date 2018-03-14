@@ -1,0 +1,2 @@
+- [unsupervised document embedding with CNNs](https://arxiv.org/pdf/1711.04168.pdf)
+  - [Language Modeling with Gated Convolutional Networks](https://arxiv.org/pdf/1612.08083.pdf)
