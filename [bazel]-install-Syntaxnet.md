@@ -50,7 +50,7 @@ $ cd -
 $ ./bazel-0.2.2b-installer-linux-x86_64.sh --prefix=${HOME}/bazel-0.2.2b --bazelrc=${HOME}/bazel-0.2.2b/lib/bazel/etc/bazelrc
 ```
 
-- bashrc
+- bashrc for bazel 0.2.2b
 ```
 # bazel
 source ${HOME}/.bazel/bin/bazel-complete.bash
@@ -60,4 +60,15 @@ export PATH=${HOME}/bin:${PATH}
 #BAZEL_HOME=${HOME}/bazel-0.2.2b
 #source ${BAZEL_HOME}/lib/bazel/bin/bazel-complete.bash
 #export PATH=${BAZEL_HOME}/bin:${PATH}
+```
+
+- bazel 0.11.1
+```
+# install bazel 0.11.1 in CentOS
+$ curl -OL https://github.com/bazelbuild/bazel/releases/download/0.11.1/bazel-0.11.1-installer-linux-x86_64.sh
+$ chmod +x bazel-0.11.1-installer-linux-x86_64.sh
+$ cd ~
+$ mkdir bazel-0.11.1
+$ cd -
+$ ./bazel-0.11.1-installer-linux-x86_64.sh --prefix=${HOME}/bazel-0.11.1 --user
 ```
