@@ -8,3 +8,4 @@
     - [building autoencoders in keras](https://blog.keras.io/building-autoencoders-in-keras.html)
     - [simple seq2seq autoencoder with tensorflow](https://github.com/beld/Tensorflow-seq2seq-autoencoder/blob/master/simple_seq2seq_autoencoder.py)
     - [simple dynamic seq2seq](https://github.com/ematvey/tensorflow-seq2seq-tutorials/blob/master/1-seq2seq.ipynb)
+  - [Character-Level Language Model](https://towardsdatascience.com/character-level-language-model-1439f5dd87fe)
