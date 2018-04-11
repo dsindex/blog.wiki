@@ -40,7 +40,7 @@
 ```
 # span and dependency types for Sejong corpus
 
-[spans]
+[entities]
 
 EC
 EF
@@ -83,29 +83,14 @@ XSV
 
 [relations]
 
-# TODO: real arg constraints
-AP Arg1:Span, Arg2:Span
-DP Arg1:Span, Arg2:Span
-L Arg1:Span, Arg2:Span
-MOD Arg1:Span, Arg2:Span
-NP Arg1:Span, Arg2:Span
-NP_AJT Arg1:Span, Arg2:Span
-NP_CMP Arg1:Span, Arg2:Span
-NP_CNJ Arg1:Span, Arg2:Span
-NP_MOD Arg1:Span, Arg2:Span
-NP_OBJ Arg1:Span, Arg2:Span
-NP_SBJ Arg1:Span, Arg2:Span
-R Arg1:Span, Arg2:Span
-ROOT Arg1:Span, Arg2:Span
-VNP_MOD Arg1:Span, Arg2:Span
-VP Arg1:Span, Arg2:Span
-VP_AJT Arg1:Span, Arg2:Span
-VP_CMP Arg1:Span, Arg2:Span
-VP_MOD Arg1:Span, Arg2:Span
-X Arg1:Span, Arg2:Span
-X_CMP Arg1:Span, Arg2:Span
-X_CNJ Arg1:Span, Arg2:Span
-X_OBJ Arg1:Span, Arg2:Span
+# TODO: you need to make all possible combination.
+...
+MOD Arg1:ETN, Arg2:NNG
+NP Arg1:NNG, Arg2:NNG
+NP_AJT Arg1:NNG, Arg2:NNG
+...
+X_OBJ Arg1:NNG, Arg2:NNG
+...
 
 [events]
 
