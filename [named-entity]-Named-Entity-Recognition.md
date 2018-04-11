@@ -45,8 +45,9 @@
       - [Embed, encode, attend, predict: The new deep learning formula for state-of-the-art NLP models](https://explosion.ai/blog/deep-learning-formula-nlp)
       - sequence tagging with biLSTM-attention
       ![bilstm_multi_head_attention](https://raw.githubusercontent.com/dsindex/dsindex.github.io/master/images/bilstm_multi_head_attention.jpg)
-      - [attentive sequnce model](https://arxiv.org/pdf/1801.00625.pdf)
-        - applied self-attention
+      - [attentive sequnce model(using self-attention)](https://arxiv.org/pdf/1801.00625.pdf)
+      ![self-attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
+      ![self-attention-map](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention-map.png)
 
 - References
   - [Optimal Hyperparameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
