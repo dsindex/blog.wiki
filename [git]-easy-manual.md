@@ -3,18 +3,6 @@
 - [git diff using vimdiff](http://stackoverflow.com/a/3713803)
 - branch work
 ```
-1. 
-fork -> branch -> work -> pull request -> delete branch
-
-$ git clone git@github.com:myname/XXX.git
-$ git remote -v
-$ git remote add upstream git@github.com:srcname/XXX.git
-$ git remote -v
-$ git fetch upstream
-$ git checkout master
-$ git merge upstream/master
-
-2. 
 * branch 만들기
 $ git clone git@github.com:username/XXX.git
 $ git checkout -b dev
