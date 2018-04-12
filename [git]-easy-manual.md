@@ -18,8 +18,10 @@ $ git merge upstream/master
 $ git clone git@github.com:username/XXX.git
 $ git checkout -b dev
 $ git push origin dev
+
 * modification
 * pull request
-$ git merge master
 
+$ git branch --set-upstream-to=origin/master dev
+$ git pull
 ```
