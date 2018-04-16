@@ -13,7 +13,7 @@ DESTDIR=/data1/user/unit/install/ make install
 
 mkdir conf
 mkdir www
-vi conf/start.json conf/wsgi.json
+vi conf/start.json
 
 cd install/sbin
 ./unitd --modules ../build --state ../build
