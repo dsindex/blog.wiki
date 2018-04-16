@@ -21,7 +21,7 @@ cd install/sbin
 cd ../
 curl -X PUT -d @/data1/user/unit/conf/start.json --unix-socket /data1/user/unit/install/sbin/control.unit.sock http://localhost/
 
-curl --unix-socket /data1/user/unit/install/sbin/control.unit.sock http://localhost:8300
+curl --unix-socket /data1/user/unit/install/sbin/control.unit.sock http://localhost/
 
 http://localhost:8300/
 
