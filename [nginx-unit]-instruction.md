@@ -13,7 +13,7 @@ DESTDIR=/data1/user/unit/install/ make install
 
 mkdir conf
 mkdir www
-vi conf/start.json conf/wiki.json
+vi conf/start.json conf/wsgi.json
 
 cd install/sbin
 ./unitd --modules ../build --state ../build
@@ -26,3 +26,5 @@ curl --unix-socket /data1/user/unit/install/sbin/control.unit.sock http://localh
 http://localhost:8300/
 
 ```
+
+- [nginx unit example](https://github.com/timtegeler/nginx-unit-example)
