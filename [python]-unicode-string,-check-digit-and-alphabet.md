@@ -43,3 +43,7 @@ def is_korean_chr(chr_u) :
         if 'HANGUL' in unicodedata.name(chr_u) : return True
     return False
 ```
+
+* encode(unicode string -> utf-8 bytes seq)
+  decode(utf-8 bytes seq -> unicode string)
+* ref : https://stackoverflow.com/questions/6224052/what-is-the-difference-between-a-string-and-a-byte-string#31322359
