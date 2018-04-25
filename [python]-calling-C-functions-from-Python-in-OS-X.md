@@ -137,3 +137,10 @@ runtime에 적절하게 처리되었다는 의미.
 ```
 - [c extention for python3](http://python3porting.com/cextensions.html)
   - [Porting Extension Modules to Python 3](https://docs.python.org/3/howto/cporting.html)
+  ```
+  python3(unicode)
+  -> c extension(utf8)
+  -> python3(unicode)
+  이 변환 과정은 자동이므로 기존에 python2를 위해 개발된
+  c extension code를 그대로 활용 가능
+  ```
