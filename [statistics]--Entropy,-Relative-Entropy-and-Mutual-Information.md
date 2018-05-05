@@ -98,6 +98,7 @@
 
 * [cross-entropy](https://en.wikipedia.org/wiki/Cross_entropy)
 * [perplexity](https://en.wikipedia.org/wiki/Perplexity)
+* [language model perplexity](http://www.cs.columbia.edu/~mcollins/lm-spring2013.pdf)
 * 정의를 읽어보면, KL distance와 cross-entropy는 비슷하면서도 다르다는 것을 알 수 있다. 또한, 학습데이터(sample)로 학습한 어떤 모델 q와 empirical distribution p' 사이의 cross-entropy를 어떻게 계산하는 지도 알 수 있음.
 ```
 하나의 sample에 대해서(예, { 비, 눈, 우박, 눈, 눈, 비 } ) : 
