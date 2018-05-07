@@ -17,6 +17,7 @@
       - [tagger(theano)](https://github.com/glample/tagger/blob/master/README.md)
       - [NeuroNER(tensorflow, python3.5)](https://github.com/Franck-Dernoncourt/NeuroNER)
       - [sequence_tagging(tensorflow)](https://github.com/guillaumegenthial/sequence_tagging)
+        - recommended
     - references
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
       - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
