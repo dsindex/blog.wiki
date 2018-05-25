@@ -1,10 +1,10 @@
 - attention
   - [mathematical definition enough for understanding concepts](https://arxiv.org/pdf/1709.04696.pdf)
+  ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
+  ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
     - score / alignment function
       - additive attention(MLP attention)
       - multiplicative attention(dot-product attention)
-    ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
-    ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
   - [(tutorial) Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
   - [(tutorial) Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
   - [(tutorial) Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.WwZrNlOFPUI)
