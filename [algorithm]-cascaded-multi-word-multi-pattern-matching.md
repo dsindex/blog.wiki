@@ -46,7 +46,7 @@ b c d e
 e f
 ```
 
-- 생성된 모든 column에 대해 AC(Aho-Corasick)를 빌드하고, 원본 패턴 파일도 TRIE로 만든다. 원본 패턴이 필요한 이유는 matching 결과를 validation에 필요하기 때문이다.
+- 생성된 모든 column에 대해 AC(Aho-Corasick)를 빌드하고, 원본 패턴 파일도 TRIE로 만든다. 원본 패턴이 필요한 이유는 matching 결과를 validation 할 때 필요하기 때문이다.
 
 - code snippet
 ```c++
