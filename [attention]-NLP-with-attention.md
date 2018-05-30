@@ -2,11 +2,16 @@
   - [mathematical definition from](https://arxiv.org/pdf/1709.04696.pdf)
   ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
   ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
-  - attention은 c, x(i), vector x를 가지고 정의된다. 즉, c가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), c)를 어떻게 정의하는 지가 중요하다.
+  - attention은 q, x(i), vector x를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
   - score / alignment function
     - additive attention(MLP attention)
-      
+      - sigmoid(M1 * x(i) + M2 * q) = d-dimension
+      - 여기에 d-dimension w를 transpose해서 곱하면 scalar value 하나가 나온다.
+      - 수식이 MLP 형태라서 MLP attention이라고 부르기도 한다.
     - multiplicative attention(dot-product attention)
+      - M1 * x(i), M2 * q
+      - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
+      - cosine similarity 혹은 dot-product attention이라고도 한다.
   - [(tutorial) Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
   - [(tutorial) Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
   - [(tutorial) Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.WwZrNlOFPUI)
