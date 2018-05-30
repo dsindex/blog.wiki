@@ -12,6 +12,10 @@
       - M1 * x(i), M2 * q
       - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
       - cosine similarity 혹은 dot-product attention이라고도 한다.
+  - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
+    - z(i)는 기본적으로 scalar value
+    - z(i)는 softmax 연산으로 정규화된 이후, x(i)에 곱해져서 사용된다.
+      - d-dimension x(i)의 모든 element에 z(i)가 곱해져서 ‘broadcasted’라고 언급됨.
   - [(tutorial) Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
   - [(tutorial) Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
   - [(tutorial) Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.WwZrNlOFPUI)
