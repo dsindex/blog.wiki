@@ -1,4 +1,4 @@
-- Attention
+### Attention
   - mathematical definition [from](https://arxiv.org/pdf/1709.04696.pdf)
   ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
   ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
