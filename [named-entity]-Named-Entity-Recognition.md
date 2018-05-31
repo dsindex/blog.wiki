@@ -38,7 +38,7 @@
       ![ner_attention_math1](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math1.jpg)
       ![ner_attention_math2](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math2.jpg)
       - [Sequence To Sequence Attention Models In DyNet](https://talbaumel.github.io/attention/)
-      ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.jpg)
+      ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
       - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
       ![self_attention](https://raw.githubusercontent.com/dsindex/dsindex.github.io/master/images/self_attention.png)
       - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf)
