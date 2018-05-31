@@ -6,6 +6,7 @@
     - score / alignment function
       - additive attention(MLP attention)
         - sigmoid(M1 * x(i) + M2 * q) = d-dimension
+          - sigmoid 대신 tanh를 사용하는 경우도 많다.
         - 여기에 d-dimension w를 transpose해서 곱하면 scalar value 하나가 나온다.
         - 수식이 MLP 형태라서 MLP attention이라고 부르기도 한다.
       - multiplicative attention(dot-product attention)
@@ -23,6 +24,8 @@
     ![multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multiplicative_attention.png)
 
   - [(tutorial) Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
+    - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
+    ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.jpg)
 
   - [(tutorial) Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.WwZrNlOFPUI)
 
