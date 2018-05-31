@@ -2,7 +2,7 @@
   - mathematical definition [from](https://arxiv.org/pdf/1709.04696.pdf)
   ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
   ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
-    - attention은 q, x(i), vector x를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
+    - attention은 q, x(i), vector x(길이가 n)를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
     - score / alignment function
       - additive attention(MLP attention)
         - sigmoid(M1 * x(i) + M2 * q) = d-dimension
@@ -15,8 +15,16 @@
         - cosine similarity 혹은 dot-product attention이라고도 한다.
     - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
       - z(i)는 기본적으로 scalar value
-      - z(i)는 softmax 연산으로 정규화된 이후, x(i)에 곱해져서 사용된다.
-      - d-dimension x(i)의 모든 element에 z(i)가 곱해져서 ‘broadcasted’라고 언급됨.
+      - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
+      - a(i)는 보통 x(i)에 곱해져서 사용된다. 즉, x(i)가 q와의 관련도에 따라서 rescale 된다고 이해하면 편하다.
+      - a(i) * x(i) = x’(i)라고 하자.
+      - d-dimension x(i)의 모든 element에 a(i)가 곱해져서 ‘broadcasted’라고 언급됨.
+      - downstream application에서는 
+        - x’(i) 각각을 사용
+        - 혹은 n개의 x’(i)를 더해서 하나의 d-dimension s를 사용
+          - sentence embedding으로도 간주된다.
+        - 혹은 사이즈가 n인 vector x’ 자체를 사용
+          - rescaled vector of x w.r.t attention to q
 
   - [(tutorial) Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
     - attention 개념과 additive / multiplicative attention 관련 이미지가 인상적이다. 앞서 설명한 정의 부분과 비교해보면 이해하기 좋다.
@@ -25,6 +33,7 @@
 
   - [(tutorial) Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
     - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
+    - decoding 할 때, 입력 중 하나로 앞서 설명한 vector x’을 사용했다고 보면 된다.
     ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
 
   - [(tutorial) Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.WwZrNlOFPUI)
