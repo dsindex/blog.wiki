@@ -16,8 +16,14 @@
       - z(i)는 기본적으로 scalar value
       - z(i)는 softmax 연산으로 정규화된 이후, x(i)에 곱해져서 사용된다.
       - d-dimension x(i)의 모든 element에 z(i)가 곱해져서 ‘broadcasted’라고 언급됨.
+
   - [(tutorial) Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
+    - attention 개념과 additive / multiplicative attention 관련 이미지가 인상적이다. 앞서 설명한 정의 부분과 비교해보면 이해하기 좋다.
+    ![additive_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/additive_attention.png)
+    ![multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multiplicative_attention.png)
+
   - [(tutorial) Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
+
   - [(tutorial) Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.WwZrNlOFPUI)
 
 ### Self-Attention
@@ -27,6 +33,7 @@
     - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
     - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
     - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
+
   - time-invariant
     - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
     - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
@@ -37,7 +44,9 @@
 
 ### Multi-Headed Attention
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
+
   - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
+
   - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
 
 ### Re-Attention
