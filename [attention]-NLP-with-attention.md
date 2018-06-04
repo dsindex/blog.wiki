@@ -41,11 +41,12 @@
       - decoding 할 때, 입력 중 하나로 앞서 설명한 vector x’을 사용했다고 보면 된다.
         ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
     - [Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#scaled-dot-product-attention)
+      ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
       - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다. 
       - query는 앞서 설명한 q, key는 x(i), value는 M1/M2를 하나로 묶었다고 이해하면 편하다. 
         - 즉, f(query, key) = <query,key> * value
         - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V
-        ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
+        
 
 ### Self-Attention
   - time-variant
