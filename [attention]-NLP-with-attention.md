@@ -6,12 +6,14 @@
         ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
     - score / alignment function
       - additive attention(MLP attention)
-        - sigmoid(M1 * x(i) + M2 * q) = d-dimension
+        - sigmoid(W1 * x(i) + W2 * q) = d-dimension
           - sigmoid 대신 tanh를 사용하는 경우도 많다.
+          - W1, W2는 d by d matrix로 가정
         - 여기에 d-dimension w를 transpose해서 곱하면 scalar value 하나가 나온다.
         - 수식이 MLP 형태라서 MLP attention이라고 부르기도 한다.
       - multiplicative attention(dot-product attention)
-        - M1 * x(i), M2 * q
+        - W1 * x(i), W2 * q
+          - W1, W2는 d by d matrix로 가정
         - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
         - dot-product attention이라고도 한다.
       - [reference](https://arxiv.org/pdf/1709.04696.pdf)
