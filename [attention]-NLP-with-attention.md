@@ -1,7 +1,8 @@
 ### Attention
-  - mathematical definition from [this paper](https://arxiv.org/pdf/1709.04696.pdf)
+  - mathematical definition
     - attention은 q, x(i), vector x(길이가 n)를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
-    ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
+      - [reference](https://arxiv.org/pdf/1709.04696.pdf)
+      ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
     - score / alignment function
       - additive attention(MLP attention)
         - sigmoid(M1 * x(i) + M2 * q) = d-dimension
