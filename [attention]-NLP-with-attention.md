@@ -1,4 +1,5 @@
 ### Attention
+
   - mathematical definition
     - attention은 q, x(i), vector x(길이가 n)를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
       - [reference](https://arxiv.org/pdf/1709.04696.pdf)
@@ -16,7 +17,6 @@
       - [reference](https://arxiv.org/pdf/1709.04696.pdf)
         ![attention_def3](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def3.png)
     - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
-      ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
       - z(i)는 기본적으로 scalar value
       - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
       - a(i)는 보통 x(i)에 곱해져서 사용된다. 즉, x(i)가 q와의 관련도에 따라서 rescale 된다고 이해하면 편하다.
@@ -28,6 +28,8 @@
           - sentence embedding으로도 간주된다.
         - 혹은 사이즈가 n인 vector x’ 자체를 사용
           - rescaled vector of x w.r.t attention to q
+      - [reference](https://arxiv.org/pdf/1709.04696.pdf)
+        ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
 
   - [(tutorial) Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
     - attention 개념과 additive / multiplicative attention 관련 이미지가 인상적이다. 앞서 설명한 정의 부분과 비교해보면 이해하기 좋다.
