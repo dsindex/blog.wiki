@@ -8,12 +8,12 @@
       - additive attention(MLP attention)
         - sigmoid(W1 * x(i) + W2 * q) = d-dimension
           - sigmoid 대신 tanh를 사용하는 경우도 많다.
-          - W1, W2는 d by d matrix로 가정
+          - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
         - 여기에 d-dimension w를 transpose해서 곱하면 scalar value 하나가 나온다.
         - 수식이 MLP 형태라서 MLP attention이라고 부르기도 한다.
       - multiplicative attention(dot-product attention)
         - W1 * x(i), W2 * q
-          - W1, W2는 d by d matrix로 가정
+          - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
         - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
         - dot-product attention이라고도 한다.
       - [reference](https://arxiv.org/pdf/1709.04696.pdf)
@@ -22,7 +22,8 @@
       - z(i)는 기본적으로 scalar value
       - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
       - a(i)는 보통 x(i)에 곱해져서 사용된다. 즉, x(i)가 q와의 관련도에 따라서 rescale 된다고 이해하면 편하다.
-      - a(i) * x(i) = x’(i)라고 하자.
+      - a(i) @ x(i) = x’(i)라고 하자.
+        - @ : element-wise multiplication
       - d-dimension x(i)의 모든 element에 a(i)가 곱해져서 ‘broadcasted’라고 언급됨.
       - downstream application에서는 
         - x’(i) 각각을 사용
@@ -45,9 +46,16 @@
     - [Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#scaled-dot-product-attention)
       ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
       - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다. 
-      - query는 앞서 설명한 q, key는 x(i), value는 M1/M2를 하나로 묶었다고 이해하면 편하다. 
+      - query는 앞서 설명한 q, key는 x(i), value는 W1/W2를 하나로 묶었다고 이해하면 편하다.
         - 즉, f(query, key) = <query,key> * value
-        - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V
+        - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다. decoder timestep이 n, encoder timestep이 m이라고 하면 :
+          - Q : n x d
+          - K : m x d
+          - V : m x m
+          - Q * K(T) / root(d) : n x m, scaled
+          - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
+          - softmax(Q * K(T) / root(d)) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
+          - 실제 학습되는 것은 V matrix
         
 
 ### Self-Attention
