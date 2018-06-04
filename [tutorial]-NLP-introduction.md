@@ -1,0 +1,1 @@
+- [Natural Language Processing, by Jocob Eisenstein](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf)
