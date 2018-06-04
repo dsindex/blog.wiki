@@ -2,7 +2,7 @@
   - mathematical definition from [this paper](https://arxiv.org/pdf/1709.04696.pdf)
     ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
     - attention은 q, x(i), vector x(길이가 n)를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
-    ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
+    ![attention_def3](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def3.png)
     - score / alignment function
       - additive attention(MLP attention)
         - sigmoid(M1 * x(i) + M2 * q) = d-dimension
@@ -13,7 +13,7 @@
         - M1 * x(i), M2 * q
         - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
         - cosine similarity 혹은 dot-product attention이라고도 한다.
-    ![attention_def3](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def3.png)
+    ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
     - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
       - z(i)는 기본적으로 scalar value
       - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
