@@ -44,9 +44,13 @@
 - [Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
   - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
   - decoding 할 때, ```입력 중 하나로 앞서 설명한 vector x’을 사용```했다고 보면 된다.
+
     ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
+
 - [Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#scaled-dot-product-attention)
+
   ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
+
   - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다. 
   - query는 앞서 설명한 q, key는 x(i), value는 W1/W2를 하나로 묶었다고 이해하면 편하다.
     - 즉, f(query, key) = <query,key> * value
