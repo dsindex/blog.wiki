@@ -72,6 +72,7 @@
   - time-variant
     - paper
       - [An Attentive Sequence Model for Adverse Drug Event Extraction from Biomedical Text](https://arxiv.org/pdf/1801.00625.pdf)
+      ![self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
       - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
       - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
       - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
