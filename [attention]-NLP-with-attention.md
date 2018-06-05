@@ -16,6 +16,7 @@
           - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
         - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
         - dot-product attention이라고도 한다.
+        - additive attention의 성능이 일반적으로 좀 더 좋다고 알려져 있지만, 메모리 사용량과 GPU에서 계산 최적화 등을 고려하면 multiplicative attention이 좀더 효과적이다. 
       - [reference](https://arxiv.org/pdf/1709.04696.pdf)
         ![attention_def3](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def3.png)
     - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
@@ -56,7 +57,9 @@
           - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
           - softmax(Q * K(T) / root(d)) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
           - 실제 학습되는 것은 V matrix
-        
+      - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 attention vector z 혹은 normalized attention vector a를 계산할 때를 생각해보자.
+        - d-dimension q, vector x 전체에 대해 한번에 계산하면
+          - a = softmax((W1*x)(T) * (W2*q)) : n x 1, column을 따라서 softmax
 
 ### Self-Attention
   - time-variant
