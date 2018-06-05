@@ -161,7 +161,7 @@
 - 아래 그림에서 보면, 이전 t-1 layer에서 계산된 similarity matrix를 가지고 계산한 값을 현재 t layer의 attention을 계산할 때 더해주는 부분을 볼 수 있는데, 이 부분이 re-attention이다. 
 
 ![re_attention_1](https://raw.githubusercontent.com/dsindex/blog/master/images/re_attention_1.png)
-![re_attention_2](https://raw.githubusercontent.com/dsindex/blog/master/images/re_attention_1.png)
+![re_attention_2](https://raw.githubusercontent.com/dsindex/blog/master/images/re_attention_2.png)
 
 - paper
   - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
