@@ -105,6 +105,11 @@
     - Transformer 모델은 번역을 위해서 만들어졌지만, 이 논문처럼 sequence labeling 문제를 위해서도 사용 가능하다. 차용한 부분은 Transformer의 encoder 부분에서 사용된 multi-headed self-attention 기법인데, LSTM을 대체하기 위해서 'FNN + self-attention with positional encoding' block을 10개 정도 쌓아 올렸다. LSTM이 조금 느리긴 하지만, single layer로도 훌륭한 성능을 보인다는 것이 역으로 증명되는 케이스라고 할 수 있다.
 
   - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
+    - 지금까지는 sequence labeling, translation 등에서 사용되는 attention을 살펴봤는데, 이 논문에서는 machine reading comprehension에서 사용되는 attention에 대해 잘 설명하고 있다. 
+    - self-attention에서 사용되는 attention function
+      - multiplicative attention
+      - f(v,u) = relu(W1 * v) * relu(W2 * u)
+      - V, U에 대해 matrix 연산하면 n x m similarity matrix가 구해지는 과정도 앞서 설명한 내용을 참조하면 이해하기 편하다. 
 
 ### time-invariant
 
