@@ -108,8 +108,11 @@
     - 지금까지는 sequence labeling, translation 등에서 사용되는 attention을 살펴봤는데, 이 논문에서는 machine reading comprehension에서 사용되는 attention에 대해 잘 설명하고 있다. 
     - self-attention에서 사용되는 attention function
       - multiplicative attention
-      - f(v,u) = relu(W1 * v) * relu(W2 * u)
-      - V, U에 대해 matrix 연산하면 n x m similarity matrix가 구해지는 과정도 앞서 설명한 내용을 참조하면 이해하기 편하다. 
+      - f(v,u) = relu(W1 * v)(T) * relu(W2 * u)
+        - W1, W2 : p x 2d (p는 임의의 dimension 값)
+      - V, U vector의 모든 원소 v,u에 대해서 f(v,u)를 계산한 결과 : n x m similarity matrix E
+        - 한번에 E를 계산하는 수식도 원소 v,u간 계산하는 수식과 똑같다. 
+        - E = relu(W1 * V)(T) * relu(W2 * U) : n x m matrix
 
 ### time-invariant
 
