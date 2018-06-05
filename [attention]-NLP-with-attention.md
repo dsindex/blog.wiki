@@ -98,9 +98,11 @@
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
   ![transformer_model](https://raw.githubusercontent.com/dsindex/blog/master/images/transformer_model.png)
     - Transformer의 구조를 보면, encoder/decoder 부분에서 self-attention을 여러층으로 쌓아서 사용하는 것을 볼 수 있다. 기존에 LSTM/GRU 등을 이용해서 context를 참조하던 방식은 현재 timestep에서 이전 timestep의 계산이 끝날 때까지 기다려야하는 문제가 있어서, 속도가 느린 문제가 있다. 이런 문제를 해결하기 위해서 attention machenism을 이용해서 RNN-free 구조로 변경하는 것이 논문의 핵심이라고 할 수 있다. 물론, 기존 RNN 정도의 성능을 보이려면 attention을 여러 layer로 쌓아야하고 temporal information을 다르게 하기 위해서 positional encoding을 추가해서 사용해야하지만, RNN과는 다르게 병렬처리가 가능하기 때문에 매우 빠른 학습이 가능하다.
-    - 그림에서는 'multi-headed attention'을 나와 있는데, 다음에 설명하겠지만 attention을 여러번 사용하는 구조라고 볼 수 있다. 여기서 encoder/decoder 단에서 attention은 multi-headed self-attention으로 이해하면 된다.
+    - 그림에서는 'multi-headed attention'을 나와 있는데, 다음에 설명하겠지만 attention을 여러번 사용하는 구조라고 볼 수 있다. 여기서 encoder/decoder 단에서 attention은 ```multi-headed self-attention```으로 이해하면 된다.
 
   - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
+  ![self_attention_with_fnn](https://raw.githubusercontent.com/dsindex/blog/master/images/self_attention_with_fnn.png)
+    - Transformer 모델은 번역을 위해서 만들어졌지만, 이 논문처럼 sequence labeling 문제를 위해서도 사용 가능하다. 차용한 부분은 Transformer의 encoder 부분에서 사용된 multi-headed self-attention 기법인데, LSTM을 대체하기 위해서 'FNN + self-attention with positional encoding' block을 10개 정도 쌓아 올렸다. LSTM이 조금 느리긴 하지만, single layer로도 훌륭한 성능을 보인다는 것이 역으로 증명되는 케이스라고 할 수 있다.
 
   - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
 
