@@ -59,7 +59,7 @@
           - ```실제 학습되는 것은 V matrix```
       - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 attention vector z 혹은 normalized attention vector a를 계산할 때를 생각해보자.
         - d-dimension q, vector x 전체에 대해 한번에 계산하면
-          - a = softmax((W1*x)(T) * (W2*q)) : n x 1, column을 따라서 softmax
+          - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
 
 ### Self-Attention
   - attention 정의를 살펴보면 score function f()의 파라미터는 x(i), q인데, 만약 q가 vector x에 있는 어떤 x(j)인 경우라면 어떨까? 이것은 vector x의 원소들 사이에서 어떤 연관성이 있는 지 계산하려고 할 때, 사용해볼만 할 것이다. 즉, dependency가 존재하는 경우라고 생각해도 된다. 따라서, 의미적으로 vector x 내부의 원소들 사이에서 정의되기 때문에 ```self-attention```이라고 부른다. 
