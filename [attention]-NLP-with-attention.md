@@ -62,20 +62,26 @@
           - a = softmax((W1*x)(T) * (W2*q)) : n x 1, column을 따라서 softmax
 
 ### Self-Attention
+  - attention 정의를 살펴보면 score function f()의 파라미터는 x(i), q인데, 만약 q가 vector x에 있는 어떤 x(j)인 경우라면 어떨까? 이것은 vector x의 원소들 사이에서 어떤 연관성이 있는 지 계산하려고 할 때, 사용해볼만 할 것이다. 즉, dependency가 존재하는 경우라고 생각해도 된다. 따라서, 의미적으로 vector x 내부의 원소들 사이에서 정의되기 때문에 self-attention이라고도 부른다. 
+    - score function : f(x(i), x(j))
+  - 
   - time-variant
-    - [An Attentive Sequence Model for Adverse Drug Event Extraction from Biomedical Text](https://arxiv.org/pdf/1801.00625.pdf)
-    - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
-    - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
-    - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
-    - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
+    - paper
+      - [An Attentive Sequence Model for Adverse Drug Event Extraction from Biomedical Text](https://arxiv.org/pdf/1801.00625.pdf)
+      - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
+      - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
+      - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
+      - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
 
   - time-invariant
-    - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
-    - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
-    - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
+    - paper
+      - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
+      - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
+      - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
 
 ### Multi-Dimensional Attention
-  - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
+  - paper
+    - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
 
 ### Multi-Headed Attention
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
