@@ -1,102 +1,110 @@
 ## Attention
 
-  ### mathematical definition
-    - attention은 q, x(i), vector x(길이가 n)를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
-      - [reference](https://arxiv.org/pdf/1709.04696.pdf)
-        ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
-    - score / alignment function
-      - ```additive attention(MLP attention)```
-        - sigmoid(W1 * x(i) + W2 * q) = d-dimension
-          - sigmoid 대신 tanh를 사용하는 경우도 많다.
-          - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
-        - 여기에 d-dimension w를 transpose해서 곱하면 scalar value 하나가 나온다.
-        - 수식이 MLP 형태라서 MLP attention이라고 부르기도 한다.
-      - ```multiplicative attention(dot-product attention)```
-        - W1 * x(i), W2 * q
-          - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
-        - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
-        - dot-product attention이라고도 한다.
-        - additive attention의 성능이 일반적으로 좀 더 좋다고 알려져 있지만, 메모리 사용량과 GPU에서 계산 최적화 등을 고려하면 multiplicative attention이 좀더 효과적이다. 
-      - [reference](https://arxiv.org/pdf/1709.04696.pdf)
-        ![attention_def3](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def3.png)
-    - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
-      - z(i)는 기본적으로 scalar value
-      - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
-      - a(i)는 보통 x(i)에 곱해져서 사용된다. 즉, x(i)가 q와의 관련도에 따라서 rescale 된다고 이해하면 편하다.
-      - a(i) @ x(i) = x’(i)라고 하자.
-        - @ : element-wise multiplication
-      - d-dimension x(i)의 모든 element에 a(i)가 곱해져서 ‘broadcasted’라고 언급됨.
-      - downstream application에서는 
-        - x’(i) 각각을 사용
-        - 혹은 n개의 x’(i)를 더해서 하나의 d-dimension s를 사용
-          - sentence embedding으로도 간주된다.
-        - 혹은 사이즈가 n인 vector x’ 자체를 사용
-          - rescaled vector of x w.r.t attention to q
-      - [reference](https://arxiv.org/pdf/1709.04696.pdf)
-        ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
+### mathematical definition
 
-  ### tutorial
-    - [Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
-      - attention 개념과 additive / multiplicative attention 관련 이미지가 인상적이다. 앞서 설명한 정의 부분과 비교해보면 이해하기 좋다.
-        ![additive_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/additive_attention.png)
-        ![multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multiplicative_attention.png)
-    - [Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
-      - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
-      - decoding 할 때, ```입력 중 하나로 앞서 설명한 vector x’을 사용```했다고 보면 된다.
-        ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
-    - [Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#scaled-dot-product-attention)
-      ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
-      - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다. 
-      - query는 앞서 설명한 q, key는 x(i), value는 W1/W2를 하나로 묶었다고 이해하면 편하다.
-        - 즉, f(query, key) = <query,key> * value
-        - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다. decoder timestep이 n, encoder timestep이 m이라고 하면 :
-          - Q : n x d
-          - K : m x d
-          - V : m x m
-          - Q * K(T) / root(d) : n x m, scaled
-          - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
-          - softmax(Q * K(T) / root(d)) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
-          - ```실제 학습되는 것은 V matrix```
-      - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 attention vector z 혹은 normalized attention vector a를 계산할 때를 생각해보자.
-        - d-dimension q, vector x 전체에 대해 한번에 계산하면
-          - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
+- attention은 q, x(i), vector x(길이가 n)를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
+  - [reference](https://arxiv.org/pdf/1709.04696.pdf)
+    ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
+- score / alignment function
+  - ```additive attention(MLP attention)```
+    - sigmoid(W1 * x(i) + W2 * q) = d-dimension
+      - sigmoid 대신 tanh를 사용하는 경우도 많다.
+      - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
+    - 여기에 d-dimension w를 transpose해서 곱하면 scalar value 하나가 나온다.
+    - 수식이 MLP 형태라서 MLP attention이라고 부르기도 한다.
+  - ```multiplicative attention(dot-product attention)```
+    - W1 * x(i), W2 * q
+      - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
+    - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
+    - dot-product attention이라고도 한다.
+    - additive attention의 성능이 일반적으로 좀 더 좋다고 알려져 있지만, 메모리 사용량과 GPU에서 계산 최적화 등을 고려하면 multiplicative attention이 좀더 효과적이다. 
+  - [reference](https://arxiv.org/pdf/1709.04696.pdf)
+    ![attention_def3](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def3.png)
+- vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
+  - z(i)는 기본적으로 scalar value
+  - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
+  - a(i)는 보통 x(i)에 곱해져서 사용된다. 즉, x(i)가 q와의 관련도에 따라서 rescale 된다고 이해하면 편하다.
+  - a(i) @ x(i) = x’(i)라고 하자.
+    - @ : element-wise multiplication
+  - d-dimension x(i)의 모든 element에 a(i)가 곱해져서 ‘broadcasted’라고 언급됨.
+  - downstream application에서는 
+    - x’(i) 각각을 사용
+    - 혹은 n개의 x’(i)를 더해서 하나의 d-dimension s를 사용
+      - sentence embedding으로도 간주된다.
+    - 혹은 사이즈가 n인 vector x’ 자체를 사용
+      - rescaled vector of x w.r.t attention to q
+  - [reference](https://arxiv.org/pdf/1709.04696.pdf)
+    ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
+
+### tutorial
+
+- [Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
+  - attention 개념과 additive / multiplicative attention 관련 이미지가 인상적이다. 앞서 설명한 정의 부분과 비교해보면 이해하기 좋다.
+    ![additive_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/additive_attention.png)
+    ![multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multiplicative_attention.png)
+- [Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
+  - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
+  - decoding 할 때, ```입력 중 하나로 앞서 설명한 vector x’을 사용```했다고 보면 된다.
+    ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
+- [Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#scaled-dot-product-attention)
+  ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
+  - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다. 
+  - query는 앞서 설명한 q, key는 x(i), value는 W1/W2를 하나로 묶었다고 이해하면 편하다.
+    - 즉, f(query, key) = <query,key> * value
+    - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다. decoder timestep이 n, encoder timestep이 m이라고 하면 :
+      - Q : n x d
+      - K : m x d
+      - V : m x m
+      - Q * K(T) / root(d) : n x m, scaled
+      - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
+      - softmax(Q * K(T) / root(d)) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
+      - ```실제 학습되는 것은 V matrix```
+  - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 attention vector z 혹은 normalized attention vector a를 계산할 때를 생각해보자.
+    - d-dimension q, vector x 전체에 대해 한번에 계산하면
+      - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
 
 ## Self-Attention
 
-  ### why self-attention?
-    - attention 정의를 살펴보면 score function f()의 파라미터는 x(i), q인데, 만약 q가 vector x에 있는 어떤 x(j)인 경우라면 어떨까? 이것은 vector x의 원소들 사이에서 어떤 연관성이 있는 지 계산하려고 할 때, 사용해볼만 할 것이다. 즉, dependency가 존재하는 경우라고 생각해도 된다. 따라서, 의미적으로 vector x 내부의 원소들 사이에서 정의되기 때문에 ```self-attention```이라고 부른다. 
-      - score function : f(x(i), x(j))
-      - vector x는 self-attention 적용 이후 vector x'으로 표현되는데, 이는 i에 따라서 전부 다르다. 따라서, time-variant라고 표현 가능하다. 
-    - 이런 경우와는 살짝 다르지만, q가 neural net에서 마지막 layer에 존재하는 변수인 경우가 있을 수 있다. 예를 들면, c-dimension q에 대해서 argmax(q)해서 가장 높은 값을 갖는 index를 최종 output class로 분류하는 분류기를 생각해 볼 수 있다. 이런 경우에 network에서 node q로 들어오는 입력이 n개의 node인 vector x라고 가정하자. 여기서 q와 vector x 사이의 attention을 계산한다면, 정의에 의해서 score function f(x(i), q)를 사용하면 될 것이다. 하지만, q는 vector x에서 index i가 변해도 고정된 변수이므로 score function에서 q를 생략해 볼 수도 있다. 이런 경우도 score function을 계산할 때, vector x만 관여되기 때문에 ```self-attention```으로 간주할 수 있다.
-      - score function : f(x(i))
-      - vector x는 self-attention 적용 이후 vector x'으로 표현되는데, 이는 i에 따라서 전부 같다. 따라서, time-invariant라고 표현 가능하다. 
-    - 위와 같은 구분에 의해서 time-variant와 time-invariant라고 명명하고 관련된 논문을 정리해봤다.
+### why self-attention?
 
-  ### time-variant
-    - paper
-      - [An Attentive Sequence Model for Adverse Drug Event Extraction from Biomedical Text](https://arxiv.org/pdf/1801.00625.pdf)
-      ![self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
-      - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
-      - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
-      - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
-      - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
+- attention 정의를 살펴보면 score function f()의 파라미터는 x(i), q인데, 만약 q가 vector x에 있는 어떤 x(j)인 경우라면 어떨까? 이것은 vector x의 원소들 사이에서 어떤 연관성이 있는 지 계산하려고 할 때, 사용해볼만 할 것이다. 즉, dependency가 존재하는 경우라고 생각해도 된다. 따라서, 의미적으로 vector x 내부의 원소들 사이에서 정의되기 때문에 ```self-attention```이라고 부른다. 
+  - score function : f(x(i), x(j))
+  - vector x는 self-attention 적용 이후 vector x'으로 표현되는데, 이는 i에 따라서 전부 다르다. 따라서, time-variant라고 표현 가능하다. 
+- 이런 경우와는 살짝 다르지만, q가 neural net에서 마지막 layer에 존재하는 변수인 경우가 있을 수 있다. 예를 들면, c-dimension q에 대해서 argmax(q)해서 가장 높은 값을 갖는 index를 최종 output class로 분류하는 분류기를 생각해 볼 수 있다. 이런 경우에 network에서 node q로 들어오는 입력이 n개의 node인 vector x라고 가정하자. 여기서 q와 vector x 사이의 attention을 계산한다면, 정의에 의해서 score function f(x(i), q)를 사용하면 될 것이다. 하지만, q는 vector x에서 index i가 변해도 고정된 변수이므로 score function에서 q를 생략해 볼 수도 있다. 이런 경우도 score function을 계산할 때, vector x만 관여되기 때문에 ```self-attention```으로 간주할 수 있다.
+  - score function : f(x(i))
+  - vector x는 self-attention 적용 이후 vector x'으로 표현되는데, 이는 i에 따라서 전부 같다. 따라서, time-invariant라고 표현 가능하다. 
+- 위와 같은 구분에 의해서 time-variant와 time-invariant라고 명명하고 관련된 논문을 정리해봤다.
 
-  ### time-invariant
-    - paper
-      - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
-      - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
-      - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
+### time-variant
 
-## Multi-Dimensional Attention
-  - paper
-    - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
-
-## Multi-Headed Attention
+- paper
+  - [An Attentive Sequence Model for Adverse Drug Event Extraction from Biomedical Text](https://arxiv.org/pdf/1801.00625.pdf)
+  ![self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
+  - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
-
   - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
+  - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
 
+### time-invariant
+
+- paper
+  - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
+  - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
   - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
 
+## Multi-Dimensional Attention
+
+- paper
+  - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
+
+## Multi-Headed Attention
+
+- [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
+
+- [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
+
+- [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
+
 ## Re-Attention
-  - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
+
+- [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
