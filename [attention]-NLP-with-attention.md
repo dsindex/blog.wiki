@@ -135,8 +135,9 @@
 ## Multi-Headed Attention
 
 - Transformer를 언급하면서 자주 나왔던 attention이 ```multi-headed```일 것이다. 복잡한 것은 아니고, attention을 여러번 사용했다고 보면 된다.
-  ![multi_headed_attention_1](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_1.png)
-  ![multi_headed_attention_2](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_2.png)
+
+![multi_headed_attention_1](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_1.png)
+![multi_headed_attention_2](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_2.png)
 
 - paper
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
@@ -145,7 +146,10 @@
 
 ## Multi-Dimensional Attention
 
-- 'mathematical definition'에서 참조한 논문에서 나온 attention이다. 일반적으로 attention을 계산할 때, 빠지지 않는 연산이 softmax라고 할 수 있다. d-dimension인 z(i)를 개별 요소로 갖는 vector z에 대해 softmax를 한다고 하자. 그러면 z(i)의 모든 요소에 weight를 곱해서 a(i)가 계산된다고 볼 수 있다. 그런데 약간 생각을 달리해서 d-dimension z(i)의 개별 value를 feature라고 간주하면 서로다른 모든 feature에 동일한 weight를 곱하는 것보다는 feature별로 다른 weight를 곱하는 것이 좀더 합리적일 것이라는 가정을 할 수 있을 것이다. 이런 개념이 적용된 attention이 바로 ```multi-dimensional attention```이다. 
+- 'mathematical definition'에서 참조한 논문에서 나온 attention이다. 일반적으로 attention을 계산할 때, 빠지지 않는 연산이 softmax라고 할 수 있다. weight vector z에 대해 softmax한 결과가 a라고 하면, a(i)와 d-dimension x(i)가 곱해져서 x'(i)로 rescaled된다. 그런데 약간 생각을 달리해서 d-dimension x(i)의 개별 value를 feature라고 간주하면 서로 다른 모든 feature에 동일한 weight를 곱하는 것보다는 feature별로 다른 weight를 곱하는 것이 좀더 합리적일 것이라는 가정을 할 수 있을 것이다. 이런 개념이 적용된 attention이 바로 ```multi-dimensional attention```이다. 아래 그림에서 확인 할 수 있는 것처럼, z는 vector가 아니라 d x n matrix로 계산되고, 개별 feature에 해당하는 row별로 softmax한 결과가 x(i)의 해당 feature에 곱해진다.  
+
+![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
+
 
 - paper
   - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
