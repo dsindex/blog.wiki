@@ -5,6 +5,7 @@
 - attention은 q, x(i), vector x(길이가 n)를 가지고 정의된다. 즉, q가 vector x의 요소인 x(i) 각각에 어느정도 attention을 둬야하는지 수치로 계산하는 방법이라고 할 수 있다. 따라서, 관련도를 계산하는 score f(x(i), q)를 어떻게 정의하는 지가 중요하다.
   - [reference](https://arxiv.org/pdf/1709.04696.pdf)
     ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
+
 - score / alignment function
   - ```additive attention(MLP attention)```
     - sigmoid(W1 * x(i) + W2 * q) = d-dimension
@@ -20,6 +21,7 @@
     - additive attention의 성능이 일반적으로 좀 더 좋다고 알려져 있지만, 메모리 사용량과 GPU에서 계산 최적화 등을 고려하면 multiplicative attention이 좀더 효과적이다. 
   - [reference](https://arxiv.org/pdf/1709.04696.pdf)
     ![attention_def3](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def3.png)
+
 - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
   - z(i)는 기본적으로 scalar value
   - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
@@ -40,7 +42,8 @@
 
 - [Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
   - attention 개념과 additive / multiplicative attention 관련 이미지가 인상적이다. 앞서 설명한 정의 부분과 비교해보면 이해하기 좋다.
-    ![additive_multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/additive_multiplicative_attention.png)    
+    ![additive_multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/additive_multiplicative_attention.png)
+  
 - [Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
   - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
   - decoding 할 때, ```입력 중 하나로 앞서 설명한 vector x’을 사용```했다고 보면 된다.
@@ -76,6 +79,7 @@
 - 이런 경우와는 살짝 다르지만, q가 neural net에서 마지막 layer에 존재하는 변수인 경우가 있을 수 있다. 예를 들면, c-dimension q에 대해서 argmax(q)해서 가장 높은 값을 갖는 index를 최종 output class로 분류하는 분류기를 생각해 볼 수 있다. 이런 경우에 network에서 node q로 들어오는 입력이 n개의 node인 vector x라고 가정하자. 여기서 q와 vector x 사이의 attention을 계산한다면, 정의에 의해서 score function f(x(i), q)를 사용하면 될 것이다. 하지만, q는 vector x에서 index i가 변해도 고정된 변수이므로 score function에서 q를 생략해 볼 수도 있다. 이런 경우도 score function을 계산할 때, vector x만 관여되기 때문에 ```self-attention```으로 간주할 수 있다.
   - score function : f(x(i))
   - vector x는 self-attention 적용 이후 vector x'으로 표현되는데, 이는 i에 따라서 전부 같다. 따라서, time-invariant라고 표현 가능하다. 
+
 - 위와 같은 구분에 의해서 time-variant와 time-invariant라고 명명하고 관련된 논문을 정리해봤다.
 
 ### time-variant
@@ -83,6 +87,7 @@
 - paper
   - [An Attentive Sequence Model for Adverse Drug Event Extraction from Biomedical Text](https://arxiv.org/pdf/1801.00625.pdf)
   ![self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
+
   - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
   - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
