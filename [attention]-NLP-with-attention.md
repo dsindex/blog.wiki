@@ -5,13 +5,13 @@
       - [reference](https://arxiv.org/pdf/1709.04696.pdf)
         ![attention_def1](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def1.png)
     - score / alignment function
-      - additive attention(MLP attention)
+      - ```additive attention(MLP attention)```
         - sigmoid(W1 * x(i) + W2 * q) = d-dimension
           - sigmoid 대신 tanh를 사용하는 경우도 많다.
           - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
         - 여기에 d-dimension w를 transpose해서 곱하면 scalar value 하나가 나온다.
         - 수식이 MLP 형태라서 MLP attention이라고 부르기도 한다.
-      - multiplicative attention(dot-product attention)
+      - ```multiplicative attention(dot-product attention)```
         - W1 * x(i), W2 * q
           - W1, W2는 d x d matrix로 가정. x(i), q는 column vector이고 '*'는 matrix multiplication.
         - 이 두개의 d-dimension을 dot-product하면 scalar value 하나가 얻어진다.
@@ -42,7 +42,7 @@
         ![multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multiplicative_attention.png)
     - [Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
       - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
-      - decoding 할 때, 입력 중 하나로 앞서 설명한 vector x’을 사용했다고 보면 된다.
+      - decoding 할 때, ```입력 중 하나로 앞서 설명한 vector x’을 사용```했다고 보면 된다.
         ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
     - [Transformer Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#scaled-dot-product-attention)
       ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
@@ -56,7 +56,7 @@
           - Q * K(T) / root(d) : n x m, scaled
           - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
           - softmax(Q * K(T) / root(d)) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
-          - 실제 학습되는 것은 V matrix
+          - ```실제 학습되는 것은 V matrix```
       - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 attention vector z 혹은 normalized attention vector a를 계산할 때를 생각해보자.
         - d-dimension q, vector x 전체에 대해 한번에 계산하면
           - a = softmax((W1*x)(T) * (W2*q)) : n x 1, column을 따라서 softmax
@@ -64,8 +64,10 @@
 ### Self-Attention
   - attention 정의를 살펴보면 score function f()의 파라미터는 x(i), q인데, 만약 q가 vector x에 있는 어떤 x(j)인 경우라면 어떨까? 이것은 vector x의 원소들 사이에서 어떤 연관성이 있는 지 계산하려고 할 때, 사용해볼만 할 것이다. 즉, dependency가 존재하는 경우라고 생각해도 된다. 따라서, 의미적으로 vector x 내부의 원소들 사이에서 정의되기 때문에 ```self-attention```이라고 부른다. 
     - score function : f(x(i), x(j))
+    - x(1)과 x(3) 사이 attention score와 x(2)와 x(3) 사이 attention score를 다르다. 즉, x(i) 포지션에서 어떤 계산을 할 때, 주변 문맥을 보는 경우에 참조되는 x(j) 사이의 weight 값과 x(i+1)과 x(j) 사이 weight 값이 다르다는 의미라서 time-variant로 이해할 수도 있다. 
   - 이런 경우와는 살짝 다르지만, q가 neural net에서 마지막 layer에 존재하는 변수인 경우가 있을 수 있다. 예를 들면, c-dimension q에 대해서 argmax(q)해서 가장 높은 값을 갖는 index를 최종 output class로 분류하는 분류기를 생각해 볼 수 있다. 이런 경우에 network에서 node q로 들어오는 입력이 n개의 node인 vector x라고 가정하자. 여기서 q와 vector x 사이의 attention을 계산한다면, 정의에 의해서 score function f(x(i), q)를 사용하면 될 것이다. 하지만, q는 vector x에서 index i가 변해도 고정된 변수이므로 score function에서 q를 생략해 볼 수도 있다. 이런 경우도 score function을 계산할 때, vector x만 관여되기 때문에 ```self-attention```으로 간주할 수 있다.
     - score function : f(x(i))
+    - x(i) 포지션에서 어떤 계산을 할 때, 주변 문맥을 보는 경우 참조되는 x(j) 사이의 weight 값과 x(i+1)과 x(j) 사이 weight 값은 같다. 따라서, time-invariant로 이해 될 수 있다. 
   - 위와 같은 구분에 의해서 time-variant와 time-invariant라고 명명하고 관련된 논문을 정리해봤다.
   - time-variant
     - paper
