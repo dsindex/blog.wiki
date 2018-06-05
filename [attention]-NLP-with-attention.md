@@ -134,11 +134,14 @@
 
 ## Multi-Headed Attention
 
-- [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
+- Transformer를 언급하면서 자주 나왔던 attention이 ```multi-headed```일 것이다. 복잡한 것은 아니고, attention을 여러번 사용했다고 보면 된다.
+  ![multi_headed_attention_1](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_1.png)
+  ![multi_headed_attention_2](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_2.png)
 
-- [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
-
-- [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
+- paper
+  - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
+  - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
+  - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
 
 ## Multi-Dimensional Attention
 
