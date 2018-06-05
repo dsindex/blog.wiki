@@ -160,6 +160,8 @@
 
 - 아래 그림에서 보면, 이전 t-1 layer에서 계산된 similarity matrix를 가지고 계산한 값을 현재 t layer의 attention을 계산할 때 더해주는 부분을 볼 수 있는데, 이 부분이 re-attention이다. 
 
+- layer를 쌓으면서 attention을 반복하면 생길 수 있는 문제는 반복해도 별 차이가 안생기는 ```attention redundancy```와 반복하면서 attention을 잃어버리는 ```attention deficiency```라고 볼 수 있는데, 이 논문에서는 이 문제를 효과적으로 처리했다고 강조하고 있다.
+
 ![re_attention_1](https://raw.githubusercontent.com/dsindex/blog/master/images/re_attention_1.png)
 ![re_attention_2](https://raw.githubusercontent.com/dsindex/blog/master/images/re_attention_2.png)
 
