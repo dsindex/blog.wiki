@@ -118,6 +118,8 @@
 
 - paper
   - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
+  ![time_invariant_self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/time_invariant_self_attention.png)
+    - 
   - [Neural Architectures for Fine-grained Entity Type Classification](https://arxiv.org/pdf/1606.01341.pdf)
   - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf) 
 
