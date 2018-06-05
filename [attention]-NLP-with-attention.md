@@ -40,8 +40,7 @@
 
 - [Memory,Attention,Sequence](https://towardsdatascience.com/memory-attention-sequences-37456d271992)
   - attention 개념과 additive / multiplicative attention 관련 이미지가 인상적이다. 앞서 설명한 정의 부분과 비교해보면 이해하기 좋다.
-    ![additive_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/additive_attention.png)
-    ![multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multiplicative_attention.png)
+    ![additive_multiplicative_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/additive_multiplicative_attention.png)    
 - [Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
   - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
   - decoding 할 때, ```입력 중 하나로 앞서 설명한 vector x’을 사용```했다고 보면 된다.
