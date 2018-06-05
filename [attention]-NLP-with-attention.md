@@ -24,9 +24,9 @@
 
 - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
   - z(i)는 기본적으로 scalar value
-  - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자.
+  - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자. 이를 normalized attention vector라고 부르자.
   - a(i)는 보통 x(i)에 곱해져서 사용된다. 즉, x(i)가 q와의 관련도에 따라서 rescale 된다고 이해하면 편하다.
-  - a(i) @ x(i) = x’(i)라고 하자.
+  - a(i) @ x(i) = x’(i)라고 하자. x'을 attended vector of x라고 하자.
     - @ : element-wise multiplication
   - d-dimension x(i)의 모든 element에 a(i)가 곱해져서 ‘broadcasted’라고 언급됨.
   - downstream application에서는 
@@ -34,7 +34,7 @@
     - 혹은 n개의 x’(i)를 더해서 하나의 d-dimension s를 사용
       - sentence embedding으로도 간주된다.
     - 혹은 사이즈가 n인 vector x’ 자체를 사용
-      - rescaled vector of x w.r.t attention to q
+      - attended vector of x w.r.t attention to q
   - [reference](https://arxiv.org/pdf/1709.04696.pdf)
     ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
 
@@ -46,7 +46,7 @@
   
 - [Attention in seq2seq](https://talbaumel.github.io/blog/attention/)
   - seq2seq model에서 attention은 decoder의 hidden state h(i-1)과 encoder의 hidden state e(j) 사이에서 정의된다. 그림을 보면 알겠지만, 일반적인 additive attention을 사용했다.
-  - decoding 할 때, ```입력 중 하나로 앞서 설명한 vector x’을 사용```했다고 보면 된다.
+  - decoding 할 때, ```입력 중 하나로 앞서 설명한 attended vector x’을 사용```했다고 보면 된다.
 
     ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
 
@@ -65,9 +65,9 @@
       - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
       - softmax(Q * K(T) / root(d)) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
       - ```실제 학습되는 것은 V matrix```
-  - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector x'를 계산할 때를 생각해보자.
+  - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector a를 계산할 때를 생각해보자.
     - d-dimension q, vector x 전체에 대해 한번에 계산하면
-      - x' = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
+      - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
 
 ## Self-Attention
 
@@ -88,12 +88,13 @@
   - [An Attentive Sequence Model for Adverse Drug Event Extraction from Biomedical Text](https://arxiv.org/pdf/1801.00625.pdf)
   ![self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
     - NLP 문제에서 전형적인 sequence labeling 문제를 해결 할때, LSTM 등을 사용하는데, 여기서는
-      - LSTM 위에 attention layer를 올리고 LSTM의 hidden state와 attention vector를 summation한 결과, 그리고 이전 timestep에서 결정된 label을 feature로 사용해서 최종 label을 결정하는 네트웍을 구성했다. 여기서 attention vector는 timestep에 따라 전부 다르게 나오게 된다. 직관적으로 생각해도, 현재 i번째 token의 label을 결정할 때, j번째 token의 영향이 매우 컸다고 할지라도, (i+1)번째 token의 label을 결정할때는 j번째 token의 영향은 크지 않을수도 있으니 token별로 attention vector가 다르게 나온다는 것은 매우 합리적인 생각일 것이다. 
+      - LSTM 위에 attention layer를 올리고 LSTM의 hidden state와 attended vector를 summation한 결과, 그리고 이전 timestep에서 결정된 label을 feature로 사용해서 최종 label을 결정하는 네트웍을 구성했다. 여기서 attended vector는 timestep에 따라 전부 다르게 나오게 된다. 직관적으로 생각해도, 현재 i번째 token의 label을 결정할 때, j번째 token의 영향이 매우 컸다고 할지라도, (i+1)번째 token의 label을 결정할때는 j번째 token의 영향은 크지 않을수도 있으니 token별로 attended vector가 다르게 나온다는 것은 매우 합리적인 생각일 것이다. 
   
   - [DiSAN: Directional Self-Attention Network for RNN/CNN-Free Language Understanding](https://arxiv.org/pdf/1709.04696.pdf)
   ![multi_dimensional_self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_dimensional_self_attention.png)
     - 앞서 'mathematical definition'에서 참조한, 중요한 논문이다.
-    - 그림을 보면 hidden state vector h에 대한 self-attention matrix가 만들어지는 모습을 볼 수 있다. 
+    - 그림을 보면 hidden state vector h에 대한 self-attention matrix가 만들어지는 모습을 볼 수 있다.
+      - 여기서 착각하지 말아야 할 부분은, matrix의 개별 요소는 scalar 값이라는 점이다. similarity matrix라고도 부른다.
 
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
   ![transformer_model](https://raw.githubusercontent.com/dsindex/blog/master/images/transformer_model.png)
@@ -146,7 +147,7 @@
 
 ## Multi-Dimensional Attention
 
-- 'mathematical definition'에서 참조한 논문에서 나온 attention이다. 일반적으로 attention을 계산할 때, 빠지지 않는 연산이 softmax라고 할 수 있다. weight vector z에 대해 softmax한 결과가 a라고 하면, a(i)와 d-dimension x(i)가 곱해져서 x'(i)로 rescaled된다. 그런데 약간 생각을 달리해서 d-dimension x(i)의 개별 value를 feature라고 간주하면 서로 다른 모든 feature에 동일한 weight를 곱하는 것보다는 feature별로 다른 weight를 곱하는 것이 좀더 합리적일 것이라는 가정을 할 수 있을 것이다. 이런 개념이 적용된 attention이 바로 ```multi-dimensional attention```이다. 아래 그림에서 확인 할 수 있는 것처럼, z는 vector가 아니라 d x n matrix로 계산되고, 개별 feature에 해당하는 row별로 softmax한 결과가 x(i)의 해당 feature에 곱해진다.  
+- 'mathematical definition'에서 참조한 논문에서 나온 attention이다. 일반적으로 attention을 계산할 때, 빠지지 않는 연산이 softmax라고 할 수 있다. attention vector z에 대해 softmax한 결과가 normalized attention vector a라고 하면, a(i)와 d-dimension x(i)가 곱해져서 x'(i)로 rescaled된다. 즉, x(i)의 모든 요소에 대해서 동일하게 a(i) scalar 값이 곱해진다. 그런데 약간 생각을 달리해서 d-dimension x(i)의 개별 요소를 feature라고 간주하면 서로 다른 모든 feature에 동일한 weight를 곱하는 것보다는 feature별로 다른 weight를 곱하는 것이 좀더 합리적일 것이라는 가정을 할 수 있을 것이다. 이런 개념이 적용된 attention이 바로 ```multi-dimensional attention```이다. 아래 그림에서 확인 할 수 있는 것처럼, z는 vector가 아니라 d x n matrix로 계산되고, 개별 feature에 해당하는 row별로 softmax한 결과가 x(i)의 해당 feature에 곱해진다.
 
 ![attention_def2](https://raw.githubusercontent.com/dsindex/blog/master/images/attention_def2.png)
 
