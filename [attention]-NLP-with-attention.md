@@ -24,7 +24,7 @@
 
 - vector z를 attention vector 혹은 weight vector라고 하고, z(i) = f(x(i), q).
   - z(i)는 기본적으로 scalar value
-  - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자. 이를 normalized attention vector라고 부르자.
+  - z(i)가 softmax 연산으로 정규화된 값을 a(i)라고 하자. vector a는 normalized attention vector라고 부르자.
   - a(i)는 보통 x(i)에 곱해져서 사용된다. 즉, x(i)가 q와의 관련도에 따라서 rescale 된다고 이해하면 편하다.
   - a(i) @ x(i) = x’(i)라고 하자. x'을 attended vector of x라고 하자.
     - @ : element-wise multiplication
