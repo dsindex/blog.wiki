@@ -85,6 +85,14 @@
   - [top-10 algorithms in interview questions](http://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/)
   - [careercup](https://www.careercup.com/page)
   - [numberworks](https://docs.google.com/document/d/1zFE15QNo7XyG1zNqLkvNLvf6MiqyOpTpGTc6do8ZVHY/mobilebasic)
+  - Given a random generator that produces a number 1 to 5 uniformly, write a function that produces a number from 1 to 7 uniformly.
+  - Segment a long string into a set of valid words using a dictionary. Return false if the string cannot be segmented. What is the complexity of your solution?
+  - Find the second largest element in a Binary Search Tree
+  - Find out k most frequent numbers from incoming stream of numbers one the fly
+  - What is the optimization problem for a SVM?
+  - Implement the pow function.
+  - Generate a sorted vector from two sorted vectors.
+  - Describe the different classification and prediction models. (k-means clustering, bayesian model, decision trees )
 
 - references
   - [difference b/w probability and likelihood](https://www.quora.com/What-is-the-difference-between-probability-and-likelihood-1)
