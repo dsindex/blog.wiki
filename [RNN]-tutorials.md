@@ -1,6 +1,7 @@
 - references
   - [RNN tutorial](http://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
   - [exploring LSTM](http://blog.echen.me/2017/05/30/exploring-lstms/)
+  - [deriving back-propagation on rnn/lstm](https://towardsdatascience.com/back-to-basics-deriving-back-propagation-on-simple-rnn-lstm-feat-aidan-gomez-c7f286ba973d)
   - [sequence tagging with tensorflow](https://guillaumegenthial.github.io/sequence-tagging-with-tensorflow.html)
   - [TRAINING RNNS AS FAST AS CNNS](https://arxiv.org/pdf/1709.02755.pdf)
   - [NEURAL SPEED READING VIA SKIM-RNN](https://arxiv.org/pdf/1711.02085.pdf)
