@@ -1,7 +1,10 @@
 - [my own collection of tutorial codes for tensorflow](https://github.com/dsindex/tensorflow)
 
+- tensordot
+  - https://stackoverflow.com/questions/43067338/tensor-multiplication-in-tensorflow
+
 - loss(cost)
-```python
+```
 # multi class classification
 prediction = tf.nn.softmax(output)
 cross_entropy = -tf.reduce_sum(target * tf.log(tf.clip_by_value(prediction,1e-10,1.0)))
@@ -9,7 +12,7 @@ cross_entropy = -tf.reduce_sum(target * tf.log(tf.clip_by_value(prediction,1e-10
 softmax 이후 log likelihood loss를 사용하는 것이 일반적이지만, 개념적으로 cross-entropy를 사용해도 수식은 동일.
 ```
 
-```python
+```
 # multi class classification
 * https://www.tensorflow.org/api_docs/python/tf/nn/softmax_cross_entropy_with_logits
 cross_entropy = tf.nn.softmax_cross_entropy_with_logits(labels=train_label, logits=output)
@@ -36,7 +39,7 @@ https://www.tensorflow.org/api_docs/python/tf/losses/sparse_softmax_cross_entrop
 loss = tf.losses.sparse_softmax_cross_entropy(labels=labels, logits=logits)
 ```
 
-```python
+```
 # multi class, multi label classification
 * https://www.tensorflow.org/api_docs/python/tf/nn/sigmoid_cross_entropy_with_logits
 cross_entropy  = tf.nn.sigmoid_cross_entropy_with_logits(labels = train_label, logits = output)
@@ -50,7 +53,7 @@ return은 component-wise logistic loss(binary cross-entropy) vector라고 보면
 따라서, reduce해서 scalar 값으로 만들어준다. 
 ```
 
-```python
+```
 # multi class, sequence classification
 * https://www.tensorflow.org/api_docs/python/tf/contrib/seq2seq/sequence_loss
 sequence_loss = tf.contrib.seq2seq.sequence_loss(logits=outputs, targets=Y, weights=weights)
