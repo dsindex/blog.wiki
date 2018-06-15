@@ -24,6 +24,7 @@
     - suffix tree, suffix array
     - segment tree, range minimum query
   - viterbi algorithm
+  - beam search
 
 - simple coding
   - strcat, str reverse
