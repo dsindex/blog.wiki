@@ -8,12 +8,21 @@
   - semantic parsing
 
 - algorithm and data structure
-  -
-  - btree, trie, hash
-  - BM
-  - KMP, aho-corasick
-  - suffix tree, suffix array
-  - segment tree, range minimum query
+  - sorting
+    - quick, heap, merge, insertion, radix
+  - data structure
+    - linked list
+    - stack
+    - queue, priority queue
+    - binary tree
+    - binary search tree
+    - btree, trie, hash
+    - graph
+  - string search
+    - BM
+    - KMP, aho-corasick
+    - suffix tree, suffix array
+    - segment tree, range minimum query
   - viterbi algorithm
 
 - simple coding
