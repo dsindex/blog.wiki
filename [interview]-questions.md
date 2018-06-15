@@ -7,18 +7,14 @@
   - syntactic parsing
   - semantic parsing
 
-- algorithm
-  - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
-  - 주어진 string을 역순으로 출력하는 코드 작성
-  - BST(Binary Search Tree) traversal(http://minjang.github.io/2016/05/03/finding-subtle-mistake/)
-  - quick sort와 heap sort의 차이점 설명. in-place 알고리즘이란?
+- algorithm and data structure
+  -
   - btree, trie, hash
   - BM
   - KMP, aho-corasick
   - suffix tree, suffix array
   - segment tree, range minimum query
-  - viterbi algorithm 코딩
-    - POS 태깅, 띄어쓰기 등등
+  - viterbi algorithm
 
 - simple coding
   - strcat, str reverse
@@ -86,6 +82,10 @@
   - [careercup](https://www.careercup.com/page)
   - [numberworks](https://docs.google.com/document/d/1zFE15QNo7XyG1zNqLkvNLvf6MiqyOpTpGTc6do8ZVHY/mobilebasic)
   - etc
+    - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
+    - 주어진 string을 역순으로 출력하는 코드 작성
+    - BST(Binary Search Tree) traversal(http://minjang.github.io/2016/05/03/finding-subtle-mistake/)
+    - quick sort와 heap sort의 차이점 설명. in-place 알고리즘이란?
     - Given a random generator that produces a number 1 to 5 uniformly, write a function that produces a number from 1 to 7 uniformly.
     - Segment a long string into a set of valid words using a dictionary. Return false if the string cannot be segmented. What is the complexity of your solution?
     - Find the second largest element in a Binary Search Tree
