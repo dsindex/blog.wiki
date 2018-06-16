@@ -40,7 +40,7 @@
    이런 정보는 아래쪽에 quick select 알고리즘의 핵심 아이디어로 활용된다.  
    ```
  
-- 이미 데이터가 정렬된 경우 최악의 성능을 보인다  
+- 데이터가 이미 정렬된 경우 최악의 성능을 보인다. 이 상태에서 가장 왼쪽을 pivot으로 선택하면, 리스트 파티션은 1:n-1이 되고 다시 n-1에 대해서 동일하게 진행하면, 파티션에 의해서 로그 스케일로 줄어드는 효과가 없어지기 때문이다.
 
   > n^2  
 
@@ -79,9 +79,7 @@
 
 ### 3. [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
 
-- 특정 어플리케이션에서 자주 사용되는 top-k selection algorithm  
-  
-      > A streaming, single-pass partial sort is also possible using heaps or other priority queue data structures. First, insert the first k elements of the input into the structure. Then make one pass over the remaining elements, add each to the structure in turn, and remove the largest element. Each insertion operation also takes O(log k) time, resulting in O(n log k) time overall; this algorithm is practical for small values of k and in online settings.
+- 특정 어플리케이션에서 자주 사용되는 top-k selection algorithm
     
 - 결과를 저장하는 배열(bucket)이 있는 경우 대략 아래와 같이 구현할 수 있다.     
   예를 들어서 길이가 아주 긴 배열이 있을 때, 이중에서 최대값을 갖는 element 10개만 뽑고 싶은 경우가 있다. 이때, 사이즈가 10인 bucket을 하나 두고 배열을 한번 스캔하면서 원하는 결과를 얻을 수 있다.   
@@ -96,7 +94,9 @@
   > n * log(k) * (memory move time)  
 - 결과를 저장하는 자료구조를 heap으로 할 경우 memory move 연산 없이 가능하기 때문에   
 
-  > n * log(k)     
+  > n * log(k)
+
+- streaming 상황에서 heap을 이용하는 방법에 대해, 좀 더 [자세한 설명](https://stackoverflow.com/a/24407610/2289445)
     
 ### 4. partial heap sort
 
