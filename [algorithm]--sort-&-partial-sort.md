@@ -134,7 +134,7 @@
   > n + k*log(k)  
 
   결과물은 정렬되어 있지 않기(unordered selection) 때문에 정렬을 위해 추가적으로 k*log(k)만큼의 시간이 더 필요하다.
-  quick select는 quick sort와는 다르게 storedIndex(pivot의 최종 위치)를 k와 비교하면서 한쪽 방향으로만 recursion을 수행하면 된다. 따라서, recursion 대신 while loop로 변경할 수 있다. 이러한 time complexity는 O(n)
+  quick select는 quick sort와는 다르게 storedIndex(pivot의 최종 위치)를 k와 비교하면서 한쪽 방향으로만 recursion을 수행하면 된다. 따라서, recursion 대신 while loop로 변경할 수 있다. 이러한 time complexity는 O(n)이다. stack tree를 그려서 연산이 수행되는 영역을 그려보면 quick sort의 연산과 어느정도 차이가 나는 지 알 수 있다. 수식으로는 [이 문서](https://stackoverflow.com/a/5945685/2289445)를 참고하면 이해하기 편하다.
      
   여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
 
