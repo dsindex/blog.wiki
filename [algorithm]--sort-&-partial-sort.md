@@ -92,11 +92,12 @@
   bucket의 사이즈는 일반적으로 매우 작기 때문에 매우 빠르게 상위 k건을 구할 수 있다.   
   time complexity  
   > n * log(k) * (memory move time)  
+
 - 결과를 저장하는 자료구조를 heap으로 할 경우 memory move 연산 없이 가능하기 때문에   
 
   > n * log(k)
 
-- streaming 상황에서 heap을 이용하는 방법에 대해, 좀 더 [자세한 설명](https://stackoverflow.com/a/24407610/2289445)
+- streaming 상황에서 heap을 이용하는 방법에 대해, 좀 더 자세한 [설명 1](http://stevehanov.ca/blog/index.php?id=122), [설명 2](https://stackoverflow.com/a/24407610/2289445)
     
 ### 4. partial heap sort
 
