@@ -11,6 +11,10 @@
     - 순열의 결과물에서 slot size가 r이므로 r!개는 항상 그룹으로 묶일 수 있다. 즉, 이 사이즈로 나눌 수 있다는 말이다.
     - 따라서, n!/((n-r)! * r!)
 
+- 문자열의 모든 permutation은 recursion을 이용해서 출력 할 수 있다. [설명](https://www.geeksforgeeks.org/write-a-c-program-to-print-all-permutations-of-a-given-string/amp/)
+  - 이 방법의 time complexity : O(n * n!)
+  - 왜냐하면, 모든 가능한 경우의 수 자체가 n!이고 개별 문자열 print에 n이 소모되기 때문이다. 
+
 ### generate permulations
 
 ```python
@@ -67,4 +71,3 @@ if __name__ == '__main__':
         for ext in ret :
             print ext
 ```
-
