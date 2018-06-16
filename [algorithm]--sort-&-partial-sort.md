@@ -49,7 +49,9 @@
   > n*log(n)    
   
   best case는 데이터가 선택된 pivot에 의해서 정확히 2등분 되는 경우이다.(현실적으로 그런 경우는 거의 불가능하다)  
-  증명은 [이 문서](http://glocalit.skhu.ac.kr/~mckim1/Lecture/DS/dna/class08/class08_05.html)를 참고  
+  증명은 [이 문서](http://glocalit.skhu.ac.kr/~mckim1/Lecture/DS/dna/class08/class08_05.html)를 참고.
+  또다른 [time conmolexity 설명](https://www.khanacademy.org/computing/computer-science/algorithms/quick-sort/a/analysis-of-quicksort).
+  간단하게 생각하면 partition이 나눠지더라고 stack tree의 같은 depth는 O(n)만큼 연산을 해야하고, tree의 depth는 O(log(n))이라서, 곱을 하면 n*log(n)만큼 필요하다.
 
 - 기본적으로 recursive 방식이므로 stack의 depth와 크기가 매우 커질 가능성이 있다.  
   space complexity  
