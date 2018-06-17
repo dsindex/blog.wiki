@@ -104,6 +104,24 @@
     이때는 가장 작은 item을 기억해서(top), 불필요한 추가연산을 안하게 하는 것이 효과적이다.
   2) smallest k items를 위해서는 max heap을 사용
   3) 모든 데이터를 처리한 이후 남은 k개에 대해서는 정렬을 한번 해줘야한다.
+  ```
+        stream : 8 9 1 7 5 6 2 10 3 5 8
+        top k : 5
+        heap
+        8 9 1
+        1 9 8
+        1 9 8 7
+        1 7 8 9
+        1 7 8 9 5
+        1 5 8 9 7 (income 6)
+        6 5 8 9 7 (sd)
+        5 6 8 9 7 (income 2 skip, income 10)
+        10 6 8 9 7 (sd)
+        6 10 8 9 7 (sd with smallest btw child)
+        6 7 8 9 10 (skip 3,5, income 8)
+        8 7 8 9 10 (sd)
+        7 8 8 9 10 (done)
+  ```
     
 ### 4. partial heap sort
 
