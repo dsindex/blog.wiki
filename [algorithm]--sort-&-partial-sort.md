@@ -100,9 +100,9 @@
   > n * log(k) + k * log(k)
 
 - streaming 상황에서 heap을 이용하는 방법에 대해, 좀 더 자세한 [설명 1](http://stevehanov.ca/blog/index.php?id=122), [설명 2](https://stackoverflow.com/a/24407610/2289445)
-  1) largest k items를 위해서는 min heap을 사용
+  1) largest k items를 위해서는 max heap을 사용
     이때는 가장 작은 item을 기억해서, 불필요한 추가연산을 안하게 하는 것이 효과적이다.
-  2) smallest k items를 위해서는 max heap을 사용
+  2) smallest k items를 위해서는 min heap을 사용
   3) 모든 데이터를 처리한 이후 남은 k개에 대해서는 정렬을 한번 해줘야한다.
     
 ### 4. partial heap sort
