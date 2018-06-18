@@ -3,11 +3,13 @@
   - src -> dst transform 한다고 가정
   - empty symbol까지 포함한 matrix 세팅
     - (N+1)x(M+1) matrix
-  - up most, left most 초기화
-  - i,j index for loop 돌면서
-    - 현재 문자 비교해서
-      - 같으면, 대각선 값으로 세팅
-      - 다르면 min(왼쪽, 대각선, 위쪽) + 1 세팅
+  - initialize
+    - up most, left most 초기화
+      - 오른쪽은 src에 insert, 아래쪽은 src에서 delete 비용
+    - i,j index for loop 돌면서
+      - 현재 문자 비교해서
+        - 같으면, 대각선 값으로 세팅
+        - 다르면 min(왼쪽, 대각선, 위쪽) + 1 세팅
   - back tracking
     - (N, M) 위치에서 시작
     - s = min(왼쪽, 대각선, 위쪽)
