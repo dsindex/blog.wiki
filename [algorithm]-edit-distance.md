@@ -1,5 +1,6 @@
 - [edit distance](https://m.blog.naver.com/PostView.nhn?blogId=ndb796&logNo=220870218783&categoryNo=23&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
   - 약간 코드의 오류가 있지만 가장 좋은 설명
+  - src -> dst transform 한다고 가정
   - empty symbol까지 포함한 matrix 세팅
     - (N+1)x(M+1) matrix
   - up most, left most 초기화
@@ -19,3 +20,4 @@
         - src char delete
       - s가 대각선
         - src char -> dst char replace
+    - back tracking 결과를 뒤집어서, empty symbol에 대해 그대로 적용하면 dst 문자열이 생성됨
