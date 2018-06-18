@@ -1,8 +1,9 @@
 1. Word2Vec
   - [Efficient Estimation of Word Representations in
-Vector Space](http://arxiv.org/pdf/1301.3781.pdf) 
+Vector Space](http://arxiv.org/pdf/1301.3781.pdf)
   - [Distributed Representations of Words and Phrases
 and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
+  - [word2vec basic concept](https://towardsdatascience.com/word2vec-a-baby-step-in-deep-learning-but-a-giant-leap-towards-natural-language-processing-40fe4e8602ba)
   - [word2vec Parameter Learning Explained](https://arxiv.org/pdf/1411.2738.pdf)
   ![word2vec_1](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_1.jpeg)
   ![word2vec_2](https://raw.githubusercontent.com/dsindex/blog/master/images/word2vec_2.jpeg)
