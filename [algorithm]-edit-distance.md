@@ -1,0 +1,21 @@
+- [edit distance](https://m.blog.naver.com/PostView.nhn?blogId=ndb796&logNo=220870218783&categoryNo=23&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
+  - 약간 코드의 오류가 있지만 가장 좋은 설명
+  - empty symbol까지 포함한 matrix 세팅
+    - (N+1)x(M+1) matrix
+  - up most, left most 초기화
+  - i,j index for loop 돌면서
+    - 현재 문자 비교해서
+      - 같으면, 대각선 값으로 세팅
+      - 다르면 min(왼쪽, 대각선, 위쪽) + 1 세팅
+  - back tracking
+    - (N, M) 위치에서 시작
+    - s = min(왼쪽, 대각선, 위쪽)
+    - s가 현재와 같으면 대각선 방향
+      - 아무 연산 없음
+    - s가 현재보다 작다면
+      - s가 왼쪽
+        - dst char insert
+      - s가 위쪽
+        - src char delete
+      - s가 대각선
+        - src char -> dst char replace
