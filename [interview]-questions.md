@@ -10,6 +10,7 @@
 - algorithm and data structure
   - sorting
     - quick, heap, merge, insertion, radix
+    - find top k items : partial sort(using min heap), quick select)
   - data structure
     - linked list
     - stack
@@ -18,6 +19,7 @@
     - binary search tree
     - btree, trie, hash
     - graph
+  - edit distance
   - string search
     - BM
     - KMP, aho-corasick
