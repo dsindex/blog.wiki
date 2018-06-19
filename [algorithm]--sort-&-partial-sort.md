@@ -1,4 +1,4 @@
-### 1. [quick sort](http://en.wikipedia.org/wiki/Quicksort)
+### [quick sort](http://en.wikipedia.org/wiki/Quicksort)
 
 - quick sort의 핵심은 ``inner partition``이다.  
   추가적인 공간없이 배열을 pivot을 기준으로 두조각으로 분할.   
@@ -59,7 +59,7 @@
   > log(n)  
 
 
-### 2. [heap sort](http://en.wikipedia.org/wiki/Heapsort)
+### [heap sort](http://en.wikipedia.org/wiki/Heapsort)
 
 - heap sort의 핵심은 ``heapify``, ``shiftDown``(or ``shiftUp``) [animation](http://en.wikipedia.org/wiki/Heapsort#mediaviewer/File:Heapsort-example.gif)을 보면 금방 이해할 수 있다.   
 - [shiftDown과 shiftUp의 time complexity에 대해서](http://stackoverflow.com/questions/13025163/why-siftdown-is-better-than-siftup-in-heapify)    
@@ -79,7 +79,7 @@
   - [max heap](https://en.wikipedia.org/wiki/Binary_heap)
   - [tree as array](https://webdocs.cs.ualberta.ca/~holte/T26/tree-as-array.html)
 
-### 3. [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
+### [partial sort](http://en.wikipedia.org/wiki/Partial_sorting)
 
 - 특정 어플리케이션에서 자주 사용되는 top-k selection algorithm
     
@@ -210,7 +210,7 @@ int main(char** argv)
 }
 ```
     
-### 4. partial heap sort
+### partial heap sort
 
 - partial heap sort는 heap sort 알고리즘을 그대로 활용하면서 k건만 정렬되면 거기서 정지시키는 방식이다.  
 - 결과물은 정렬되어 있다(ordered selection)  
@@ -222,7 +222,7 @@ int main(char** argv)
     : 그 다음부터는 shiftDown을 k번 수행하면 되기 때문에   
       전체 수행 시간이 n + k*log(n)  
 
-### 5. [quick select](http://en.wikipedia.org/wiki/Quickselect) 
+### [quick select](http://en.wikipedia.org/wiki/Quickselect) 
 
 - top-k selection 알고리즘은 quick select를 활용해서도 구현가능하다.  
 - quick select  
@@ -314,14 +314,14 @@ int main(char** argv)
 }
 ``` 
      
-### 6. [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
+### [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
 - sorting을 배울때 가장 처음 배우는 알고리즘.  
   time complexity 
  
   > n^2  
 
-### 7. [merge sort](https://en.wikipedia.org/wiki/Merge_sort)
+### [merge sort](https://en.wikipedia.org/wiki/Merge_sort)
 
 - 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘.  
   worst/average time complexity
