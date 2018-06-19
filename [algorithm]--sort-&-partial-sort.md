@@ -240,9 +240,80 @@ int main(char** argv)
 
   결과물은 정렬되어 있지 않기(unordered selection) 때문에 정렬을 위해 추가적으로 k*log(k)만큼의 시간이 더 필요하다.
   quick select는 quick sort와는 다르게 storedIndex(pivot의 최종 위치)를 k와 비교하면서 한쪽 방향으로만 recursion을 수행하면 된다. 따라서, recursion 대신 while loop로 변경할 수 있다. 이러한 time complexity는 O(n)이다. stack tree를 그려서 연산이 수행되는 영역을 그려보면 quick sort의 연산과 어느정도 차이가 나는 지 알 수 있다. 수식으로는 [이 문서](https://stackoverflow.com/a/5945685/2289445)를 참고하면 이해하기 편하다.
-     
-  여기까지 왔으니, 기타 다른 종류의 sorting algorithm에 대해도 알아본다. 
 
+- sample code
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+void swap(int* list, int aidx, int bidx)
+{
+    int tmp;
+    tmp = list[aidx];
+    list[aidx] = list[bidx];
+    list[bidx] = tmp;
+}
+
+int partition(int* list, int begin, int end, int pivot_index)
+{
+    int store_index;
+    int pivot_value;
+    int i;
+
+    pivot_value = list[pivot_index];
+
+    // move pivot value to the end
+    swap(list, pivot_index, end);
+    store_index = 0;
+    for( i = begin; i < end; i++ ) {
+        if( list[i] > pivot_value ) { // descending order
+            swap(list, i, store_index);
+            store_index += 1;
+        }
+    }
+    // swap store_index and end(hold pivot)
+    swap(list, store_index, end);
+    // all value in list[0:store_index-1] are smaller than list[store_index]
+    // that is, list[store_index] is 'store_index's largest value
+    return store_index;
+}
+
+int main(char** argv)
+{
+    int list[11] = {8, 9, 1, 7, 5, 6, 2, 10, 3, 5, 8}; // -> store_index = 5, 8 9 7 8 10
+    int topk = 5;
+    int pivot_index;
+    int store_index;
+    int left, right;
+    int i;
+
+    left = 0;
+    right = 10;
+    pivot_index = (left + right)/2; // initial pivot
+
+    store_index = partition(list, left, right, pivot_index);
+    while( store_index != topk ) {
+        if( store_index < topk ) {  // find right
+            left = store_index+1;
+            pivot_index = (left + right)/2;
+        } else {                    // find left
+            right = store_index-1;
+            pivot_index = (left + right)/2;
+        }
+        store_index = partition(list, left, right, pivot_index);
+    }
+
+    fprintf(stdout, "store_index = %d\n", store_index);
+    for( i = 0; i < store_index; i++ ) {
+        fprintf(stdout, "%d ", list[i]);
+    }
+    fprintf(stdout, "\n");
+
+    return 0;
+}
+``` 
+     
 ### 6. [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
 - sorting을 배울때 가장 처음 배우는 알고리즘.  
