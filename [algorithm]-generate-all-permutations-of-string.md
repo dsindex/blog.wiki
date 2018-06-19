@@ -29,6 +29,46 @@
 time complexity는 O(r * n! / (n-r)!)
 ```
 ### sample code
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+void swap(int* list, int idx, int pidx)
+{
+    int tmp;
+    tmp = list[idx];
+    list[idx] = list[pidx];
+    list[pidx] = tmp;
+}
+
+void permute(int* list, int begin, int end)
+{
+    int i, j;
+
+    if( begin == end ) {
+        for( j = 0; j < end; j++ ) {
+            fprintf(stdout, "%d ", list[j]);
+        }
+        fprintf(stdout, "\n");
+    } else {
+        for( i = begin; i < end; i++ ) {
+            swap(list, begin, i);
+            permute(list, begin+1, end);
+            swap(list, begin, i);
+        }
+    }
+}
+
+int main(char** argv)
+{
+    int list[5] = {1,2,3,4,5};
+
+    permute(list, 0, 5);
+
+    return 0;
+}
+```
 
 ```python
 #!/usr/bin/env python
