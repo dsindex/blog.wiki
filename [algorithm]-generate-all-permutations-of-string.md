@@ -28,7 +28,7 @@
 또한 출력 문자열의 길이도 2로 제한.
 time complexity는 O(r * n! / (n-r)!)
 ```
-### generate permulations
+### sample code
 
 ```python
 #!/usr/bin/env python
