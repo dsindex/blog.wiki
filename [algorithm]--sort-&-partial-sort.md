@@ -435,7 +435,7 @@ int partition(int* list, int begin, int end, int pivot_index)
     // swap store_index and end(hold pivot)
     swap(list, store_index, end);
     // all value in list[0:store_index-1] are smaller than list[store_index]
-    // that is, list[store_index] is 'store_index's largest value
+    // that is, list[store_index] is 'store_index'-th largest value
     return store_index;
 }
 
