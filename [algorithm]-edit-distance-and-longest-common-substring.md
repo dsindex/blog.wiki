@@ -101,3 +101,8 @@ int main(char** arg)
 ```
 
 ### longest common substring
+
+- longest common substring은 두개의 문자열 A(n), B(m)가 주어졌을 때, 가장 긴 공통 부분 문자열의 길이를 알아내거나, 그 문자열을 알아내는 문제로 볼 수 있다.
+  - 이 문제를 brute force 방법으로 해결하려면, 간단하게 A의 모든 부분 문자열을 구하고, 각각의 부분문자열에 대해서 B에 존재하는 지 체크하면서, 가장 긴 부분문자열을 저장해두는 방식일 것이다.
+    - time complexity : O(n^2 * m)
+  - 스마트하게 문제를 해결하는 방법을 생각해보자. 
