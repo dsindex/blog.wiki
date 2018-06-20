@@ -105,4 +105,24 @@ int main(char** arg)
 - longest common substring은 두개의 문자열 A(n), B(m)가 주어졌을 때, 가장 긴 공통 부분 문자열의 길이를 알아내거나, 그 문자열을 알아내는 문제로 볼 수 있다.
   - 이 문제를 brute force 방법으로 해결하려면, 간단하게 A의 모든 부분 문자열을 구하고, 각각의 부분문자열에 대해서 B에 존재하는 지 체크하면서, 가장 긴 부분문자열을 저장해두는 방식일 것이다.
     - time complexity : O(n^2 * m)
-  - 스마트하게 문제를 해결하는 방법을 생각해보자. 
+  - 스마트하게 문제를 해결하는 방법을 생각해보자.
+  - edit distance에서 사용했던 distance matrix 기법을 응용해 볼 수 있다.
+    - matrix[i][j]를 현재 공통 부분문자열 길이라고 가정하자. 그러면 matrix[i+1][j+1]은 둘 중 하나다.
+    - A[i+1] = B[j+1]인 경우, matrix[i+1][j+1] = matrix[i][j] + 1
+    - A[i+1] != B[j+1]인 경우, matrix[i+1][j+1] = 0
+    - matrix에 값을 채우면서, 최대값 혹은 해당 i값을 기억해두면 된다.
+    - time complexity : O(n * m)
+    - space complexity : O(n * m)
+  - 별도의 추가 공간 없이 문제를 해결할 수 있을까? for loop 두번으로도 처리가 가능하다.
+  ```python
+  for i in n :
+    k = i
+    for j in m :
+      if k < n and A[k] == B[j] :
+        count += 1
+        k += 1
+      else :
+        k = i
+      longest = max(longest, count)
+  ```
+      
