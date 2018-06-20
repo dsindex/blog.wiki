@@ -20,6 +20,7 @@
     - btree, trie, hash
     - graph
   - edit distance
+  - longest common substring
   - string search
     - BM
     - KMP, aho-corasick
