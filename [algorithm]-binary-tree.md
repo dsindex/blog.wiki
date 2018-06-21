@@ -16,10 +16,16 @@
     - level h에 가능한 node의 최대값 : 2^h
     - perfect binary tree에서 node의 수가 n일 때, depth는 log(n+1) - 1
 - binary tree 순회
-  - stack (recursive call)
+  - stack(recursive)
     - in-order : left -> parent -> right
     - pre-order : parent -> left -> right
     - post-order : left -> parent -> right
   - queue
+    - level-order : level i를 모두 방문하고 level i+1으로 이동
+      - root를 enqueue
+      - while is_empty(queue)
+        - dequeue, visit
+        - left child enqueue
+        - right child enqueue
     
  
