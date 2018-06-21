@@ -26,7 +26,7 @@
         - src char -> dst char replace
     - back tracking 결과를 뒤집어서, empty symbol에 대해 그대로 적용하면 dst 문자열이 생성됨
 
-- sample code in c
+- sample code
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -113,6 +113,90 @@ int main(char** arg)
     - matrix에 값을 채우면서, 최대값 혹은 해당 i값을 기억해두면 된다.
     - time complexity : O(n * m)
     - space complexity : O(n * m)
+  - sample code
+```c
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+char* compute_lcs(char* A, char* B)
+{
+    int n,m,i,j;
+    int** matrix;
+
+    int max;
+    int max_i;
+    char* lcs = NULL;
+
+    n = strlen(A) + 1; // with start symbol
+    m = strlen(B) + 1; // with start symbol
+
+    // create matrix
+    matrix = (int**)malloc(n * sizeof(int*));
+    for( i = 0; i < n; i++ ) {
+        matrix[i] = (int*)malloc(m * sizeof(int));
+    }
+
+    // initialize matrix
+    for( i = 0; i < n; i++ ) {
+        matrix[i][0] = 0;
+    }
+    for( j = 0; j < m; j++ ) {
+        matrix[0][j] = 0;
+    }
+
+    // compute lcs matrix
+    max = 0;
+    max_i = 0;
+    for( i = 1; i < n; i++ ) {
+        for( j = 1; j < m; j++ ) {
+            if( A[i] == B[j] ) {
+                matrix[i][j] = matrix[i-1][j-1] + 1;
+                if( max < matrix[i][j] ) {
+                    max = matrix[i][j];
+                    max_i = i;
+                }
+            } else {
+                matrix[i][j] = 0;
+            }
+        }
+    }
+
+    // get lcs
+    if( max == 0 ) {
+        lcs = NULL;
+    } else {
+        lcs = (char*)malloc(max + 1); // max + 1
+        memcpy(lcs, &A[max_i - max + 1], max);
+        lcs[max] = '\0';
+    }
+
+    // destroy matrix
+    for( i = 0; i < n; i++ ) {
+        free(matrix[i]);
+    }
+    free(matrix);
+
+    return lcs;
+}
+
+int main(char** arg)
+{
+    char* A = "abcdefg";
+    //char* A = "1234567";
+    //char* A = "";
+    char* B = "xzubcdkko";
+    char* lcs;
+
+    lcs = compute_lcs(A, B);
+
+    fprintf(stdout, "lcs(%s, %s) = %s\n", A, B, lcs);
+
+    if( lcs ) free(lcs);
+
+    return 0;
+}
+```
   - 별도의 추가 공간 없이 문제를 해결할 수 있을까? for loop 두번으로도 처리가 가능하다.
   ```python
   for i in n :
