@@ -1,4 +1,4 @@
-- [binary tree](https://en.wikipedia.org/wiki/Binary_tree)
+- [binary tree](https://en.wikipedia.org/wiki/Binary_tree) 정의
 - binary tree 종류
   - full binary tree
     - 모든 node는 0개 혹은 2개의 child
