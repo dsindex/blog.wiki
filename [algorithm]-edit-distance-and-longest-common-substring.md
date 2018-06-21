@@ -198,15 +198,93 @@ int main(char** arg)
 }
 ```
   - 별도의 추가 공간 없이 문제를 해결할 수 있을까? for loop 두번으로도 처리가 가능하다.
-  ```python
-  for i in n :
-    k = i
-    for j in m :
-      if k < n and A[k] == B[j] :
-        count += 1
-        k += 1
-      else :
-        k = i
-      longest = max(longest, count)
-  ```
+```python
+for i in n :
+  k = i
+  for j in m :
+    if k < n and A[k] == B[j] :
+      count += 1
+      k += 1
+    else :
+      k = i
+    longest = max(longest, count)
+```
+  - sample code
+```c
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+char* compute_lcs(char* A, char* B)
+{
+    int n,m;
+    int i,j,k;
+
+    int count;
+    int max;
+    int max_i;
+    char* lcs = NULL;
+
+    n = strlen(A);
+    m = strlen(B);
+
+    max = 0;
+    max_i = 0;
+    // compute max, max_i
+    for( i = 0; i < n; i++ ) {
+        k = i;
+        count = 0;
+        for( j = 0; j < m; j++ ) {
+            if( k < n && A[k] == B[j] ) {
+                count += 1;
+                if( max < count ) {
+                    max = count;
+                    max_i = k;
+                    fprintf(stderr, "A[%d] = %c, B[%d] = %c\n", k, A[k], j, B[j]);
+                }
+                k += 1;
+            } else {
+                k = i;
+                count = 0;
+            }
+        }
+    }
+
+    fprintf(stderr, "max, max_i = %d, %d\n", max, max_i);
+
+    // get lcs
+    if( max == 0 ) {
+        lcs = NULL;
+    } else {
+        lcs = (char*)malloc(max + 1); // max + 1
+        memcpy(lcs, &A[max_i - max + 1], max);
+        lcs[max] = '\0';
+    }
+
+    return lcs;
+}
+
+int main(char** arg)
+{
+    char* A = "abcdefg";
+    //char* A = "1234567";
+    //char* A = "";
+    char* B = "xzubcdkko";
+    char* lcs;
+
+    lcs = compute_lcs(A, B);
+
+    fprintf(stdout, "lcs(%s, %s) = %s\n", A, B, lcs);
+
+    if( lcs ) free(lcs);
+
+    return 0;
+}
+
+A[1] = b, B[3] = b
+A[2] = c, B[4] = c
+A[3] = d, B[5] = d
+max, max_i = 3, 3
+lcs(abcdefg, xzubcdkko) = bcd
+```
       
