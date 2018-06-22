@@ -511,7 +511,7 @@ int main(int argc, char** argv)
 
   > n
 
-    : 데이터가 이미 정렬된 경우에는 linear time, 따라서, 이미 정렬된 list에 새로운 item을 추가할 때, 매우 효과적이다.
+    : 데이터가 이미 정렬된 경우에는 linear time, 따라서, ```이미 정렬된 list에 새로운 item을 추가할 때```, 매우 효과적이다.
 
 ### [selection sort](https://en.wikipedia.org/wiki/Selection_sort)
      
