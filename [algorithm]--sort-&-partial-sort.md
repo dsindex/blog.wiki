@@ -474,7 +474,24 @@ int main(int argc, char** argv)
     return 0;
 }
 ``` 
+
+### [selection sort](https://en.wikipedia.org/wiki/Selection_sort)
+
+### [insertion sort](https://en.wikipedia.org/wiki/Insertion_sort)
      
+### [merge sort](https://en.wikipedia.org/wiki/Merge_sort)
+
+- 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘.  
+  worst/average time complexity
+
+  > n*log(n)
+
+- 3개의 list를 가지고 합치면서 정렬할 때, 유용하다. 예를 들면, 2/3/5로 나눠지는 n번째 정수를 구할 때
+  - 1*2, 2*2, 3*2, 4*2, ...
+  - 1*3, 2*3, 3*3, 4*3, ...
+  - 1*5, 2*5, 3*5, 4*5, ...
+  - 이 3개의 list를 merge sort로 정렬해서 하나의 list로 만들면서 n번째를 계산하는 방법을 예를 들 수 있다. 
+
 ### [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
 - sorting을 배울때 가장 처음 배우는 알고리즘.  
@@ -482,9 +499,3 @@ int main(int argc, char** argv)
  
   > n^2  
 
-### [merge sort](https://en.wikipedia.org/wiki/Merge_sort)
-
-- 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘.  
-  worst/average time complexity
-
-  > n*log(n)
