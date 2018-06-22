@@ -61,7 +61,7 @@ void permute(int* list, int begin, int end)
     }
 }
 
-int main(char** argv)
+int main(int argc, char** argv)
 {
     int list[5] = {1,2,3,4,5};
 
@@ -101,7 +101,7 @@ void permute(int* list, int begin, int end, int r)
     }
 }
 
-int main(char** argv)
+int main(int argc, char** argv)
 {
     int list[5] = {1,2,3,4,5};
     int n, r;
