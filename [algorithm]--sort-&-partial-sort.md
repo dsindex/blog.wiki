@@ -66,7 +66,7 @@
 
 - heap sort의 핵심은 ``heapify``, ``shiftDown``(or ``shiftUp``) [animation](http://en.wikipedia.org/wiki/Heapsort#mediaviewer/File:Heapsort-example.gif)을 보면 금방 이해할 수 있다.   
 - [shiftDown과 shiftUp의 time complexity에 대해서](http://stackoverflow.com/questions/13025163/why-siftdown-is-better-than-siftup-in-heapify)    
-- worst/average time complexity  
+- worst/average/best time complexity  
 
   > n*log(n)  
 
@@ -488,7 +488,7 @@ int main(int argc, char** argv)
 
 - 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘.  
   
-- worst/average time complexity
+- worst/average/best time complexity
 
   > n*log(n)  
 
@@ -511,13 +511,13 @@ int main(int argc, char** argv)
 
   > n
 
-    : 데이터가 이미 정렬된 경우에는 linear time
+    : 데이터가 이미 정렬된 경우에는 linear time, 따라서, 이미 정렬된 list에 새로운 item을 추가할 때, 매우 효과적이다.
 
 ### [selection sort](https://en.wikipedia.org/wiki/Selection_sort)
      
 - list에서 최소값을 찾아서, 첫번째 포지션에 옮기고(swap) 그 다음 나머지 리스트에서 최소값을 찾아서 두번째 포지션에 옮기는 방식으로 정렬시킨다.
   
-- worst/average time complexity
+- worst/average/best time complexity
   
   > n^2
 
@@ -525,7 +525,7 @@ int main(int argc, char** argv)
 
 - sorting을 배울때 가장 처음 배우는 알고리즘이다. 인접한 두 item을 비교해서 swap하는 방식으로 처리한다.
   
-- worst/average time complexity 
+- worst/average/best time complexity 
  
   > n^2  
 
