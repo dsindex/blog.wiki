@@ -140,7 +140,7 @@ void levelorder(element_t* elements, int parent, int size)
     if( queue ) free(queue);
 }
 
-int main(char** argv)
+int main(int argc, char** argv)
 {
     int list[10] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
 
