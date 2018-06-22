@@ -86,7 +86,7 @@ int edit_distance(char* src, char* dst)
     return distance;
 }
 
-int main(char** arg)
+int main(int argc, char** argv)
 {
     char* src = "azced";
     char* dst = "abcdef";
@@ -180,7 +180,7 @@ char* compute_lcs(char* A, char* B)
     return lcs;
 }
 
-int main(char** arg)
+int main(int argc, char** argv)
 {
     char* A = "abcdefg";
     //char* A = "1234567";
@@ -264,7 +264,7 @@ char* compute_lcs(char* A, char* B)
     return lcs;
 }
 
-int main(char** arg)
+int main(int argc, char** argv)
 {
     char* A = "abcdefg";
     //char* A = "1234567";
