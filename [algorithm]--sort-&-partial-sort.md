@@ -179,7 +179,7 @@ void push_heap(int* heap, int hsize, int* htop, int item)
     }
 }
 
-int main(char** argv)
+int main(int argc, char** argv)
 {
     //int stream[11] = {8, 9, 1, 7, 5, 6, 2, 10, 3, 5, 8}; // -> 7 8 8 9 10
     int stream[11] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}; // -> 7 8 11 9 10
@@ -294,7 +294,7 @@ void print_heap(element_t** heap, int htop)
     fprintf(stdout, "\n");
 }
 
-int main(char** argv)
+int main(int argc, char** argv)
 {
     element_t   stream[11] = {
         {"a", 8},
@@ -440,7 +440,7 @@ int partition(int* list, int begin, int end, int pivot_index)
     return store_index;
 }
 
-int main(char** argv)
+int main(int argc, char** argv)
 {
     int list[11] = {8, 9, 1, 7, 5, 6, 2, 10, 3, 5, 8}; // -> store_index = 5, 8 9 7 8 10
     int topk = 5;
