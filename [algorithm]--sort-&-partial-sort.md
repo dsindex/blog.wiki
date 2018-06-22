@@ -46,7 +46,7 @@
 
     : 데이터가 이미 정렬된 경우 최악의 성능을 보인다. 이 상태에서 가장 왼쪽을 pivot으로 선택하면, 리스트 파티션은 1:n-1이 되고 다시 n-1에 대해서 동일하게 진행하면, 파티션에 의해서 로그 스케일로 줄어드는 효과가 없어지기 때문이다.
 
-- average time complexity  
+- average/best time complexity  
 
   > n*log(n)    
   
