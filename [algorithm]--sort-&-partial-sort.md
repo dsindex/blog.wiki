@@ -40,11 +40,13 @@
    이런 정보는 아래쪽에 quick select 알고리즘의 핵심 아이디어로 활용된다.  
    ```
  
-- 데이터가 이미 정렬된 경우 최악의 성능을 보인다. 이 상태에서 가장 왼쪽을 pivot으로 선택하면, 리스트 파티션은 1:n-1이 되고 다시 n-1에 대해서 동일하게 진행하면, 파티션에 의해서 로그 스케일로 줄어드는 효과가 없어지기 때문이다.
+- worst time complexity
 
   > n^2  
 
-- best case일 때   
+    : 데이터가 이미 정렬된 경우 최악의 성능을 보인다. 이 상태에서 가장 왼쪽을 pivot으로 선택하면, 리스트 파티션은 1:n-1이 되고 다시 n-1에 대해서 동일하게 진행하면, 파티션에 의해서 로그 스케일로 줄어드는 효과가 없어지기 때문이다.
+
+- average time complexity  
 
   > n*log(n)    
   
@@ -54,7 +56,8 @@
   간단하게 생각하면 partition이 나눠지더라고 stack tree의 같은 depth는 O(n)만큼 연산을 해야하고, tree의 depth는 O(log(n))이라서, 곱을 하면 n*log(n)만큼 필요하다.
 
 - 기본적으로 recursive 방식이므로 stack의 depth와 크기가 매우 커질 가능성이 있다.  
-  space complexity  
+  
+- space complexity  
 
   > log(n)  
 
@@ -92,10 +95,14 @@
      : 들어갈 위치를 찾으면 해당 위치에 element를 insert   
      : 이때, bucket에 대한 memory move 연산을 수행  
   bucket의 사이즈는 일반적으로 매우 작기 때문에 매우 빠르게 상위 k건을 구할 수 있다.   
-  time complexity  
+  
+- time complexity  
+
   > n * log(k) * (memory move time)  
 
 - 결과를 저장하는 자료구조를 heap으로 할 경우 memory move 연산 없이 가능하기 때문에   
+
+- time complexity
 
   > n * log(k) + k * log(k)
 
@@ -389,13 +396,15 @@ int main(int argc, char** argv)
 - quick select  
   quick sort에서 사용되는 inner partion의 응용  
   k-th element를 선택하는 알고리즘이다.   
-  time complexity
+  
+- time complexity
 
   > n  
 
 - 이러한 quick select 알고리즘을 들여다 보면,  k-th elment를 선택하고 나면,  
   그것을 기준으로 오른쪽 배열이 바로 top-k list라는 것을 알 수 있을 것이다.    
-  time complexity  
+  
+- time complexity  
 
   > n + k*log(k)  
 
@@ -475,27 +484,48 @@ int main(int argc, char** argv)
 }
 ``` 
 
-### [selection sort](https://en.wikipedia.org/wiki/Selection_sort)
-
-### [insertion sort](https://en.wikipedia.org/wiki/Insertion_sort)
-     
 ### [merge sort](https://en.wikipedia.org/wiki/Merge_sort)
 
 - 대용량 데이터를 정렬할때 유용하게 사용되는 알고리즘.  
-  worst/average time complexity
+  
+- worst/average time complexity
 
-  > n*log(n)
+  > n*log(n)  
 
 - 3개의 list를 가지고 합치면서 정렬할 때, 유용하다. 예를 들면, 2/3/5로 나눠지는 n번째 정수를 구할 때
   - 1*2, 2*2, 3*2, 4*2, ...
   - 1*3, 2*3, 3*3, 4*3, ...
   - 1*5, 2*5, 3*5, 4*5, ...
-  - 이 3개의 list를 merge sort로 정렬해서 하나의 list로 만들면서 n번째를 계산하는 방법을 예를 들 수 있다. 
+  - 이 3개의 list를 merge sort로 정렬해서 하나의 list로 만들면서 n번째를 계산하는 방법을 예를 들 수 있다.
+    - 단, 이미 입력 list들은 이미 정렬되어 있는 경우 효과적이다.
+
+### [insertion sort](https://en.wikipedia.org/wiki/Insertion_sort)
+
+- position을 이동하면서, 현재 item이 들어가야할 위치를 찾아서 집어 넣는 방식으로 정렬된다.
+  
+- worst/average time complexity
+
+  > n^2
+
+- best time complexity
+
+  > n
+
+    : 데이터가 이미 정렬된 경우에는 linear time
+
+### [selection sort](https://en.wikipedia.org/wiki/Selection_sort)
+     
+- list에서 최소값을 찾아서, 첫번째 포지션에 옮기고(swap) 그 다음 나머지 리스트에서 최소값을 찾아서 두번째 포지션에 옮기는 방식으로 정렬시킨다.
+  
+- worst/average time complexity
+  
+  > n^2
 
 ### [bubble sort](http://en.wikipedia.org/wiki/Bubble_sort)
 
-- sorting을 배울때 가장 처음 배우는 알고리즘.  
-  time complexity 
+- sorting을 배울때 가장 처음 배우는 알고리즘이다. 인접한 두 item을 비교해서 swap하는 방식으로 처리한다.
+  
+- worst/average time complexity 
  
   > n^2  
 
