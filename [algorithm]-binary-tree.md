@@ -18,6 +18,8 @@
 - binary tree 순회
   - stack(recursive)
     - in-order : left -> parent -> right
+      - 만약 binary search tree(left <= parent <= right 관계를 만족하는 binary tree)라고 한다면, 특정 node에서 in-order traversal하면 항상, 그 node보다 더 작은 왼쪽 방향 node들을 정렬된 순서로 방문된다. 그리고 나서 node 자신을 방문하고, 오를쪽 방향 node들을 정렬된 순서로 방문한다. 
+      - 따라서, binary search tree에서 k번째 작은 값을 구하는 방법에 참조할 수 있다. 물론, 배열로 구현된 경우는 array의 index로 바로 접근 가능하다. 
     - pre-order : parent -> left -> right
     - post-order : left -> parent -> right
   - queue
