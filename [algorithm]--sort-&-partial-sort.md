@@ -258,6 +258,7 @@ element_t* pop_heap(element_t** heap, int hsize, int* htop)
     int lcidx, rcidx;
     element_t* element;
 
+    if( *htop == 0 ) return NULL;
     // pop heap[0]
     element = heap[0];
     // move last to root
