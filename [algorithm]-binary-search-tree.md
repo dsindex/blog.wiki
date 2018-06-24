@@ -21,6 +21,14 @@
   - ‘node->left = insert(node->left, key)’
   - ‘node->right = insert(node->right, key)’
 - delete key
+  - insert와 비슷한 방식으로 구현
+    - delete(root, key) recursively
+    - 일단 해당 key를 찾아야한다.
+    - 해당 key node가 leaf
+      - free하고 null 리턴
+    - 해당 key node가 left child만 있음
+      - left child key를 복사
+      - delete(left child, left child key)
 - catalan number
   - n개의 숫자로 구성 가능한 bst의 개수는 catalan number
     - C(0) : 1
