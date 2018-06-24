@@ -1,14 +1,28 @@
 - [binary search tree](https://en.m.wikipedia.org/wiki/Binary_search_tree)
-- 정의
+- definition
   - root node의 left child는 root보다 작다
   - root node의 right child는 root보다 크다
   - node는 중복없이 uniq해야한다.
   - left, right child 역시 binary search tree(recursive definition)
-- 특징
+- property
   - 오름차순으로 정렬되어 있음(in-order traversal)
   - root의 left most child는 최소값
   - root의 right most child는 최대값
+- traversal
+  - in-order
+    - bst에 저장된 키값을 오름차순으로 순회
+  - pre-order
+    - bst를 serialize할 때 사용
+  - post-order
+- find key
+  - recursive 혹은 while loop로 구현 가능
+- insert key
+  - ‘root = insert(root, key)’
+  - ‘node->left = insert(node->left, key)’
+  - ‘node->right = insert(node->right, key)’
+- delete key
+- catalan number
   - n개의 숫자로 구성 가능한 bst의 개수는 catalan number
     - C(0) : 1
-    - C(1) : 1, 1이 root
-    - C(n) = C(0)*C(n-1) + C(1)*C(n-2)
+    - C(1) : 1
+    - C(n) = C(0)*C(n-1) + C(1)*C(n-2) + ... C(n-1)*C(0)
