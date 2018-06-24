@@ -17,18 +17,27 @@
 - find key
   - recursive 혹은 while loop로 구현 가능
 - insert key
-  - ‘root = insert(root, key)’
-  - ‘node->left = insert(node->left, key)’
-  - ‘node->right = insert(node->right, key)’
+  - root = insert(root, key)
+  - if(!node) return make_node(key)
+  - 작으면, node->left = insert(node->left, key)
+  - 크면, node->right = insert(node->right, key)
+  - 같으면, return node
 - delete key
   - insert와 비슷한 방식으로 구현
-    - delete(root, key) recursively
-    - 일단 해당 key를 찾아야한다.
-    - 해당 key node가 leaf
-      - free하고 null 리턴
-    - 해당 key node가 left child만 있음
-      - left child key를 복사
-      - delete(left child, left child key)
+  - delete(root, key) recursively
+  - 일단 해당 key를 찾아야한다.
+  - 해당 key node가 leaf
+    - free(node)
+    - return null
+  - 해당 key node가 left child만 있음
+    - free(node)
+    - return node->right
+  - 해당 key node가 right child만 있음
+    - free(node)
+    - return node->left
+  - 해당 key node가 left,right child 모두 있음
+    - right successor, rkey를 찾는다
+    - node->right = delete(node->right, rkey)
 - catalan number
   - n개의 숫자로 구성 가능한 bst의 개수는 catalan number
     - C(0) : 1
