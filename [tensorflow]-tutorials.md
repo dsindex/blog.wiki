@@ -165,10 +165,74 @@
   ```
   - dot product of two vectors
   ```
-  x = [x1, x2, ..., xn]
-  y = [y1, y2, ..., yn] 
+  x = [x1, x2, ..., xn], shape=(n,)
+  y = [y1, y2, ..., yn], shape=(n,)
   dot_product = tf.reduce_sum(tf.multiply(x, y))
   dot_product = tf.matmul(x, tf.reshape(y, [-1, 1]))
+
+  x = tf.placeholder(tf.float32, shape=(1024))
+  y = tf.placeholder(tf.float32, shape=(1024))
+  s = tf.reduce_sum(tf.multiply(x, y))
+  with tf.Session() as sess:
+      rand_array1 = np.random.rand(1024)
+      rand_array2 = np.random.rand(1024)
+      ret = sess.run(s, feed_dict={x: rand_array1, y: rand_array2})
+      print type(ret)
+      print ret
+
+  <type 'numpy.float32'>
+  251.711
+  ```
+  - reshape
+  ```
+  # tensor 't' is [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  # tensor 't' has shape [9]
+  reshape(t, [3, 3]) ==> [[1, 2, 3],
+                          [4, 5, 6],
+                          [7, 8, 9]]
+
+  # tensor 't' is [[[1, 1], [2, 2]],
+  #                [[3, 3], [4, 4]]]
+  # tensor 't' has shape [2, 2, 2]
+  reshape(t, [2, 4]) ==> [[1, 1, 2, 2],
+                          [3, 3, 4, 4]]
+
+  # tensor 't' is [[[1, 1, 1],
+  #                 [2, 2, 2]],
+  #                [[3, 3, 3],
+  #                 [4, 4, 4]],
+  #                [[5, 5, 5],
+  #                 [6, 6, 6]]]
+  # tensor 't' has shape [3, 2, 3]
+  # pass '[-1]' to flatten 't'
+  reshape(t, [-1]) ==> [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6]
+
+  # -1 can also be used to infer the shape
+
+  # -1 is inferred to be 9:
+  reshape(t, [2, -1]) ==> [[1, 1, 1, 2, 2, 2, 3, 3, 3],
+                           [4, 4, 4, 5, 5, 5, 6, 6, 6]]
+  # -1 is inferred to be 2:
+  reshape(t, [-1, 9]) ==> [[1, 1, 1, 2, 2, 2, 3, 3, 3],
+                           [4, 4, 4, 5, 5, 5, 6, 6, 6]]
+  # -1 is inferred to be 3:
+  reshape(t, [ 2, -1, 3]) ==> [[[1, 1, 1],
+                                [2, 2, 2],
+                                [3, 3, 3]],
+                               [[4, 4, 4],
+                                [5, 5, 5],
+                                [6, 6, 6]]]
+
+  # tensor 't' is [7]
+  # shape `[]` reshapes to a scalar
+  reshape(t, []) ==> 7
+
+  * reshape는 일단 flatten을 한 다음([-1]), 다른 shape로 변형하는 방식으로 생각하는게 편하다. 
+  ```
+  - dot product of two vectors using matmul 
+  ```
+  * 위에서 나온 dot product 문젤를 tf.matmul()로 해결해보자. 그러려면 우선 x, y를 각각 matrix로 reshape()해야한다. 
+ 
   ```
 
 ### etc
