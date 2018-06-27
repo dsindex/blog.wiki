@@ -23,7 +23,7 @@
     dtype : 'float16, float32, float64, int32, int64'
   ```
 
-- operators and placeholder
+- operators
 
   - add and assign
   ```
