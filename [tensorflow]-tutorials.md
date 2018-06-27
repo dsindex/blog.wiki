@@ -1,4 +1,71 @@
-- [my own collection of tutorial codes for tensorflow](https://github.com/dsindex/tensorflow)
+### tutorial code
+
+- [tutorial](https://github.com/dsindex/tensorflow)
+
+### basic
+
+- data types
+  - constant
+  ```
+  one = tf.constant(1)
+  input1 = tf.constant(3.0)
+  ```
+  - variable
+  ```
+  state = tf.Variable(0, name="counter")
+  W1 = tf.Variable(tf.random_uniform([1], -1.0, 1.0), name="W1")
+
+  * tf.random_uniform(shape, min, max, dtype=float32)
+    shape : 1-D (vector)
+    min, max : 0-D (scalar)
+    dtype : 'float16, float32, float64, int32, int64'
+  ```
+
+- operators
+  - add and assign
+  ```
+  state = tf.Variable(0, name="counter") # state = 0
+  one = tf.constant(1)                   # one = 1
+  new_value = tf.add(state, one)         # new_value = state + one
+  update = tf.assign(state, new_value)   # state = new_value
+  init_op = tf.global_variables_initializer()
+  with tf.Session() as sess:
+      sess.run(init_op)
+      print 'state : {}, one : {}'.format(sess.run(state), sess.run(one))
+      print 'new_value : {}, update : {}'.format(sess.run(new_value), sess.run(update))
+      print 'state : {}'.format(sess.run(state))
+      for _ in range(3):
+        sess.run(update)
+        print 'state : {}'.format(sess.run(state))
+
+  state : 0, one : 1
+  new_value : 1, update : 1
+  state : 1
+  state : 2
+  state : 3
+  state : 4
+
+  * 일반적은 프로그래밍 언어와는 다른 computation graph 실행 대한 기본적인 컨셉을 확인 할 수 있다.
+  ```
+  - multiply
+  ```
+  input1 = tf.constant(3.0)
+  input2 = tf.constant(2.0)
+  input3 = tf.constant(5.0)
+  intermed = tf.add(input2, input3)
+  mul = tf.multiply(input1, intermed)
+  with tf.Session() as sess:
+      result = sess.run([mul, intermed])
+      print '[mul, intermed] = [%s, %s]' % (result[0], result[1])
+  
+  [mul, intermed] = [21.0, 7.0]
+
+  * sess.run([mul, intermed])은 각각의 operator를 순차적으로 실행한다. mul을 계산하기 위해서 이미 intermed를 계산하긴 했지만, 
+    다시 intermed 계산을 요청했으므로 다시 계산을 한다. 하지만, intermed는 input2, input3의 상수합이므로 항상 고정이다.
+    만약, input2, input3가 variable이고 mul의 computation graph상에서 업데이트된다면, intermed값은 두번째 실행에서 달라질 수 있다.
+  ```
+
+### etc
 
 - tensordot
   - https://stackoverflow.com/questions/43067338/tensor-multiplication-in-tensorflow
