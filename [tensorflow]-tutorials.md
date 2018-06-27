@@ -5,11 +5,13 @@
 ### basic
 
 - data types
+
   - constant
   ```
   one = tf.constant(1)
   input1 = tf.constant(3.0)
   ```
+
   - variable
   ```
   state = tf.Variable(0, name="counter")
@@ -22,6 +24,7 @@
   ```
 
 - operators and placeholder
+
   - add and assign
   ```
   state = tf.Variable(0, name="counter") # state = 0
@@ -47,6 +50,7 @@
 
   * 일반적은 프로그래밍 언어와는 다른 computation graph 실행 대한 기본적인 컨셉을 확인 할 수 있다.
   ```
+
   - multiply
   ```
   input1 = tf.constant(3.0)
@@ -64,7 +68,8 @@
     다시 intermed 계산을 요청했으므로 다시 계산을 한다. 하지만, intermed는 input2, input3의 상수합이므로 항상 고정이다.
     만약, input2, input3가 variable이고 mul의 computation graph상에서 업데이트된다면, intermed값은 두번째 실행에서 달라질 수 있다.
   ```
-  - multiply and placeholder
+
+  - placeholder
   ```
   input1 = tf.placeholder(tf.float32)
   input2 = tf.placeholder(tf.float32)
@@ -103,7 +108,40 @@
   [ 0.15273468  0.69215459  0.86456978 ...,  0.0014212   0.45116359
     0.53765297]
   ```
-  - matmul and transpose
+
+  - transpose
+  ```
+  기본적으로 2-D tensor에서 perm=[1,0]이다. 즉, n-D tensor에서는 perm=[n-1, n-2, .., 1, 0]
+  예를 들면, 
+  (2,3) -> (3,2) with perm=[1,0]
+  (2,2,3) -> (3, 2, 2) with perm=[2,1,0]
+
+  x = tf.constant([[1, 2, 3], [4, 5, 6]])
+  tf.transpose(x)  # [[1, 4]
+                   #  [2, 5]
+                   #  [3, 6]]
+
+  tf.transpose(x, perm=[1, 0])  # [[1, 4]
+                                #  [2, 5]
+                                #  [3, 6]]
+
+  x = tf.constant([[[ 1,  2,  3],
+                    [ 4,  5,  6]],
+                   [[ 7,  8,  9],
+                    [10, 11, 12]]])
+
+  tf.transpose(x, perm=[0, 2, 1])  # [[[1,  4],
+                                   #   [2,  5],
+                                   #   [3,  6]],
+                                   #  [[7, 10],
+                                   #   [8, 11],
+                                   #   [9, 12]]]
+
+  perm을 [0,2,1]로 설정한 위와 같은 경우를 해석해보면, 첫번째 차원은 그대로 두고, 그 아래쪽 차원에 대해서만 transpose를 
+  하라는 의미로 해석하면 된다. 
+  ```
+
+  - matmul
   ```
   x = tf.placeholder(tf.float32, shape=(1024, 512))
   x_t = tf.transpose(x)
@@ -133,36 +171,8 @@
 
   * nxm, mxk matrix를 곱하는 연산을 수행한다. 결과는 nxk matrix가 된다. 
   * np.dot()와 같은 동작을 한다.
-  * tf.transpose
-    기본적으로 2-D tensor에서 perm=[1,0]이다. 즉, n-D tensor에서는 perm=[n-1, n-2, .., 1, 0]
-    예를 들면, 
-    (2,3) -> (3,2) with perm=[1,0]
-    (2,2,3) -> (3, 2, 2) with perm=[2,1,0]
-
-    x = tf.constant([[1, 2, 3], [4, 5, 6]])
-    tf.transpose(x)  # [[1, 4]
-                     #  [2, 5]
-                     #  [3, 6]]
-
-    tf.transpose(x, perm=[1, 0])  # [[1, 4]
-                                  #  [2, 5]
-                                  #  [3, 6]]
-
-    x = tf.constant([[[ 1,  2,  3],
-                      [ 4,  5,  6]],
-                     [[ 7,  8,  9],
-                      [10, 11, 12]]])
-
-    tf.transpose(x, perm=[0, 2, 1])  # [[[1,  4],
-                                     #   [2,  5],
-                                     #   [3,  6]],
-                                     #  [[7, 10],
-                                     #   [8, 11],
-                                     #   [9, 12]]]
-
-    perm을 [0,2,1]로 설정한 위와 같은 경우를 해석해보면, 첫번째 차원은 그대로 두고, 그 아래쪽 차원에 대해서만 transpose를 
-    하라는 의미로 해석하면 된다. 
   ```
+
   - dot product of two vectors
   ```
   x = [x1, x2, ..., xn], shape=(n,)
@@ -183,6 +193,7 @@
   <type 'numpy.float32'>
   251.711
   ```
+
   - reshape
   ```
   # tensor 't' is [1, 2, 3, 4, 5, 6, 7, 8, 9]
@@ -229,10 +240,38 @@
 
   * reshape는 일단 flatten을 한 다음([-1]), 다른 shape로 변형하는 방식으로 생각하는게 편하다. 
   ```
+
   - dot product of two vectors using matmul 
   ```
   * 위에서 나온 dot product 문젤를 tf.matmul()로 해결해보자. 그러려면 우선 x, y를 각각 matrix로 reshape()해야한다. 
  
+  x = tf.placeholder(tf.float32, shape=(1024))
+  print x
+  x_mat = tf.reshape(x, [1, -1])
+  print x_mat
+  y = tf.placeholder(tf.float32, shape=(1024))
+  print y
+  y_mat = tf.reshape(y, [-1, 1])
+  print y_mat
+  s = tf.matmul(x_mat, y_mat)
+  print s
+  with tf.Session() as sess:
+      rand_array1 = np.random.rand(1024)
+      rand_array2 = np.random.rand(1024)
+      ret = sess.run(s, feed_dict={x: rand_array1, y: rand_array2})
+      print type(ret)
+      print ret
+
+  Tensor("Placeholder_6:0", shape=(1024,), dtype=float32)
+  Tensor("Reshape:0", shape=(1, 1024), dtype=float32)
+  Tensor("Placeholder_7:0", shape=(1024,), dtype=float32)
+  Tensor("Reshape_1:0", shape=(1024, 1), dtype=float32)
+  Tensor("MatMul_1:0", shape=(1, 1), dtype=float32)
+  <type 'numpy.ndarray'>
+  [[ 258.30877686]]
+
+  * 1x1 matrix가 결과값이라서 위와 같이 ndarray로 나오게 된다. 이를 하나의 scalar 값으로 얻어내려면
+    scalar = tf.reshape(s, [])
   ```
 
 ### etc
