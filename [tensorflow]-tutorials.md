@@ -21,7 +21,7 @@
     dtype : 'float16, float32, float64, int32, int64'
   ```
 
-- operators
+- operators and placeholder
   - add and assign
   ```
   state = tf.Variable(0, name="counter") # state = 0
@@ -63,6 +63,112 @@
   * sess.run([mul, intermed])은 각각의 operator를 순차적으로 실행한다. mul을 계산하기 위해서 이미 intermed를 계산하긴 했지만, 
     다시 intermed 계산을 요청했으므로 다시 계산을 한다. 하지만, intermed는 input2, input3의 상수합이므로 항상 고정이다.
     만약, input2, input3가 variable이고 mul의 computation graph상에서 업데이트된다면, intermed값은 두번째 실행에서 달라질 수 있다.
+  ```
+  - multiply and placeholder
+  ```
+  input1 = tf.placeholder(tf.float32)
+  input2 = tf.placeholder(tf.float32)
+  output = tf.multiply(input1, input2)
+  with tf.Session() as sess:
+      ret = sess.run([output], feed_dict={input1:7., input2:2.})
+      print type(ret)
+      print ret
+
+  <type 'list'>
+  [14.0]
+
+  with tf.Session() as sess:
+      ret = sess.run([output], feed_dict={input1:[7.], input2:[2.]})
+      print type(ret)
+      print ret
+
+  <type 'list'>
+  [array([ 14.], dtype=float32)]
+
+  * placeholder를 사용하면, runtime에 데이터를 받아서 computation graph에 사용 가능하다.
+  * placeholder의 입력으로 list을 주면, tf.multiply()는 element-wise 곱을 수행한다. 
+    즉, [7.0] x [2.0] => [14.0]
+  * 만약에 input1, input2의 shape이 (n)이라면 길이가 n인 두개의 vector를 element-wise 곱하는 셈이다.
+  * np.multiply()와 같은 동작을 한다.  
+
+  x = tf.placeholder(tf.float32, shape=(1024))
+  y = tf.multiply(x, x)
+  with tf.Session() as sess:
+      rand_array = np.random.rand(1024)
+      ret = sess.run(y, feed_dict={x: rand_array})
+      print type(ret)
+      print ret
+
+  <type 'numpy.ndarray'>
+  [ 0.15273468  0.69215459  0.86456978 ...,  0.0014212   0.45116359
+    0.53765297]
+  ```
+  - matmul and transpose
+  ```
+  x = tf.placeholder(tf.float32, shape=(1024, 512))
+  x_t = tf.transpose(x)
+  y = tf.matmul(x, x_t)
+  with tf.Session() as sess:
+      rand_array = np.random.rand(1024, 512)
+      ret = sess.run(y, feed_dict={x: rand_array})
+      print y
+      print type(ret)
+      print ret
+
+  Tensor("MatMul:0", shape=(1024, 1024), dtype=float32)
+  <type 'numpy.ndarray'>
+  [[ 172.12255859  124.87621307  134.43304443 ...,  129.57463074
+     131.86819458  130.65335083]
+   [ 124.87621307  163.84048462  128.93688965 ...,  124.59474945
+     130.38475037  126.66072845]
+   [ 134.43304443  128.93688965  181.96081543 ...,  127.32913971
+     129.78352356  132.991745  ]
+   ...,
+   [ 129.57463074  124.59474945  127.32913971 ...,  163.7043457   126.32941437
+     123.82479858]
+   [ 131.86819458  130.38475037  129.78352356 ...,  126.32941437
+     175.18145752  132.46318054]
+   [ 130.65335083  126.66072845  132.991745   ...,  123.82479858
+     132.46318054  172.30285645]]
+
+  * nxm, mxk matrix를 곱하는 연산을 수행한다. 결과는 nxk matrix가 된다. 
+  * np.dot()와 같은 동작을 한다.
+  * tf.transpose
+    기본적으로 2-D tensor에서 perm=[1,0]이다. 즉, n-D tensor에서는 perm=[n-1, n-2, .., 1, 0]
+    예를 들면, 
+    (2,3) -> (3,2) with perm=[1,0]
+    (2,2,3) -> (3, 2, 2) with perm=[2,1,0]
+
+    x = tf.constant([[1, 2, 3], [4, 5, 6]])
+    tf.transpose(x)  # [[1, 4]
+                     #  [2, 5]
+                     #  [3, 6]]
+
+    tf.transpose(x, perm=[1, 0])  # [[1, 4]
+                                  #  [2, 5]
+                                  #  [3, 6]]
+
+    x = tf.constant([[[ 1,  2,  3],
+                      [ 4,  5,  6]],
+                     [[ 7,  8,  9],
+                      [10, 11, 12]]])
+
+    tf.transpose(x, perm=[0, 2, 1])  # [[[1,  4],
+                                     #   [2,  5],
+                                     #   [3,  6]],
+                                     #  [[7, 10],
+                                     #   [8, 11],
+                                     #   [9, 12]]]
+
+    perm을 [0,2,1]로 설정한 위와 같은 경우를 해석해보면, 첫번째 차원은 그대로 두고, 그 아래쪽 차원에 대해서만 transpose를 
+    하라는 의미로 해석하면 된다. 
+  ```
+  - dot product of two vectors
+  ```
+  x = [x1, x2, ..., xn]
+  y = [y1, y2, ..., yn] 
+  dot_product = tf.reduce_sum(tf.multiply(x, y))
+  dot_product = tf.matmul(x, tf.reshape(y, [-1, 1]))
   ```
 
 ### etc
