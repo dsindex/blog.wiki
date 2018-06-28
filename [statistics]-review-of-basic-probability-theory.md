@@ -8,7 +8,7 @@ statistics 관련된 논문이나 자료를 볼때, 항상 terminology가 이해
 * event
   - 다른 말 : 사건
   - subset of sample space
-  - 예, empty, {1},{6},{1,5},{1,4,5},....,{1,2,3,4,5,6}
+  - 예, {},{1},{6},{1,5},{1,4,5},....,{1,2,3,4,5,6}
 
 * probability measures(or simply probability)
   - 다른 말 : 확률
