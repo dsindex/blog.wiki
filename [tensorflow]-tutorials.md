@@ -175,11 +175,6 @@
 
   - dot product of two vectors
   ```
-  x = [x1, x2, ..., xn], shape=(n,)
-  y = [y1, y2, ..., yn], shape=(n,)
-  dot_product = tf.reduce_sum(tf.multiply(x, y))
-  dot_product = tf.matmul(x, tf.reshape(y, [-1, 1]))
-
   x = tf.placeholder(tf.float32, shape=(1024))
   y = tf.placeholder(tf.float32, shape=(1024))
   s = tf.reduce_sum(tf.multiply(x, y))
@@ -272,6 +267,18 @@
 
   * 1x1 matrix가 결과값이라서 위와 같이 ndarray로 나오게 된다. 이를 하나의 scalar 값으로 얻어내려면
     scalar = tf.reshape(s, [])
+  ```
+
+  - stack and unstack
+  ```
+  * stack
+  x = tf.constant([1, 4])
+  y = tf.constant([2, 5])
+  z = tf.constant([3, 6])
+  tf.stack([x, y, z])  # [[1, 4], [2, 5], [3, 6]] (Pack along first dim.)
+  tf.stack([x, y, z], axis=1)  # [[1, 2, 3], [4, 5, 6]]
+
+  * unstack
   ```
 
 ### etc
