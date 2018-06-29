@@ -277,27 +277,6 @@
   z = tf.constant([3, 6])
   tf.stack([x, y, z])  # [[1, 4], [2, 5], [3, 6]] (Pack along first dim.)
   tf.stack([x, y, z], axis=1)  # [[1, 2, 3], [4, 5, 6]]
-
-  약간 다른 테스트를 해보자. 
-
-  m = tf.Variable([x,y,z])
-  mt = tf.convert_to_tensor(m)
-  s0 = tf.stack(mt, axis=0)   # pack along first dim
-  #s1 = tf.stack(mt, axis=1)   # pack along second dim
-
-  init_op = tf.global_variables_initializer()
-  with tf.Session() as sess:
-      sess.run(init_op)
-      print x
-      print m
-      print sess.run(m)
-      print mt
-      print sess.run(mt)
-      print sess.run(s0)
-      print mt
-      #print sess.run(s1)
-
-  s1에서는 오류가 발생한다. 어째서?
   
   * unstack
   ```
