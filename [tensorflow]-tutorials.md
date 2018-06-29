@@ -289,6 +289,9 @@
   이들을 묶어준다고 보면 된다.
   위 예제에서는 (2,3) shape가 (3,2) shape로 변하게 되는데,
   transpose 연산과 동일한 결과가 나오게 된다.
+
+  2*2*2 tensor에서 예제
+  https://www.dotnetperls.com/stack-tensorflow
   
   * unstack
   ```
