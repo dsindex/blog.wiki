@@ -295,6 +295,14 @@
   
   * unstack
   ```
+  - reduce_max and abs
+  ```
+  self.input_data = tf.placeholder(tf.float32, [None, args.sentence_length, args.word_dim])
+  words_used_in_sent = tf.sign(tf.reduce_max(tf.abs(self.input_data), reduction_indices=2))
+  self.length = tf.cast(tf.reduce_sum(words_used_in_sent, reduction_indices=1), tf.int32)
+
+  * 
+  ```
 
 ### etc
 
