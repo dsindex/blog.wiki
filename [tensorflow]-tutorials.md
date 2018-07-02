@@ -64,9 +64,12 @@
   
   [mul, intermed] = [21.0, 7.0]
 
-  * sess.run([mul, intermed])은 각각의 operator를 순차적으로 실행한다. mul을 계산하기 위해서 이미 intermed를 계산하긴 했지만, 
-    다시 intermed 계산을 요청했으므로 다시 계산을 한다. 하지만, intermed는 input2, input3의 상수합이므로 항상 고정이다.
-    만약, input2, input3가 variable이고 mul의 computation graph상에서 업데이트된다면, intermed값은 두번째 실행에서 달라질 수 있다.
+  * sess.run([mul, intermed])은 각각의 operator를 순차적으로 실행한다. 
+    mul을 계산하기 위해서 이미 intermed를 계산하긴 했지만, 
+    다시 intermed 계산을 요청했으므로 다시 계산을 한다. 
+    하지만, intermed는 input2, input3의 상수합이므로 항상 고정이다.
+    만약, input2, input3가 variable이고 mul의 computation graph상에서 
+    업데이트된다면, intermed값은 두번째 실행에서 달라질 수 있다.
   ```
 
   - placeholder
@@ -93,7 +96,8 @@
   * placeholder를 사용하면, runtime에 데이터를 받아서 computation graph에 사용 가능하다.
   * placeholder의 입력으로 list을 주면, tf.multiply()는 element-wise 곱을 수행한다. 
     즉, [7.0] x [2.0] => [14.0]
-  * 만약에 input1, input2의 shape이 (n)이라면 길이가 n인 두개의 vector를 element-wise 곱하는 셈이다.
+  * 만약에 input1, input2의 shape이 (n)이라면 길이가 n인 두개의 vector를 
+    element-wise 곱하는 셈이다.
   * np.multiply()와 같은 동작을 한다.  
 
   x = tf.placeholder(tf.float32, shape=(1024))
@@ -111,7 +115,8 @@
 
   - transpose
   ```
-  기본적으로 2-D tensor에서 perm=[1,0]이다. 즉, n-D tensor에서는 perm=[n-1, n-2, .., 1, 0]
+  기본적으로 2-D tensor에서 perm=[1,0]이다. 
+  즉, n-D tensor에서는 perm=[n-1, n-2, .., 1, 0]
   예를 들면, 
   (2,3) -> (3,2) with perm=[1,0]
   (2,2,3) -> (3, 2, 2) with perm=[2,1,0]
@@ -137,8 +142,8 @@
                                    #   [8, 11],
                                    #   [9, 12]]]
 
-  perm을 [0,2,1]로 설정한 위와 같은 경우를 해석해보면, 첫번째 차원은 그대로 두고, 그 아래쪽 차원에 대해서만 transpose를 
-  하라는 의미로 해석하면 된다. 
+  perm을 [0,2,1]로 설정한 위와 같은 경우를 해석해보면, 첫번째 차원은 그대로 두고, 
+  그 아래쪽 차원에 대해서만 transpose 하라는 의미로 해석하면 된다. 
   ```
 
   - matmul
@@ -233,12 +238,14 @@
   # shape `[]` reshapes to a scalar
   reshape(t, []) ==> 7
 
-  * reshape는 일단 flatten을 한 다음([-1]), 다른 shape로 변형하는 방식으로 생각하는게 편하다. 
+  * reshape는 일단 flatten을 한 다음([-1]), 
+    다른 shape로 변형하는 방식으로 생각하는게 편하다. 
   ```
 
   - dot product of two vectors using matmul 
   ```
-  * 위에서 나온 dot product 문젤를 tf.matmul()로 해결해보자. 그러려면 우선 x, y를 각각 matrix로 reshape()해야한다. 
+  * 위에서 나온 dot product 문젤를 tf.matmul()로 해결해보자. 
+    그러려면 우선 x, y를 각각 matrix로 reshape()해야한다. 
  
   x = tf.placeholder(tf.float32, shape=(1024))
   print x
@@ -265,7 +272,8 @@
   <type 'numpy.ndarray'>
   [[ 258.30877686]]
 
-  * 1x1 matrix가 결과값이라서 위와 같이 ndarray로 나오게 된다. 이를 하나의 scalar 값으로 얻어내려면
+  * 1x1 matrix가 결과값이라서 위와 같이 ndarray로 나오게 된다. 
+    이를 하나의 scalar 값으로 얻어내려면
     scalar = tf.reshape(s, [])
   ```
 
@@ -310,16 +318,16 @@
   - https://stackoverflow.com/questions/43067338/tensor-multiplication-in-tensorflow
 
 - loss(cost)
+  - multi class classification 1
 ```
-# multi class classification
 prediction = tf.nn.softmax(output)
 cross_entropy = -tf.reduce_sum(target * tf.log(tf.clip_by_value(prediction,1e-10,1.0)))
 
-softmax 이후 log likelihood loss를 사용하는 것이 일반적이지만, 개념적으로 cross-entropy를 사용해도 수식은 동일.
+softmax 이후 log likelihood loss를 사용하는 것이 일반적이지만, 
+개념적으로 cross-entropy를 사용해도 수식은 동일.
 ```
-
+  - multi class classification 2
 ```
-# multi class classification
 * https://www.tensorflow.org/api_docs/python/tf/nn/softmax_cross_entropy_with_logits
 cross_entropy = tf.nn.softmax_cross_entropy_with_logits(labels=train_label, logits=output)
 loss = tf.reduce_mean(cross_entropy)
@@ -330,8 +338,9 @@ labels : [batch_size, num_classes]
 
 return은 각 example별 softmax cross entropy loss를 계산해둔 [batch_size]
 
-* softmax cross entropy loss는 위쪽에서 언급한 `-tf.reduce_sum(target * tf.log(prediction))` 수식을
-  적용해서 계산한다고 보면 될 것 같다. 단, target, prediction은 tf.nn.softmax() 적용되어 probability distribution으로
+* softmax cross entropy loss는 위쪽에서 언급한 
+  `-tf.reduce_sum(target * tf.log(prediction))` 수식을 적용해서 계산한다고 보면 될 것 같다. 
+  단, target, prediction은 tf.nn.softmax() 적용되어 probability distribution으로
   변경된 이후에 사용될 것이다. 
 
 * 위에서 labels에는 one-hot labels가 들어가게 되는데, one-hot으로 변경하고 적용하는 과정을 한번에 처리하는 방법은
@@ -344,9 +353,8 @@ loss = tf.losses.softmax_cross_entropy(onehot_labels=onehot_labels, logits=logit
 https://www.tensorflow.org/api_docs/python/tf/losses/sparse_softmax_cross_entropy
 loss = tf.losses.sparse_softmax_cross_entropy(labels=labels, logits=logits)
 ```
-
+  - multi class, multi label classification
 ```
-# multi class, multi label classification
 * https://www.tensorflow.org/api_docs/python/tf/nn/sigmoid_cross_entropy_with_logits
 cross_entropy  = tf.nn.sigmoid_cross_entropy_with_logits(labels = train_label, logits = output)
 loss = tf.reduce_mean(cross_entropy)
@@ -358,9 +366,8 @@ lables : [num_classes], ex) float vector
 return은 component-wise logistic loss(binary cross-entropy) vector라고 보면 된다. 
 따라서, reduce해서 scalar 값으로 만들어준다. 
 ```
-
+  - multi class, sequence classification
 ```
-# multi class, sequence classification
 * https://www.tensorflow.org/api_docs/python/tf/contrib/seq2seq/sequence_loss
 sequence_loss = tf.contrib.seq2seq.sequence_loss(logits=outputs, targets=Y, weights=weights)
 loss = sequence_loss
