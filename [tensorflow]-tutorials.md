@@ -333,7 +333,7 @@
    [1 4 9]]
   
   * sign
-  tf.reduce_sum(tf.sign(tf.reduce_max(y, reduction_indices=2)), reduction_indices=1)
+  tf.sign(tf.reduce_max(y, reduction_indices=2))
   [[1 1 1]
    [1 1 1]]
 
@@ -363,6 +363,10 @@
   [[ 3  4]
    [ 3  8]
    [14 10]]
+
+  * cast
+  tf.cast(tf.reduce_sum(tf.sign(tf.reduce_max(y, reduction_indices=2)),reduction_indices=1),tf.int32)
+  [3 3]
   ```
 
 ### loss
