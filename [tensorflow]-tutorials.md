@@ -322,6 +322,7 @@
   tf.reshape(..., [-1, 2*args.rnn_size]) -> [None, 2*args.rnn_size] 
 
   ```
+
   - sign, reduce_max, abs, reduce_sum, cast
   ```
   * 아래와 같은 코드에서 사용된다. 
@@ -386,6 +387,31 @@
   * cast
   tf.cast(tf.reduce_sum(tf.sign(tf.reduce_max(y, reduction_indices=2)),reduction_indices=1),tf.int32)
   [3 3]
+  ```
+
+  - truncated_normal
+  ```
+  예를 들어서, 아래와 같이 [in_size, out_size] weight matrix를 초기화해서 variable로 리턴하는 함수를 생각해보자. 
+
+  def weight_and_bias(in_size, out_size):
+      weight = tf.truncated_normal([in_size, out_size], stddev=0.01)
+      bias = tf.constant(0.1, shape=[out_size])
+      return tf.Variable(weight), tf.Variable(bias)
+
+  truncated_normal()은 shape에 맞는 tensor를 생성하고
+  'truncated normal distribution'으로 random 생성해서 초기화 시킨다.
+  ```
+
+  - softmax
+  ```
+  예를 들어, 아래와 같은 코드에서 softmax는 입력으로 'logits=[None, args.class_size]'를 받는다. 
+  'axis=-1'이 default 값이므로, 'args.class_size'에 softmax가 적용된다고 이해하면 된다. 
+  
+  weight, bias = self.weight_and_bias(2 * args.rnn_size, args.class_size)
+  output = tf.reshape(tf.transpose(tf.stack(output), perm=[1, 0, 2]), [-1, 2 * args.rnn_size])
+  # [None, 2*args.rnn_size] x [2*args.rnn_size, args.class_size]  -> [None, args.class_size]
+  prediction = tf.nn.softmax(tf.matmul(output, weight) + bias)
+  self.prediction = tf.reshape(prediction, [-1, args.sentence_length, args.class_size])
   ```
 
 ### loss
