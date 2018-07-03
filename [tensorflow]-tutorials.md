@@ -311,9 +311,15 @@
   transpose 결과에 대해 tf.unstack()을 적용하면 args.sentence_length 개의 array를 갖는 list가 생성된다.  
   list = [array([None, args.word_dim]), ..., array([None, args.word_dim)]
 
-  위 코드에서 rnn의 결과인 output은 stack, transpose, reshape를 사용해서 변형될 수 있는데, 
-  한번 살펴보자. rnn의 입력으로 사용할때, 포맷을 변경했으니 다시 원상복구 시켜준다는 개념이다. 
+  output의 shape를 잠깐 알아보면, list of [None, 2*rnn_size](list의 사이즈는 args.sentence_length)
+
+  output은 stack, transpose, reshape를 사용해서 변형될 수 있는데, 
+  rnn의 입력으로 사용할때, 포맷을 변경했으니 다시 원상복구 시켜준다는 개념으로 이해하면 된다. 
   output = tf.reshape(tf.transpose(tf.stack(output), perm=[1, 0, 2]), [-1, 2 * args.rnn_size])
+  
+  tf.stack(output) -> [args.sentence_length, None, 2*args.rnn_size]
+  tf.transpose(..., perm=[1,0,2]) -> [None, args.sentence_length, 2*args.rnn_size]
+  tf.reshape(..., [-1, 2*args.rnn_size]) -> [None, 2*args.rnn_size] 
 
   ```
   - sign, reduce_max, abs, reduce_sum, cast
