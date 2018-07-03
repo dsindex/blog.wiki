@@ -302,10 +302,18 @@
   https://www.dotnetperls.com/stack-tensorflow
   
   * unstack
+  아래와 같은 코드에서 사용된다. 
+  self.input_data = tf.placeholder(tf.float32, [None, args.sentence_length, args.word_dim])
+  output, _, _ = tf.contrib.rnn.static_bidirectional_rnn(fw_cell, bw_cell,
+                                               tf.unstack(tf.transpose(self.input_data, perm=[1, 0, 2])),
+                                               dtype=tf.float32, sequence_length=self.length)
+
+  여기서 tf.unstack(tf.transpose(self.input_data, perm=[1, 0, 2]))
+  이것의 의미를 파악해보자. 
   ```
   - sign, reduce_max, abs, reduce_sum, cast
   ```
-  * 아래와 같은 코드를 해석할 때, 필요한 operators
+  * 아래와 같은 코드에서 사용된다. 
   self.input_data = tf.placeholder(tf.float32, [None, args.sentence_length, args.word_dim])
   words_used_in_sent = tf.sign(tf.reduce_max(tf.abs(self.input_data), reduction_indices=2))
   self.length = tf.cast(tf.reduce_sum(words_used_in_sent, reduction_indices=1), tf.int32)
