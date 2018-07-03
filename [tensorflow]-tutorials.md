@@ -302,7 +302,13 @@
   https://www.dotnetperls.com/stack-tensorflow
   
   * unstack
-  아래와 같은 코드에서 사용된다. 
+  var2 = tf.Variable([[1,2,3],[4,5,6]],tf.int32)
+  var3 = tf.unstack(var2)
+  var2: [[1 2 3]
+         [4 5 6]]
+  var3: [array([1, 2, 3], dtype=int32), array([4, 5, 6], dtype=int32)]
+
+  주로 아래와 같은 코드에서 사용된다. 
   self.input_data = tf.placeholder(tf.float32, [None, args.sentence_length, args.word_dim])
   output, _, _ = tf.contrib.rnn.static_bidirectional_rnn(fw_cell, bw_cell,
                                                tf.unstack(tf.transpose(self.input_data, perm=[1, 0, 2])),
@@ -310,6 +316,16 @@
 
   여기서 tf.unstack(tf.transpose(self.input_data, perm=[1, 0, 2]))
   이것의 의미를 파악해보자. 
+  rnn의 입력 포맷은 '[None, args.sentence_length, args.word_dim]'를 그대로 넣으면 안되고, 
+  timestep 별로 묶어야한다. 즉, [args.sentence_length, None, args.word_dim]
+  이런 shape로 변경을 하기 위해서는 axis-2는 그대로 두고 axis-0,axis-1을 바꾸면 된다. 
+  transpose 결과에 대해 tf.unstack()을 적용하면 args.sentence_length 개의 array를 갖는 list가 생성된다.  
+  list = [array([None, args.word_dim]), ..., array([None, args.word_dim)]
+
+  위 코드에서 rnn의 결과인 output은 stack, transpose, reshape를 사용해서 변형될 수 있는데, 
+  한번 살펴보자. rnn의 입력으로 사용할때, 포맷을 변경했으니 다시 원상복구 시켜준다는 개념이다. 
+  output = tf.reshape(tf.transpose(tf.stack(output), perm=[1, 0, 2]), [-1, 2 * args.rnn_size])
+
   ```
   - sign, reduce_max, abs, reduce_sum, cast
   ```
