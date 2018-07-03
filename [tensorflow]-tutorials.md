@@ -303,7 +303,7 @@
   
   * unstack
   ```
-  - sign, reduce_max, abs
+  - sign, reduce_max, abs, reduce_sum, cast
   ```
   * 아래와 같은 코드를 해석할 때, 필요한 operators
   self.input_data = tf.placeholder(tf.float32, [None, args.sentence_length, args.word_dim])
@@ -311,11 +311,58 @@
   self.length = tf.cast(tf.reduce_sum(words_used_in_sent, reduction_indices=1), tf.int32)
 
   * abs 
-  
-  * reduce_max
+  x = tf.constant([1, -4])
+  tf.abs(x) ->[1, 4]
 
-  * sign
+  * reduce_max
+  y = tf.constant([ [ [2, 5],
+                      [3, 4],
+                      [5, 7] ],
+                    [ [1, -1],
+                      [0, 4],
+                      [9, 3] ] ])
+  tf.reduce_max(y, reduction_indices=0)
+  [[2 5]
+   [3 4]
+   [9 7]]
+  tf.reduce_max(y, reduction_indices=1)
+  [[5 7]
+   [9 4]]
+  tf.reduce_max(y, reduction_indices=2)
+  [[5 4 7]
+   [1 4 9]]
   
+  * sign
+  tf.reduce_sum(tf.sign(tf.reduce_max(y, reduction_indices=2)), reduction_indices=1)
+  [[1 1 1]
+   [1 1 1]]
+
+  * reduce_sum
+  tf.reduce_sum(tf.sign(tf.reduce_max(y, reduction_indices=2)),reduction_indices=1)
+  [3 3]
+  tf.reduce_sum(tf.sign(tf.reduce_max(y, reduction_indices=2)),reduction_indices=0)
+  [[2 2 2]]
+  
+  x = tf.constant([[1, 1, 1], [1, 1, 1]])
+  tf.reduce_sum(x)  # 6
+  tf.reduce_sum(x, 0)  # [2, 2, 2] ; reduce([[1, 1, 1], [1, 1, 1]]) -> [1, 1, 1] + [1, 1, 1]
+  tf.reduce_sum(x, 1)  # [3, 3] ; reduce([1,1,1]) -> 1 + 1 + 1
+  tf.reduce_sum(x, 1, keepdims=True)  # [[3], [3]]
+  tf.reduce_sum(x, [0, 1])  # 6
+
+  y = tf.constant([ [ [2, 5],
+                      [3, 4],
+                      [5, 7] ],
+                    [ [1, -1],
+                      [0, 4],
+                      [9, 3] ] ])
+  tf.reduce_sum(y, reduction_indices=1)
+  [[10 16]
+   [10  6]]
+  tf.reduce_sum(y, reduction_indices=0)
+  [[ 3  4]
+   [ 3  8]
+   [14 10]]
   ```
 
 ### loss
