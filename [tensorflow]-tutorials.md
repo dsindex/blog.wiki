@@ -286,20 +286,7 @@
   tf.stack([x, y, z])  # [[1, 4], [2, 5], [3, 6]] (Pack along first dim.)
   tf.stack([x, y, z], axis=1)  # [[1, 2, 3], [4, 5, 6]]
 
-  axis의 개념을 잘 이해해야하는데, n x m tensor에서 
-  axis-0를 따라서 간다는 의미는 0-index로 접근되는 element를 따라 움직인다고
-  볼 수 있다. 즉, [0][0..m-1], [1][0..m-1], ..., [n-1][0..m-1]
-  그러면 결국 n개의 [0..m-1] tensor를 stack으로 쌓고 묶어준다는 의미인데,
-  결과적으로는 n x m tensor와 같아진다.
-
-  axis-1을 따라서 간다면, 1-index를 따라서 참조 가능하게 움직인다고 보면,
-  [0..n-1][0], [0..n-1][1], ..., [0..n-1][m-1]
-  이들을 묶어준다고 보면 된다.
-  위 예제에서는 (2,3) shape가 (3,2) shape로 변하게 되는데,
-  transpose 연산과 동일한 결과가 나오게 된다.
-
-  2*2*2 tensor에서 예제
-  https://www.dotnetperls.com/stack-tensorflow
+  stack은 list of tensor를 하나의 tensor로 묶어준다는 개념으로 이해하면 편하다. 
   
   * unstack
   var2 = tf.Variable([[1,2,3],[4,5,6]],tf.int32)
@@ -307,6 +294,8 @@
   var2: [[1 2 3]
          [4 5 6]]
   var3: [array([1, 2, 3], dtype=int32), array([4, 5, 6], dtype=int32)]
+
+  unstack은 stack과는 반대로, tensor를 list of tensor로 쪼갠다는 개념으로 이해해야한다. 
 
   주로 아래와 같은 코드에서 사용된다. 
   self.input_data = tf.placeholder(tf.float32, [None, args.sentence_length, args.word_dim])
