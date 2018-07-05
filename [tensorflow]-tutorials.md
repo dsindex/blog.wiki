@@ -356,6 +356,9 @@
   tf.sign(tf.reduce_max(y, reduction_indices=2))
   [[1 1 1]
    [1 1 1]]
+ 
+  tf.sign([-1, -0.2, 0.3])
+  [-1. -1.  1.]
 
   * reduce_sum
   tf.reduce_sum(tf.sign(tf.reduce_max(y, reduction_indices=2)),reduction_indices=1)
