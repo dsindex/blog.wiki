@@ -11,7 +11,8 @@
       - it can be used in NER.
   - LSTM
     - implementation
-      - [ner-lstm(tensorflow)](https://github.com/monikkinom/ner-lstm)
+      - [etagger](https://github.com/dsindex/etagger)
+        - base repository : [ner-lstm(tensorflow)](https://github.com/monikkinom/ner-lstm)
   - LSTM-CRF
     - implementation
       - [tagger(theano)](https://github.com/glample/tagger/blob/master/README.md)
