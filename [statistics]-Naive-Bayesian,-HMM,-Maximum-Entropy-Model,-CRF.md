@@ -39,7 +39,7 @@ HMM은 Naive Bayesian의 확장이므로 결국
 
 > predict sequence of class by using joint probability
 
-또한, HMM도 Naive Bayesian의 단점(independency assumption)을 그대로 가지고 있다고 봐도 된다. HMM의 learning과 inference는 [이 문서](http://blog.daum.net/hazzling/17187116)를 보면 된다.
+또한, HMM도 Naive Bayesian의 단점(independency assumption)을 그대로 가지고 있다고 봐도 된다. HMM의 learning과 inference는 [이 문서](https://web.stanford.edu/~jurafsky/slp3/9.pdf)를 보면 된다.
 
  
 #### Maximum Entropy Model
