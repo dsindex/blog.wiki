@@ -7,6 +7,7 @@
   - [Bidirectional Attention Flow for Machine Comprehension](https://arxiv.org/abs/1611.01603)
     - https://github.com/allenai/bi-att-flow/blob/master/README.md
   - [QANet](https://openreview.net/pdf?id=B14TlG-RW)
+    - https://drive.google.com/file/d/1Mw6JZ9k0e8ajfiQ8uI-VP2my96DJINr4/view
     - https://github.com/minsangkim142/QANet
 
 - ELMO embedding
