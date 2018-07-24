@@ -1,0 +1,3 @@
+- [CRFSuite](http://www.chokkan.org/software/crfsuite/)
+  - [tutorial](http://www.chokkan.org/software/crfsuite/tutorial.html)
+  - [documentation](http://www.chokkan.org/software/crfsuite/manual.html)
