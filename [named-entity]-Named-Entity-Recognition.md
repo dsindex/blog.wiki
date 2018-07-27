@@ -10,6 +10,7 @@
   - CRF with word embedding
     - implementation
       - [maxent-ner-tagger with word embedding](https://github.com/melanietosik/maxent-ner-tagger/blob/master/README.md)
+        - recommended, 90.2% for conll 2003 shared task
       - [deep-crf](https://github.com/aonotas/deep-crf/blob/master/README.md)
     - references
       - [Revisiting Embedding Features for Simple Semi-supervised Learning](http://ir.hit.edu.cn/~jguo/papers/emnlp2014-semiemb.pdf)
@@ -33,7 +34,6 @@
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
       - [rnn with crf and tensorflow](https://guillaumegenthial.github.io/sequence-tagging-with-tensorflow.html)
         - best tutorial!!
-        - how to learn crf layer with rnn
   - biLSTM-Attention
     - implementation
       - [NFGEC](https://github.com/shimaokasonse/NFGEC)
