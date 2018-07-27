@@ -7,7 +7,12 @@
       - [CRFSuite](http://www.chokkan.org/software/crfsuite/)
       - [Wapiti](https://github.com/dsindex/Wapiti)
         - [ner2016 in Korean](https://github.com/dsindex/Wapiti/blob/master/ner2016/REAME.md)
+  - CRF with word embedding
+    - implementation
+      - [maxent-ner-tagger with word embedding](https://github.com/melanietosik/maxent-ner-tagger/blob/master/README.md)
       - [deep-crf](https://github.com/aonotas/deep-crf/blob/master/README.md)
+    - references
+      - [Revisiting Embedding Features for Simple Semi-supervised Learning](http://ir.hit.edu.cn/~jguo/papers/emnlp2014-semiemb.pdf)
   - LSTM
     - implementation
       - [etagger](https://github.com/dsindex/etagger)
