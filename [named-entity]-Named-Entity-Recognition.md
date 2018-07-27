@@ -4,11 +4,10 @@
   - CRF
     - implementation
       - [CRF++](http://taku910.github.io/crfpp/)
+      - [CRFSuite](http://www.chokkan.org/software/crfsuite/)
       - [Wapiti](https://github.com/dsindex/Wapiti)
         - [ner2016 in Korean](https://github.com/dsindex/Wapiti/blob/master/ner2016/REAME.md)
-  - RNN LM
-    - [Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model](http://aclweb.org/anthology/D/D15/D15-1276.pdf)
-      - it can be used in NER.
+      - [deep-crf](https://github.com/aonotas/deep-crf/blob/master/README.
   - LSTM
     - implementation
       - [etagger](https://github.com/dsindex/etagger)
