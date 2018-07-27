@@ -7,7 +7,7 @@
       - [CRFSuite](http://www.chokkan.org/software/crfsuite/)
       - [Wapiti](https://github.com/dsindex/Wapiti)
         - [ner2016 in Korean](https://github.com/dsindex/Wapiti/blob/master/ner2016/REAME.md)
-      - [deep-crf](https://github.com/aonotas/deep-crf/blob/master/README.
+      - [deep-crf](https://github.com/aonotas/deep-crf/blob/master/README.md)
   - LSTM
     - implementation
       - [etagger](https://github.com/dsindex/etagger)
