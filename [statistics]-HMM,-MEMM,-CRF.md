@@ -19,3 +19,6 @@
 - CRF training, HMM에서 forward-backward variable과 연관성
 ![forward-alpha](https://raw.githubusercontent.com/dsindex/blog/master/images/forward-alpha.jpeg)
 ![backward-beta](https://raw.githubusercontent.com/dsindex/blog/master/images/backward-beta.jpeg)
+
+- CRF training에서 forward-backward algorithm과 sgd, l-bfgs 등의 최적화 알고리즘 연관성
+  - [training crf](https://www.lewuathe.com/machine%20learning/crf/conditional-random-field.html)
