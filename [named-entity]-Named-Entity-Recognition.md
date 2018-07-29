@@ -59,7 +59,7 @@
   - [Optimal Hyperparameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
     - Tagging schemes
     ```
-  Tagging schemes. While the POS task assigns a syntactic role for each word in a sentence, the remaining
+    Tagging schemes. While the POS task assigns a syntactic role for each word in a sentence, the remaining
 four tasks associate labels for segments in a sentence. This is achieved by using a special tagging scheme
 to identify the segment boundaries. We evaluate the BIO, IOB, and IOBES schemes. The BIO scheme
 marks the beginning of a segment with a B- tag and all other tokens of the same span with a I- tag.
@@ -72,6 +72,6 @@ tagged with a B- tag, the last token of a segment which is tagged with an E- tag
 a segment which are tagged with an I- tag. It is unclear which tagging scheme is in general better.
 Collobert et al. (2011) decided to use the most expressive IOBES tagging scheme for all their tasks. The
 results of our evaluations can be found in section 7.5.
-    ```
 
-    - BIO tagging scheme is equal to IOB2
+     * BIO tagging scheme is equal to IOB2
+    ```
