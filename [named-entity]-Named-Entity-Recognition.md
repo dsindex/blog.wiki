@@ -73,3 +73,4 @@ a segment which are tagged with an I- tag. It is unclear which tagging scheme is
 Collobert et al. (2011) decided to use the most expressive IOBES tagging scheme for all their tasks. The
 results of our evaluations can be found in section 7.5.
 ```
+    - BIO tagging scheme is equal to IOB2
