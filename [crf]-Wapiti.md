@@ -10,5 +10,5 @@
     - but, if the number of labels is much larger, out of memory error might be issue.
   - in case, the training data is huge and you are using ‘B’ bigram feature, then training would be failed.
     - [refer](https://github.com/Jekub/Wapiti/issues/17)
-    - try to set ‘-maxiter 200’
+    - try to set ‘-maxiter 100’ manually
     
