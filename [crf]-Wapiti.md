@@ -26,4 +26,5 @@
     * Save the model
     ...
     ```
+    - try to set ‘-o 10 -w 10’ with development set
     
