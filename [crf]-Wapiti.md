@@ -26,5 +26,5 @@
     * Save the model
     ...
     ```
-    - try to set ‘-o 10 -w 10’ with development set
+    - try with ‘-o 10 -w 10 -d devel.txt’ setting to come up with 'stop criterias'
     
