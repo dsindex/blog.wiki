@@ -1,0 +1,1 @@
+- [tricks](https://hackernoon.com/python-tricks-101-2836251922e0?source=email-a3f53eef4221-1533336221504-digest.reader------2-58------------------182ae718_6b4c_498c_87e6_ae4686b20c85-1&sectionName=top)
