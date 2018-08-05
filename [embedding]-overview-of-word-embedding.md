@@ -1,0 +1,1 @@
+- http://blog.aylien.com/overview-word-embeddings-history-word2vec-cbow-glove/
