@@ -1,1 +1,2 @@
 - [overview of word embeddings, history, word2vec, cbow, glove](http://blog.aylien.com/overview-word-embeddings-history-word2vec-cbow-glove/)
+- [geometries of word embeddings](https://nlp.berkeley.edu/files/2017/05/ISL_Viswanath_2017.pdf)
