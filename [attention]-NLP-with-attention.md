@@ -54,16 +54,20 @@
 
   ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
 
-  - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다. 
-  - query는 앞서 설명한 q, key는 x(i), value는 W1/W2를 하나로 묶었다고 이해하면 편하다.
-    - 즉, f(query, key) = <query,key> * value
-    - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다. decoder timestep이 n, encoder timestep이 m이라고 하면 :
-      - Q : n x d
-      - K : m x d
-      - V : m x m
-      - Q * K(T) / root(d) : n x m, scaled
-      - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
-      - (softmax(Q * K(T) / root(d))) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
+  - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다.
+  - 앞서 설명한, q, x(i)와 matrix W1, W2, W3가 있다고 하자.
+  - q와 W1을 곱해서 얻은 query
+  - x(i)와 W2를 곱해서 얻은 key
+  - x(i)와 W3를 곱해서 얻은 value
+  - 이렇게 3개 vector에 대해서 attention function f(query, key, value)는 scalar값을 출력한다.
+  - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다(Q, K, V에 대응하는 W matrix가 있음. 이걸 linear transformation을 적용한다고 언급. 실제 학습되는 대상도 대응하는 W matrix들이다.). decoder timestep이 n, encoder timestep이 m이라고 하면 :
+    - Q : n x dk
+    - K : m x dk
+    - V : m x dv
+    - Q * K(T) / root(dk) : n x m, scaled
+    - softmax(Q * K(T) / root(dk)) : n x m, row를 따라서 softmax
+    - (softmax(Q * K(T) / root(dk))) * V : n x dv, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
+      - single-headed에서는 dv가 m과 같아야 한다.
   - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector a를 계산할 때를 생각해보자.
     - d-dimension q, vector x 전체에 대해 한번에 계산하면
       - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
@@ -100,7 +104,7 @@
   - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
   ![transformer_model](https://raw.githubusercontent.com/dsindex/blog/master/images/transformer_model.png)
     - Transformer의 구조를 보면, encoder/decoder 부분에서 self-attention을 여러층으로 쌓아서 사용하는 것을 볼 수 있다. 기존에 LSTM/GRU 등을 이용해서 context를 참조하던 방식은 현재 timestep에서 이전 timestep의 계산이 끝날 때까지 기다려야하는 문제가 있어서, 속도가 느린 문제가 있다. 이런 문제를 해결하기 위해서 attention machenism을 이용해서 RNN-free 구조로 변경하는 것이 논문의 핵심이라고 할 수 있다. 물론, 기존 RNN 정도의 성능을 보이려면 attention을 여러 layer로 쌓아야하고 temporal information을 다르게 하기 위해서 positional encoding을 추가해서 사용해야하지만, RNN과는 다르게 병렬처리가 가능하기 때문에 매우 빠른 학습이 가능하다.
-    - 그림에서는 'multi-headed attention'을 나와 있는데, 다음에 설명하겠지만 attention을 여러번 사용하는 구조라고 볼 수 있다. 여기서 encoder/decoder 단에서 self-attention은 ```multi-headed self-attention```으로 이해하면 된다. 하지만, single-headed attention에서와는 다르게 encoder/decoder에서 self-attention은 Q, K, V에 모두 같은 입력 embedding vector를 주고, decoder에서 seq2seq 방식의 attention에서만 Q만 decoder의 입력이 되고 K, V는 encoder의 입력이 되도록 구현했다. 학습은 linear transformation 역할을 하는 matrix W들의 weight가 변하는 것으로 수행된다고 할 수 있다.
+    - 그림에서는 'multi-headed attention'을 나와 있는데, 다음에 설명하겠지만 attention을 여러번 사용하는 구조라고 볼 수 있다. 여기서 encoder/decoder 단에서 self-attention은 ```multi-headed self-attention```으로 이해하면 된다. encoder/decoder에서 self-attention은 Q, K, V에 모두 같은 입력 embedding vector를 준다. decoder에서 seq2seq 방식의 attention에서는 Q만 decoder의 입력이 되고 K, V는 encoder의 입력이 되도록 구현한다. 학습은 linear transformation 역할을 하는 matrix W들의 weight가 변하는 것으로 수행된다고 할 수 있다.
 
   - [Deep Semantic Role Labeling with Self-Attention](https://arxiv.org/pdf/1712.01586.pdf)
   ![self_attention_with_fnn](https://raw.githubusercontent.com/dsindex/blog/master/images/self_attention_with_fnn.png)
