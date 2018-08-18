@@ -63,8 +63,7 @@
       - V : m x m
       - Q * K(T) / root(d) : n x m, scaled
       - softmax(Q * K(T) / root(d)) : n x m, row를 따라서 softmax
-      - softmax(Q * K(T) / root(d)) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
-      - ```실제 학습되는 것은 V matrix```
+      - (softmax(Q * K(T) / root(d))) * V : n x m, row i가 바로 q(i)가 해당하는 normalized attention vector라고 생각하면 된다.
   - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector a를 계산할 때를 생각해보자.
     - d-dimension q, vector x 전체에 대해 한번에 계산하면
       - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
