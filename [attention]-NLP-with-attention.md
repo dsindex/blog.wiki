@@ -144,6 +144,8 @@
 
 - Transformer를 언급하면서 자주 나왔던 attention이 ```multi-headed```일 것이다. 복잡한 것은 아니고, attention을 여러개 사용했다고 보면 된다. 여기서 encoder/decoder 단에서 self-attention은 ```multi-headed self-attention```으로 이해하면 된다. encoder/decoder에서 self-attention은 같은 입력 embedding vector 3개에 linear transformation matrix W들을 적용해서 Q, K, V를 만든다. decoder에서 seq2seq 방식의 attention에서는 Q만 decoder의 입력을 이용해서 만들고 K, V는 encoder의 입력을 이용하도록 구현한다. 학습은 linear transformation 역할을 하는 matrix W들의 weight가 변하는 것으로 수행된다고 할 수 있다. single-headed attention와 비교해서 계산 속도가 느리다고 생각 할 수 있지만, 8개 attention에서 linear transformation의 dimension이 1/8로 맞춰뒀기 때문에 전체적인 계산량은 비슷하다고 보면 된다.
 
+- [실제 코드](https://github.com/DongjunLee/transformer-tensorflow/blob/master/transformer/attention.py)
+
 ![multi_headed_attention_1](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_1.png)
 ![multi_headed_attention_2](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_2.png)
 
