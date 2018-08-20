@@ -74,6 +74,9 @@
   - [Transformer top-down explain](https://jalammar.github.io/illustrated-transformer/)
     - attention 계산 방법에 대해, 매우 자세하게 설명하고 있다.
 
+- [Attention? Attention](https://lilianweng.github.io/lil-log/2018/06/24/attention-attention.html)
+  - attention 개념에 대한 자세한 설명. 아래 내용을 다 읽고 다시보면 좋다.
+
 ## Self-Attention
 
 ### why self-attention?
