@@ -6,6 +6,7 @@
   - [what do you mean by conv1d, conv2d, conv3d in CNN](https://stackoverflow.com/questions/42883547/what-do-you-mean-by-1d-2d-and-3d-convolutions-in-cnn/44628011)
   - [why does each filter learn different features in CNN](https://www.quora.com/Why-does-each-filter-learn-different-features-in-a-convolutional-neural-network)
   - [keras.js](https://transcranial.github.io/keras-js/#/)
+  - [depthwise separable convolution](https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f4d)
 
 - implementations
   - [Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/)
