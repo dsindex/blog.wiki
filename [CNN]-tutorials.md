@@ -9,6 +9,7 @@
   - [depth-wise separable convolution](https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f4d)
     - depth-wise(channel-wise) and point-wise convolution for parameters reduction
       - ex) 3x3x16x32 -> depth-wise(3x3x16) + point-wise(1x1x16x32)
+      - point-wise(1x1) convolution is basically same as a normal convolution operation
 
 - implementations
   - [Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/)
