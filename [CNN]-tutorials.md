@@ -8,8 +8,9 @@
   - [keras.js](https://transcranial.github.io/keras-js/#/)
   - [depth-wise separable convolution](https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f4d)
     - depth-wise(channel-wise) and point-wise convolution for parameters reduction
-      - ex) 3x3x16x32 -> depth-wise(3x3x16) + point-wise(1x1x16x32)
-      - point-wise(1x1) convolution is basically same as a normal convolution operation
+      - depth-wise convolution : [height, width, in_channels]
+      - point-wise(1x1) convolution : [1, 1, in_channels, out_channels]
+      - ex) parameters : 3x3x16x32 -> depth-wise(3x3x16) + point-wise(1x1x16x32)
       - [tf.nn.separable_conv2d()](https://www.tensorflow.org/api_docs/python/tf/nn/separable_conv2d)
 
 - implementations
