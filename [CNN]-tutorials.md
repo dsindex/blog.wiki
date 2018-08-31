@@ -7,6 +7,7 @@
   - [why does each filter learn different features in CNN](https://www.quora.com/Why-does-each-filter-learn-different-features-in-a-convolutional-neural-network)
   - [keras.js](https://transcranial.github.io/keras-js/#/)
   - [depthwise separable convolution](https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f4d)
+    - depthwise, pointwise
 
 - implementations
   - [Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/)
