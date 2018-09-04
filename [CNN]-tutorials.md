@@ -12,6 +12,7 @@
       - point-wise(1x1) convolution : [1, 1, in_channels, out_channels]
       - ex) parameters : 3x3x16x32 -> depth-wise(3x3x16) + point-wise(1x1x16x32)
       - [tf.nn.separable_conv2d()](https://www.tensorflow.org/api_docs/python/tf/nn/separable_conv2d)
+      - [example code in qanet](https://github.com/NLPLearn/QANet/blob/master/layers.py)
 
 - implementations
   - [Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/)
