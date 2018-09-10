@@ -1,3 +1,4 @@
+- [end-to-end explain](https://www.analyticsvidhya.com/blog/2018/09/an-end-to-end-guide-to-understand-the-math-behind-xgboost/)
 - [xgboost](https://xgboost.readthedocs.io/en/latest/)
 - for python
 ```python
