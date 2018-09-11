@@ -18,7 +18,7 @@
     - implementation
       - [etagger](https://github.com/dsindex/etagger)
         - base repository : [ner-lstm(tensorflow)](https://github.com/monikkinom/ner-lstm)
-      - [Named-Entity-Recognition-BidirectionalLSTM-CNN-CoNLL](https://github.com/mxhofer/Named-Entity-Recognition-BidirectionalLSTM-CNN-CoNLL)
+      - [Named-Entity-Recognition-Bidirectional-LSTM-CNNs](https://github.com/kamalkraj/Named-Entity-Recognition-with-Bidirectional-LSTM-CNNs)
     - references
       - [Named Entity Recognition with Bidirectional LSTM-CNNs](https://www.aclweb.org/anthology/Q16-1026)
   - LSTM-CRF
