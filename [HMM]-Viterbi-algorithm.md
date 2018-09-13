@@ -1,4 +1,5 @@
-- [Hidden Markov Model](http://blog.daum.net/hazzling/15669927) 
+- [Hidden Markov Model](http://blog.daum.net/hazzling/15669927)
+- [Hidden Markov Model (HMM) 기반 품사 판별기의 원리와 문제점](https://lovit.github.io/nlp/2018/09/11/hmm_based_tagger/)
 - 히든 마코브 모델에서 비터비 디코딩을 구현하는 방법에 대한 스케치. 
 ![viterbi algorithm](https://raw.githubusercontent.com/dsindex/blog/master/images/viterbi.png)
 ```c++
