@@ -59,14 +59,15 @@
   - q와 W1을 곱해서 얻은 query
   - x(i)와 W2를 곱해서 얻은 key
   - x(i)와 W3를 곱해서 얻은 value
-  - 이렇게 3개 vector에 대해서 attention function f(query, key, value)는 scalar값을 출력한다.
+  - 이렇게 3개 vector에 대해서 attention function f(query, key, value)는 x(i)와 같은 dimension을 출력한다. 즉, key값이 query에 `attend`한 정도를 반영한 새로운 vector라고 보면 된다. 앞서 설명한 attention function과의 차이점은 앞에서는 weight scalar 값이 나온다면, 여기서는 `value`를 이용해서 이미 attention이 반영된 vector가 나온다는 점이다. 
   - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다(Q, K, V에 대응하는 W matrix가 있음. 입력에 W들을 적용해서 Q, K, V를 만드는데, 이걸 linear transformation을 적용한다고 언급. 실제 학습되는 대상도 대응하는 W matrix들이다.). decoder timestep이 n, encoder timestep이 m이라고 하면 :
     - Q : n x dk
     - K : m x dk
     - V : m x dv
     - Q * K(T) / root(dk) : n x m, scaled
     - softmax(Q * K(T) / root(dk)) : n x m, row를 따라서 softmax
-    - (softmax(Q * K(T) / root(dk))) * V : n x dv, 이 결과는 이미 attention이 적용된 output이라고 볼 수 있다.
+    - (softmax(Q * K(T) / root(dk))) * V : n x dv
+      - 이 결과는 이미 `attention`이 적용된 결과이므로 decoder input(n x dv)와 같은 shape를 갖는다.
   - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector a를 계산할 때를 생각해보자.
     - d-dimension q, vector x 전체에 대해 한번에 계산하면
       - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
@@ -144,7 +145,7 @@
 - Transformer를 언급하면서 자주 나왔던 attention이 ```multi-headed```일 것이다. 복잡한 것은 아니고, attention을 여러개 사용했다고 보면 된다. 여기서 encoder/decoder 단에서 self-attention은 ```multi-headed self-attention```으로 이해하면 된다. encoder/decoder에서 self-attention은 같은 입력 embedding vector 3개에 linear transformation matrix W들을 적용해서 Q, K, V를 만든다. decoder에서 seq2seq 방식의 attention에서는 Q만 decoder의 입력을 이용해서 만들고 K, V는 encoder의 입력을 이용하도록 구현한다. 학습은 linear transformation 역할을 하는 matrix W들의 weight가 변하는 것으로 수행된다고 할 수 있다. single-headed attention와 비교해서 계산 속도가 느리다고 생각 할 수 있지만, 8개 attention에서 linear transformation의 dimension이 1/8로 맞춰뒀기 때문에 전체적인 계산량은 비슷하다고 보면 된다.
 
 - [실제 코드](https://github.com/DongjunLee/transformer-tensorflow/blob/master/transformer/attention.py)
-  - 구현 코드를 보면, 이론과는 다르게 3개의 matrix W만 있고, linear transformation 결과를 spilt해서(사실은 reshape, transpose) 각각의 head별로 softmax해준다는 점에서 single-headed와 차이가 생긴다는 점을 알 수 있다.
+  - 구현 코드를 보면, 이론과는 다르게 3개의 matrix W만 있고, linear transformation 결과를 spilt해서(사실은 reshape, transpose) 각각의 `head별로 softmax` 해준다는 점에서 single-headed와 차이가 생긴다는 점을 알 수 있다.
   - 또한 마지막에 W_o를 가지고 model dimension을 맞춰주는 부분이 있는데, 만약 head가 1개라면 이 부분에서 single-headed attention과 multi-headed(head=1)과 차이가 생긴다고 볼 수 있다. 즉, 학습되는 matrix의 수에서 차이가 생김.
 
 ![multi_headed_attention_1](https://raw.githubusercontent.com/dsindex/blog/master/images/multi_headed_attention_1.png)
