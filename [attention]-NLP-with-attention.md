@@ -55,12 +55,7 @@
   ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
 
   - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다.
-  - 앞서 설명한, q, x(i)와 matrix W1, W2, W3가 있다고 하자.
-  - q와 W1을 곱해서 얻은 query
-  - x(i)와 W2를 곱해서 얻은 key
-  - x(i)와 W3를 곱해서 얻은 value
-  - 이렇게 3개 vector에 대해서 attention function f(query, key, value)는 x(i)와 같은 dimension을 출력한다. 즉, key값이 query에 `attend`한 정도를 반영한 새로운 vector라고 보면 된다. 앞서 설명한 attention function과의 차이점은 앞에서는 weight scalar 값이 나온다면, 여기서는 `value`를 이용해서 이미 attention이 반영된 vector가 나온다는 점이다. 
-  - 그런데, 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다(Q, K, V에 대응하는 W matrix가 있음. 입력에 W들을 적용해서 Q, K, V를 만드는데, 이걸 linear transformation을 적용한다고 언급. 실제 학습되는 대상도 대응하는 W matrix들이다.). decoder timestep이 n, encoder timestep이 m이라고 하면 :
+  - 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다(Q, K, V에 대응하는 W matrix가 있음. 입력에 W들을 적용해서 Q, K, V를 만드는데, 이걸 linear transformation을 적용한다고 언급. 실제 학습되는 대상도 대응하는 W matrix들이다.). decoder timestep이 n, encoder timestep이 m이라고 하면 :
     - Q : n x dk
     - K : m x dk
     - V : m x dv
