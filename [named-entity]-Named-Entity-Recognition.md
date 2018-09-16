@@ -28,6 +28,7 @@
       - [sequence_tagging(tensorflow)](https://github.com/guillaumegenthial/sequence_tagging)
         - recommended
     - references
+      - [LSTM-CRF models for named entity recognition](https://www.jstage.jst.go.jp/article/transinf/E100.D/4/E100.D_2016EDP7179/_pdf)
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
       - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
       ![lstm-crf-1](https://raw.githubusercontent.com/dsindex/blog/master/images/lstm-crf-1.jpeg)
