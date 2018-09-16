@@ -62,7 +62,7 @@
     - Q * K(T) / root(dk) : n x m, scaled
     - softmax(Q * K(T) / root(dk)) : n x m, row를 따라서 softmax
     - (softmax(Q * K(T) / root(dk))) * V : n x dv
-      - 이 결과는 이미 `attention`이 적용된 결과이므로 decoder input(n x dv)와 같은 shape를 갖는다.
+      - 이 결과는 이미 `attention`이 적용된 결과이므로 decoder hidden states(n x dv)와 같은 shape를 갖는다.
   - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector a를 계산할 때를 생각해보자.
     - d-dimension q, vector x 전체에 대해 한번에 계산하면
       - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
