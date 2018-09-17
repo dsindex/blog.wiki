@@ -1,5 +1,8 @@
 ### Named Entity Recognition
 
+- Guide Implementation
+  - [etagger](https://github.com/dsindex/etagger)
+
 - Algorithms & Implementation
   - CRF
     - implementation
