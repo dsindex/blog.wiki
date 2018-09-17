@@ -21,6 +21,7 @@
       - [Named-Entity-Recognition-Bidirectional-LSTM-CNNs](https://github.com/kamalkraj/Named-Entity-Recognition-with-Bidirectional-LSTM-CNNs)
     - references
       - [Named Entity Recognition with Bidirectional LSTM-CNNs](https://www.aclweb.org/anthology/Q16-1026)
+      - [Natural Language Processing (Almost) from Scratch](http://www.jmlr.org/papers/volume12/collobert11a/collobert11a.pdf)
   - LSTM-CRF
     - implementation
       - [tagger(theano)](https://github.com/glample/tagger/blob/master/README.md)
