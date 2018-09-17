@@ -65,6 +65,7 @@
     - (softmax(Q * K(T) / root(dk))) * V : n x dv
       - normalized attention vector에 다시 keys를 곱해서 weight summation한 결과로 이해하면 편하다.
       - 이 결과는 이미 `attention`이 적용된 결과이므로 decoder hidden states(queries = n x dv)와 같은 shape를 갖는다.
+      - 또한 이 결과는 keys를 압축한 각각의 q에 대한 context라고 간주 할 수 있으므로, 실제 사용할때는 q와 합쳐서(normalize 필요) downstream에 적용하는 기법을 사용한다.
   - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector a를 계산할 때를 생각해보자.
     - d-dimension q, vector x 전체에 대해 한번에 계산하면
       - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
