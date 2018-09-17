@@ -14,10 +14,9 @@
       - [deep-crf](https://github.com/aonotas/deep-crf/blob/master/README.md)
     - references
       - [Revisiting Embedding Features for Simple Semi-supervised Learning](http://ir.hit.edu.cn/~jguo/papers/emnlp2014-semiemb.pdf)
-  - LSTM
+  - LSTM, LSTM-CNN
     - implementation
-      - [etagger](https://github.com/dsindex/etagger)
-        - base repository : [ner-lstm(tensorflow)](https://github.com/monikkinom/ner-lstm)
+      - [ner-lstm(tensorflow)](https://github.com/monikkinom/ner-lstm)
       - [Named-Entity-Recognition-Bidirectional-LSTM-CNNs](https://github.com/kamalkraj/Named-Entity-Recognition-with-Bidirectional-LSTM-CNNs)
     - references
       - [Named Entity Recognition with Bidirectional LSTM-CNNs](https://www.aclweb.org/anthology/Q16-1026)
