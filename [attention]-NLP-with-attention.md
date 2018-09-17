@@ -55,14 +55,16 @@
   ![scaled_dot_product_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/scaled_dot_product_attention.png)
 
   - Transformer에서 사용되는 수식은 앞서 설명한 것과는 약간 다르게 query, key, value 용어를 사용한다.
-  - 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다(Q, K, V에 대응하는 W matrix가 있음. 입력에 W들을 적용해서 Q, K, V를 만드는데, 이걸 linear transformation을 적용한다고 언급. 실제 학습되는 대상도 대응하는 W matrix들이다.). decoder timestep이 n, encoder timestep이 m이라고 하면 :
+  - 보통 encoder, decoder hidden state sequence를 한번에 처리하는 것이 효과적이기 때문에, matrix연산으로 처리하려면 수식은 Q, K, V matrix를 사용하도록 변경된다. Q, K, V에 대응하는 W matrix가 있음. 입력(queries, keys, keys)에 W들을 적용해서 Q, K, V를 만드는데, 이걸 linear transformation을 적용한다고 언급. 실제 학습되는 대상도 대응하는 W matrix들이다. decoder timestep이 n, encoder timestep이 m이라고 하면 :
     - Q : n x dk
     - K : m x dk
     - V : m x dv
     - Q * K(T) / root(dk) : n x m, scaled
     - softmax(Q * K(T) / root(dk)) : n x m, row를 따라서 softmax
+      - 각각의 q(in queries)에 대해서 row는 keys에 대한 attention 정도라고 간주하면 된다. 즉, 앞서 언급된 normalized attention vector라고 이해할 수 있다.
     - (softmax(Q * K(T) / root(dk))) * V : n x dv
-      - 이 결과는 이미 `attention`이 적용된 결과이므로 decoder hidden states(n x dv)와 같은 shape를 갖는다.
+      - normalized attention vector에 다시 keys를 곱해서 weight summation한 결과로 이해하면 편하다.
+      - 이 결과는 이미 `attention`이 적용된 결과이므로 decoder hidden states(queries = n x dv)와 같은 shape를 갖는다.
   - 위와 같이 attention 연산은 Q, K, V matrix를 이용해서 한번에 계산되고 중간 결과물도 matrix로 유지된다. Transformer가 아니라 다른 모델에서도 실제 구현에서는 이런 방식을 취한다. 예를 들어, 앞서 attention 정의 부분에서 normalized attention vector a를 계산할 때를 생각해보자.
     - d-dimension q, vector x 전체에 대해 한번에 계산하면
       - a = softmax((W1 * x)(T) * (W2 * q)) : n x 1, column을 따라서 softmax
