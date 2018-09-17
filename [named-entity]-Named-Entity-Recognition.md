@@ -62,8 +62,8 @@
       ![self-attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
       ![self-attention-map](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention-map.png)
 
-- References
-  - [Optimal Hyperparameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
+- Hyper-parameter Tuning
+  - [Optimal Hyper-parameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
     - Tagging schemes
 ```
     Tagging schemes. While the POS task assigns a syntactic role for each word in a sentence, the remaining
