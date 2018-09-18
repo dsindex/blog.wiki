@@ -4,6 +4,6 @@
 
 - implementation
   - [layer_norm() in tensorflow](https://www.tensorflow.org/api_docs/python/tf/contrib/layers/layer_norm)
-    - normalize last 2 dimensions
+    - normalize [begin_norm_axis ~ R-1] dimensions
   - [transformer/modules.py](https://github.com/Kyubyong/transformer/blob/master/modules.py)
-    - normalize last 1 dimension
+    - normalize [R-1] dimension only
