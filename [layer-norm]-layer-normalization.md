@@ -7,3 +7,4 @@
     - normalize [begin_norm_axis ~ R-1] dimensions
   - [transformer/modules.py](https://github.com/Kyubyong/transformer/blob/master/modules.py)
     - normalize [R-1] dimension only
+    ![layer_norm_timesteps](https://raw.githubusercontent.com/dsindex/blog/master/images/layer_norm_timesteps.png)
