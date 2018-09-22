@@ -34,8 +34,6 @@
       - [LSTM-CRF models for named entity recognition](https://www.jstage.jst.go.jp/article/transinf/E100.D/4/E100.D_2016EDP7179/_pdf)
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
       - [Neural Architectures for Named Entity Recognition](https://arxiv.org/pdf/1603.01360v3.pdf)
-      ![lstm-crf-1](https://raw.githubusercontent.com/dsindex/blog/master/images/lstm-crf-1.jpeg)
-      ![lstm-crf-2](https://raw.githubusercontent.com/dsindex/blog/master/images/lstm-crf-2.jpeg)
       - [Bidirectional LSTM-CRF Models for Sequence Tagging](https://pdfs.semanticscholar.org/af88/ce6116c2cd2927a4198745e99e5465173783.pdf)
       - [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
@@ -56,9 +54,7 @@
       - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf)
       ![multi_head_self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/mult_head_self_attention.png)
       - [Embed, encode, attend, predict: The new deep learning formula for state-of-the-art NLP models](https://explosion.ai/blog/deep-learning-formula-nlp)
-      - sequence tagging with biLSTM-attention
-      ![bilstm_multi_head_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/bilstm_multi_head_attention.jpg)
-      - [attentive sequnce model(using self-attention)](https://arxiv.org/pdf/1801.00625.pdf)
+      - [attentive sequence model(using self-attention)](https://arxiv.org/pdf/1801.00625.pdf)
       ![self-attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
       ![self-attention-map](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention-map.png)
 
