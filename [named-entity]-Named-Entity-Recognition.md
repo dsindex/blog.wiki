@@ -48,16 +48,9 @@
         ![ner_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention.jpg)
         ![ner_attention_math1](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math1.jpg)
         ![ner_attention_math2](https://raw.githubusercontent.com/dsindex/blog/master/images/ner_attention_math2.jpg)
-      - [Sequence To Sequence Attention Models In DyNet](https://talbaumel.github.io/attention/)
-        - images
-        ![seq2seq_attention_machanism](https://raw.githubusercontent.com/dsindex/blog/master/images/seq2seq_attention_machanism.png)
-      - [FEED-FORWARD NETWORKS WITH ATTENTION CAN SOLVE SOME LONG-TERM MEMORY PROBLEMS](http://colinraffel.com/publications/iclr2016feed.pdf)
-        - images
-        ![time_invariant_self_attention_full](https://raw.githubusercontent.com/dsindex/blog/master/images/time_invariant_self_attention_full.png)
       - [A STRUCTURED SELF-ATTENTIVE SENTENCE EMBEDDING](https://arxiv.org/pdf/1703.03130.pdf)
         - images
         ![multi_head_self_attention](https://raw.githubusercontent.com/dsindex/blog/master/images/mult_head_self_attention.png)
-      - [Embed, encode, attend, predict: The new deep learning formula for state-of-the-art NLP models](https://explosion.ai/blog/deep-learning-formula-nlp)
       - [attentive sequence model(using self-attention)](https://arxiv.org/pdf/1801.00625.pdf)
         - images
         ![self-attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
