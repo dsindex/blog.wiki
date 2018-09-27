@@ -55,10 +55,11 @@
         - images
         ![self-attention](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention.png)
         ![self-attention-map](https://raw.githubusercontent.com/dsindex/blog/master/images/self-attention-map.png)
-  - RNN-LM / RNN-ELMO
+  - with LM embedding
       - references
         - [Semi-supervised sequence tagging with bidirectional language models](https://arxiv.org/pdf/1705.00108.pdf)
         - [Deep contextualized word representations](https://arxiv.org/pdf/1802.05365.pdf)
+        - [Semi-Supervised Sequence Modeling with Cross-View Training](https://arxiv.org/pdf/1809.08370.pdf)
 
 - Hyper-parameters Tuning
   - [Optimal Hyper-parameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
