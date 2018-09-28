@@ -13,7 +13,7 @@
   - CRF with word embedding
     - implementation
       - [maxent-ner-tagger with word embedding](https://github.com/melanietosik/maxent-ner-tagger/blob/master/README.md)
-        - recommended, 90.2% for CoNLL 2003 shared task
+        - 90.2% for CoNLL 2003 shared task
       - [deep-crf](https://github.com/aonotas/deep-crf/blob/master/README.md)
     - references
       - [Revisiting Embedding Features for Simple Semi-supervised Learning](http://ir.hit.edu.cn/~jguo/papers/emnlp2014-semiemb.pdf)
@@ -30,6 +30,7 @@
       - [NeuroNER(tensorflow, python3.5)](https://github.com/Franck-Dernoncourt/NeuroNER)
       - [sequence_tagging(tensorflow)](https://github.com/guillaumegenthial/sequence_tagging)
         - recommended
+      - [tf_ner](https://github.com/guillaumegenthial/tf_ner)
     - references
       - [LSTM-CRF models for named entity recognition](https://www.jstage.jst.go.jp/article/transinf/E100.D/4/E100.D_2016EDP7179/_pdf)
       - [RECURRENT CONDITIONAL RANDOM FIELD FOR LANGUAGE UNDERSTANDING](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rcrf_v9-1.pdf)
@@ -38,7 +39,6 @@
       - [Automatic Korean Word Spacing using Deep Learning](http://www.eiric.or.kr/util/pdsFileDownload.php?db=TB_PostConference2&fileName=FN_1606287095396.pdf&seq=5321)
       - [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](https://arxiv.org/pdf/1603.01354.pdf)    
       - [rnn with crf and tensorflow](https://guillaumegenthial.github.io/sequence-tagging-with-tensorflow.html)
-        - best tutorial!!
   - LSTM-Attention
     - implementation
       - [NFGEC](https://github.com/shimaokasonse/NFGEC)
