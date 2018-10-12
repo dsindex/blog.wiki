@@ -1,7 +1,10 @@
-- embedding from language model
+- ELMO(embedding from language model)
   - [paper](https://arxiv.org/pdf/1802.05365.pdf)
   - [git](https://github.com/allenai/bilm-tf/blob/master/README.md)
   ![embedding_from_lm](https://github.com/dsindex/blog/blob/master/images/embedding_from_lm.png?raw=true)
+
+- BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding)
+  - [paper](https://arxiv.org/abs/1810.04805)
 
 - references
   - [Character-Aware Neural Language Models](https://arxiv.org/pdf/1508.06615.pdf)
