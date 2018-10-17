@@ -71,53 +71,6 @@ y = tf.nn.softmax(tf.matmul(WT, XT)) # softmax, (3 x 5) * (5 x None)
 ![regularization](https://raw.githubusercontent.com/dsindex/blog/master/images/regularization.jpeg)
 - convolutional neural network
 ![conv_1](https://raw.githubusercontent.com/dsindex/blog/master/images/conv_1.jpeg)
-```python
-def weight_variable(shape):
-        initial = tf.truncated_normal(shape, stddev=0.1)
-        return tf.Variable(initial)
-
-def bias_variable(shape):
-        initial = tf.constant(0.1, shape=shape)
-        return tf.Variable(initial)
-
-def conv2d(x, W):
-        return tf.nn.conv2d(x, W, strides=[1, 1, 1, 1], padding='SAME')
-
-def max_pool_2x2(x):
-        return tf.nn.max_pool(x, ksize=[1, 2, 2, 1], strides=[1, 2, 2, 1], padding='SAME')
-
-mnist = input_data.read_data_sets("./MNIST-data/", one_hot=True)
-x = tf.placeholder(tf.float32, [None, 28*28])
-x_image = tf.reshape(x, [-1,28,28,1])     # 784 -> 28 x 28 x 1
-y_ = tf.placeholder(tf.float32, [None, 10])
-
-# first convolutional layer
-W_conv1 = weight_variable([5, 5, 1, 32]) # 5 x 5 receptive field, 1 input channel, 32 feature maps
-b_conv1 = bias_variable([32])            # 32 feature maps's bias
-h_conv1 = tf.nn.relu(conv2d(x_image, W_conv1) + b_conv1) # 28 x 28 x 1 -> 0-padding -> 32 x 32 x 1 -> conv -> 28 x 28 x 32
-h_pool1 = max_pool_2x2(h_conv1)                          # 28 x 28 x 32 -> pool -> 14 x 14 x 32
-# 0-padding : http://cs.stackexchange.com/questions/49658/convolutional-neural-network-example-in-tensorflow
-
-# second convolutional layer
-W_conv2 = weight_variable([5, 5, 32, 64]) # 5 x 5 receptive field, 32 input channel, 64 feature maps
-b_conv2 = bias_variable([64])             # 64 feature maps's bias
-h_conv2 = tf.nn.relu(conv2d(h_pool1, W_conv2) + b_conv2) # 14 x 14 x 32 -> 14 x 14 x 64
-h_pool2 = max_pool_2x2(h_conv2)                          # 14 x 14 x 64 -> 7 x 7 x 64
-
-* 입력이 [14,14,32]일 때, weight tensor가 [5,5,32,64]로 주어진다면, 
-  - filter 1개당
-    [5,5,32] receptive field에서 scalar value 1개를
-    얻어내는 convolution 연산을 연속적으로 수행해서
-    [14,14] feature map을 얻음
-  - 이런 feature map이 64개이므로 [14, 14, 64]가 최종적인 output tensor
-  - 즉, receptive field가 3차원이 된다는 점에서 차이가 있음
-  - 그런데 어째서 tf.nn.conv2d()일까?
-    https://stackoverflow.com/a/44628011/2289445
-    https://www.tensorflow.org/api_docs/python/tf/nn/conv2d
-
-* max-pooling은 보통 하나의 feature map에 대해서만 적용되어, 3차원으로 적용하지는 않는다.
-  그래서, conv 이후 channel의 크기는 같고 width, height만 다름.
-```
 
 ### matrix calculus you need for deep learning
 
