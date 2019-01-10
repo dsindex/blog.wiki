@@ -69,6 +69,9 @@
 - Evaluation
   - [Named-Entity evaluation metrics based on entity-level](http://www.davidsbatista.net/blog/2018/05/09/Named_Entity_Evaluation/)
 
+- Reproducibility
+  - [reproducibility study on neural ner](http://science-miner.com/a-reproducibility-study-on-neural-ner/)
+
 - Hyper-parameters Tuning
   - [Optimal Hyper-parameters for Deep LSTM-Networks for Sequence Labeling Tasks](https://arxiv.org/pdf/1707.06799.pdf)
     - Tagging schemes
