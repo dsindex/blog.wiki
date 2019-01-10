@@ -4,6 +4,7 @@
   - [etagger](https://github.com/dsindex/etagger)
 
 - Algorithms & Implementation
+  - [NLP Progress(NER)](https://github.com/sebastianruder/NLP-progress/blob/master/english/named_entity_recognition.md)
   - CRF
     - implementation
       - [CRF++](http://taku910.github.io/crfpp/)
