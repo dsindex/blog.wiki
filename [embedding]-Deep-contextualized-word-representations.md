@@ -3,8 +3,13 @@
   - [git](https://github.com/allenai/bilm-tf/blob/master/README.md)
   ![embedding_from_lm](https://github.com/dsindex/blog/blob/master/images/embedding_from_lm.png?raw=true)
 
-- BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding)
+- BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
   - [paper](https://arxiv.org/abs/1810.04805)
+  - [git](https://github.com/google-research/bert)
+
+- GPT-2
+  - [paper](https://d4mucfpksywv.cloudfront.net/better-language-models/language-models.pdf)
+  - [git](https://github.com/openai/gpt-2/blob/master/README.md)
 
 - references
   - [Character-Aware Neural Language Models](https://arxiv.org/pdf/1508.06615.pdf)
