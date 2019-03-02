@@ -10,5 +10,5 @@
     - https://drive.google.com/file/d/1Mw6JZ9k0e8ajfiQ8uI-VP2my96DJINr4/view
     - https://github.com/minsangkim142/QANet
 
-- ELMO, BERT embedding
+- Contextual Embedding(ELMO, BERT)
   - [reference](https://github.com/dsindex/blog/wiki/%5Bembedding%5D-Deep-contextualized-word-representations)
