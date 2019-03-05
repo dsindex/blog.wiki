@@ -14,5 +14,5 @@ $ git push origin dev
 * master에서 pull request가 merge된 이후, master에 다시 동기화
 $ git branch --set-upstream-to=origin/master dev
 $ git pull
-$ git push origin dev.index.shin
+$ git push origin dev
 ```
