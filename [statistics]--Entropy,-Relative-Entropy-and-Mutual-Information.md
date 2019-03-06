@@ -145,5 +145,7 @@ perplexity는 cross-entropy가 지수로 오게되는 measurement라서
 이것은 결국 cross-entropy를 최소화시키는 모델 q를 찾아내는 일이라 할 수 있다.  
 ```
 
-* ml fundamentals
-  - https://towardsdatascience.com/fundamentals-of-machine-learning-part-3-b305933f00cd
+#### Machine Learning Fundamental
+----
+
+* [information, entropy, cross entropy, relative entropy](https://towardsdatascience.com/fundamentals-of-machine-learning-part-3-b305933f00cd)
