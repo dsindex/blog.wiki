@@ -149,3 +149,25 @@ perplexity는 cross-entropy가 지수로 오게되는 measurement라서
 ----
 
 * [information, entropy, cross entropy, relative entropy](https://towardsdatascience.com/fundamentals-of-machine-learning-part-3-b305933f00cd)
+```
+- information
+: information gained from observing x
+- entropy
+: average amount of information gained by observing a random draw from p(x)
+- cross entropy
+: same as entropy, but using estimated q instead of true p
+- relative entropy(KL distance)
+: cross entropy - entropy
+- mutual information
+: KL(joint || independent)
+
+이들 수식이 좀 헷갈리기 쉬운데, 위와 같은 순서로 설명하면 이해하기 편할 것 같다.
+여기에 추가해서, 아래 개념까지 알아두면 좋다.
+
+- joint entropy
+- conditional entropy
+- mutual information
+: entropy - conditional entropy
+
+
+```
