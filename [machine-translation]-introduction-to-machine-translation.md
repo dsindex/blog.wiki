@@ -5,6 +5,7 @@
     - [Introduction to Neural Machine Translation with GPUs (part 3)](http://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/)
   - [Application : spelling correction for query using matchine translation scheme](http://www.slideshare.net/deview/242-52779038)
   - [seq2seq tutorial in tensorflow](https://www.tensorflow.org/tutorials/seq2seq/)
+  - [neural translation model](https://medium.com/datadriveninvestor/neural-translation-model-95277838d17d?source=email-a3f53eef4221-1552246950031-digest.reader------0-59------------------57a64d2d_ea16_482d_9936_3c0c2f88164a-1&sectionName=top)
 
 - implementations
   - [transformer](https://github.com/DongjunLee/transformer-tensorflow)
