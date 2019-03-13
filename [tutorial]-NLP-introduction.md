@@ -4,4 +4,6 @@
 
 - [a primer on neural network models for nlp, by Yoav Goldberg](https://u.cs.biu.ac.il/~yogo/nnlp.pdf)
 
-- [summary for machine learning , cs-229](https://stanford.edu/%7Eshervine/teaching/cs-229.html)
+- Deep Learning
+  - [summary for machine learning , cs-229](https://stanford.edu/%7Eshervine/teaching/cs-229.html)
+  - [Dive into Deep Learning](http://d2l.ai/)
