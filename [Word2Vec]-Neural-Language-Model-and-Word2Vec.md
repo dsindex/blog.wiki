@@ -76,6 +76,7 @@ and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf)
 
   ```
   - [word2vec 관련 이론 정리](https://shuuki4.wordpress.com/2016/01/27/word2vec-%EA%B4%80%EB%A0%A8-%EC%9D%B4%EB%A1%A0-%EC%A0%95%EB%A6%AC/)
+  - [Unifying Word Embeddings and Matrix Factorization — Part 1](https://medium.com/radix-ai-blog/unifying-word-embeddings-and-matrix-factorization-part-1-cb3984e95141)
   - [word2vec implementation using tensorflow](http://adventuresinmachinelearning.com/word2vec-tutorial-tensorflow/)
   - [hierarchical softmax](https://yinwenpeng.wordpress.com/2013/09/26/hierarchical-softmax-in-neural-network-language-model/)
   - [original google word2vec in C](https://code.google.com/p/word2vec/)
