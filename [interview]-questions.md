@@ -95,6 +95,7 @@
   - [top-10 algorithms in interview questions](http://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/)
   - [careercup](https://www.careercup.com/page)
   - [numberworks](https://docs.google.com/document/d/1zFE15QNo7XyG1zNqLkvNLvf6MiqyOpTpGTc6do8ZVHY/mobilebasic)
+  - [deep mind](https://docs.google.com/document/d/10bJK8S4T7sBIP-pzdQm9xRpW0HcLsrh6D047pE_kFE8/mobilebasic)
   - etc
     - 두개의 string A, B에 대해서 A에만 있는 character를 추출 
     - 주어진 string을 역순으로 출력하는 코드 작성
