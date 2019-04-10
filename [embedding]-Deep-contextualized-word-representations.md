@@ -14,3 +14,4 @@
   - [Character-Aware Neural Language Models](https://arxiv.org/pdf/1508.06615.pdf)
   ![ngram_cnn_highway_1](https://raw.githubusercontent.com/dsindex/blog/master/images/ngram_cnn_highway_1.png)
   ![ngram_cnn_highway_2](https://raw.githubusercontent.com/dsindex/blog/master/images/ngram_cnn_highway_2.png)
+  - [data set](https://lilianweng.github.io/lil-log/2019/01/31/generalized-language-models.html)
