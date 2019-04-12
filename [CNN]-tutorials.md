@@ -7,6 +7,7 @@
   - [why does each filter learn different features in CNN](https://www.quora.com/Why-does-each-filter-learn-different-features-in-a-convolutional-neural-network)
   - [keras.js](https://transcranial.github.io/keras-js/#/)
   - [depth-wise separable convolution](https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f4d)
+    - [more clear explaination](https://towardsdatascience.com/a-basic-introduction-to-separable-convolutions-b99ec3102728)
     - depth-wise(channel-wise) and point-wise convolution for parameters reduction
       - depth-wise convolution : [height, width, in_channels]
       - point-wise(1x1) convolution : [1, 1, in_channels, out_channels]
