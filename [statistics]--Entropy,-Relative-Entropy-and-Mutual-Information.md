@@ -151,15 +151,27 @@ perplexity는 cross-entropy가 지수로 오게되는 measurement라서
 * [information, entropy, cross entropy, relative entropy](https://towardsdatascience.com/fundamentals-of-machine-learning-part-3-b305933f00cd)
 ```
 - information
-: information gained from observing x
+: the more probable observations yield less information.
+: information gained from observing x.
+: h(x) = -log(p(x))
+: the number of bits (if base 2) required to send a message x
+
 - entropy
-: average amount of information gained by observing a random draw from p(x)
+: average amount of information gained by observing a random draw from p(x).
+: H(x) = E_x[-log(p(x))] = -sum(p(x)*log(p(x)))
+
 - cross entropy
-: same as entropy, but using estimated q instead of true p
+: same as entropy, but using estimated q instead of true p.
+: H(p, q) = E_p[-log(q(x))] = -sum(p(x)*log(q(x)))
+
 - relative entropy(KL distance)
+: Using q instead of p requires 'H(p, q) - H(x)' extra bits.
 : cross entropy - entropy
+: KL(p||q) = H(p, q) - H(x) = -sum(p(x)*log(q(x)/p(x)))
+
 - mutual information
-: KL(joint || independent)
+: if x and y are independent variables, then their joint distribution is p(x, y) = p(x)p(y)
+: KL(joint || independent) = KL(p(x, y)||p(x)*p(y))
 
 이들 수식이 좀 헷갈리기 쉬운데, 위와 같은 순서로 설명하면 이해하기 편할 것 같다.
 여기에 추가해서, 아래 개념까지 알아두면 좋다.
