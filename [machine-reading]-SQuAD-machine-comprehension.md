@@ -12,3 +12,6 @@
 
 - Contextual Embedding(ELMO, BERT)
   - [reference](https://github.com/dsindex/blog/wiki/%5Bembedding%5D-Deep-contextualized-word-representations)
+
+- Question reformulation
+  - [ASK THE RIGHT QUESTIONS: ACTIVE QUESTION REFORMULATION WITH REINFORCEMENT LEARNING](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/75e359c2883f4d287a8753d32e2c5e22bfbfb55f.pdf)
