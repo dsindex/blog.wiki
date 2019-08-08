@@ -111,6 +111,9 @@
     - Generate a sorted vector from two sorted vectors.
     - Describe the different classification and prediction models. (k-means clustering, bayesian model, decision trees )
 
+- job list
+  - [at ACL 2019](https://whova.com/event-job/acl-annual-meeting-2019-florence-job-opportunities/)
+
 - references
   - [difference b/w probability and likelihood](https://www.quora.com/What-is-the-difference-between-probability-and-likelihood-1)
   - [cached와 buffered 차이점](https://brunch.co.kr/@alden/25)
