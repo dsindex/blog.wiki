@@ -114,7 +114,8 @@
 - job list
   - [at ACL 2019](https://whova.com/event-job/acl-annual-meeting-2019-florence-job-opportunities/)
 
-- references
+- etc
   - [difference b/w probability and likelihood](https://www.quora.com/What-is-the-difference-between-probability-and-likelihood-1)
   - [cached와 buffered 차이점](https://brunch.co.kr/@alden/25)
   - [ultimate guide to coding interview](https://link.medium.com/tdphFQ4teX)
+  - [why you should begin with function declarations](https://www.quora.com/?digest_story=164641876)
