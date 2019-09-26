@@ -35,6 +35,7 @@
   - tree에서 common ancestor
   - atoi
   - utf-8 string에서 n-gram 생성
+  - 1 ~ 10까지 binary tree. 1이 root. main()안에서 함수 없이 tree 구성
 
 - machine learning
   - 중심극한정리(central limit theorem)?
