@@ -120,3 +120,4 @@
   - [cached와 buffered 차이점](https://brunch.co.kr/@alden/25)
   - [ultimate guide to coding interview](https://link.medium.com/tdphFQ4teX)
   - [why you should begin with function declarations](https://www.quora.com/?digest_story=164641876)
+  - [5 Beginner Friendly Steps to Learn Machine Learning and Data Science with Python](https://towardsdatascience.com/5-beginner-friendly-steps-to-learn-machine-learning-and-data-science-with-python-bf69e211ade5)
