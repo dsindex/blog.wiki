@@ -85,6 +85,7 @@
   - attention
   - language model
   - word2vec
+    - objective function의 직관적인 의미 설명? 문제는? negative sampling을 한다면? 
     - k-nearest neighbor
       - how to implement?
     - subword information을 이용하려면?
