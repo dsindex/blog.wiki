@@ -26,3 +26,7 @@
     - token w의 loss 순으로 정렬해서 top n%만 남기고 버리는 방식
     - token w의 loss는 w가 piece에서 제거되는 경우, likelihood L 값의 변화량으로 정의되는데, 크면 클수록 중요한 token이라고 생각할 수 있음
   - 위 과정을 반복하면서, 원하는 사전 사이즈로 줄어들었다면 중지
+
+- unigram language model
+  - PopulateMarginal()에서 alpha, beta를 계산하는 방식에서 token들 사이 independent 가정이 들어가 있음. 즉, unigram language model.
+  - 위와 같은 학습 알고리즘은 HMM(Hidden Markov Model)의 학습 알고리즘과 매우 유사.(transition 제외)
