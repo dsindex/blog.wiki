@@ -55,3 +55,4 @@
   - [WordPiece](https://arxiv.org/pdf/1609.08144.pdf)
     - language model likelihood를 최대하시키도록 학습
     - training 자세한 내용은 [Japanese and Korean voice search](https://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/37842.pdf)
+    - BPE와 비슷하게 vocab 형태의 결과물만 있으면 segmentation 가능
