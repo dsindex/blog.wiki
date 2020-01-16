@@ -30,3 +30,17 @@
 - unigram language model
   - PopulateMarginal()에서 alpha, beta를 계산하는 방식에서 token들 사이 independent 가정이 들어가 있음. 즉, unigram language model.
   - 위와 같은 학습 알고리즘은 HMM(Hidden Markov Model)의 학습 알고리즘과 매우 유사.(transition 제외)
+
+- encoding
+  - [spm_export_vocab_main.cc](https://github.com/google/sentencepiece/blob/master/src/spm_export_vocab_main.cc)
+    - 학습된 piece는 vocab 형태로 export, binary model file은 별도 저장
+    ```
+    word1 \t score1
+    word2 \t score2
+    ...
+    ```
+  - [Encode](https://github.com/google/sentencepiece/blob/master/src/unigram_model.cc#L497)
+    - model loading이 완료된 이후, 입력된 sentence에 대해서 PopulateNodes() -> Viterbi() -> results
+    - 즉, tokenizing 할때, lattice를 빌드하고 viterbi algorithm을 적용
+    - 간단한 테스트 방법
+      - https://github.com/google/sentencepiece/blob/master/python/README.md
