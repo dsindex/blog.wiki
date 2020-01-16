@@ -49,7 +49,7 @@
 
 ## Etc
 
-- BPE, WordPiece
+- BPE, WordPiece vs SentencePiece
   - [BPE](https://www.aclweb.org/anthology/P16-1162.pdf)
     - 모든 단어를 character 단위 symbol로 분리하고, 가장 고빈도 symbol pair를 찾아서 병합하는 과정을 반복
     - 병합할때, symbol pair가 rule이 되는 방식
@@ -60,6 +60,8 @@
     - language model likelihood를 최대하시키도록 학습
     - training 자세한 내용은 [Japanese and Korean voice search](https://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/37842.pdf)
     - BPE와 비슷하게 vocab 형태의 결과물만 있으면 segmentation 가능
+  - BPE 학습 과정은 forward 방식, 즉, vocab가 늘어나는 방향. SentencePiece는 큰 vocab에서 원하는 size까지 줄이는 backward 방식.
+  - BPE는 word를 character 단위로 나눈 다음, vocab 참조해서 병합. SentencePiece는 lattice를 만들고 viterbi decoding을 하는 방식.
 
 - BPEmb: Embedding based on BPE
   - paper: [BPEmb: Tokenization-free Pre-trained Subword Embeddings in 275 Languages](http://www.lrec-conf.org/proceedings/lrec2018/pdf/1049.pdf)
