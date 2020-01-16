@@ -44,3 +44,14 @@
     - 즉, tokenizing 할때, lattice를 빌드하고 viterbi algorithm을 적용
     - 간단한 테스트 방법
       - https://github.com/google/sentencepiece/blob/master/python/README.md
+
+- BPE, WordPiece
+  - [BPE](https://www.aclweb.org/anthology/P16-1162.pdf)
+    - 모든 단어를 character 단위 symbol로 분리하고, 가장 고빈도 symbol pair를 찾아서 병합하는 과정을 반복
+    - 병합할때, symbol pair가 rule이 되는 방식
+    - 실제 BPE 적용할때는 rule이 vocab 형태로 존재하면 적용 가능
+      - 입력된 word를 character 단위 symbol로 분리
+      - vocab에 병합된 형태가 없을 때까지 적용
+  - [WordPiece](https://arxiv.org/pdf/1609.08144.pdf)
+    - language model likelihood를 최대하시키도록 학습
+    - training 자세한 내용은 [Japanese and Korean voice search](https://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/37842.pdf)
