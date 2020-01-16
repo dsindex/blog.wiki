@@ -1,3 +1,5 @@
+## SentencePiece
+
 - paper : [Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates](https://arxiv.org/pdf/1804.10959.pdf)
 
 - git : [sentencepiece](https://github.com/google/sentencepiece)
@@ -45,6 +47,8 @@
     - 간단한 테스트 방법
       - https://github.com/google/sentencepiece/blob/master/python/README.md
 
+## Etc
+
 - BPE, WordPiece
   - [BPE](https://www.aclweb.org/anthology/P16-1162.pdf)
     - 모든 단어를 character 단위 symbol로 분리하고, 가장 고빈도 symbol pair를 찾아서 병합하는 과정을 반복
@@ -56,3 +60,10 @@
     - language model likelihood를 최대하시키도록 학습
     - training 자세한 내용은 [Japanese and Korean voice search](https://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/37842.pdf)
     - BPE와 비슷하게 vocab 형태의 결과물만 있으면 segmentation 가능
+
+- BPEmb: Embedding based on BPE
+  - paper: [BPEmb: Tokenization-free Pre-trained Subword Embeddings in 275 Languages](http://www.lrec-conf.org/proceedings/lrec2018/pdf/1049.pdf)
+  - git: [bpemb](https://github.com/bheinzerling/bpemb)
+  - tokenization: [sentencepiece](https://github.com/google/sentencepiece)에 구현된 BPE를 사용
+  - embedding training: [Glove](https://github.com/stanfordnlp/GloVe) 사용
+    
