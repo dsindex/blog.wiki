@@ -1,0 +1,28 @@
+- paper : [Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates](https://arxiv.org/pdf/1804.10959.pdf)
+
+- git : [sentencepiece](https://github.com/google/sentencepiece)
+
+- training algorithm
+  - [MakeSeedSentencePieces](https://github.com/google/sentencepiece/blob/master/src/unigram_model_trainer.cc#L100)
+    - suffix array를 이용해서 빈도수 2회 이상 sub-string을 추출
+    - 모든 character는 전부 포함. default score는 단어(문장)의 빈도수
+    - sub-string의 character-wise coverage를 default score로 설정
+  - [RunEStep](https://github.com/google/sentencepiece/blob/master/src/unigram_model_trainer.cc#L190)
+    - [PopulateNodes](https://github.com/google/sentencepiece/blob/master/src/unigram_model.cc#L369)
+      - sentence에 대해 현재 piece를 가지고 lattice 생성
+    - [PopulateMarginal](https://github.com/google/sentencepiece/blob/master/src/unigram_model.cc#L180)
+      - 현재 lattice에서 alpha, beta variable 계산
+      - token w에 대한 p(w)를 alpha, beta를 이용해서 계산하고 `expected`에 저장
+      - marginal Z 계산
+        - 이 Z 값은 objective로 누적됨
+    - [Viterbi](https://github.com/google/sentencepiece/blob/master/src/unigram_model.cc#L144)
+      - 현재 lattice에서 best probable segmentation path를 viterbi algorithm으로 찾음
+        - 이 path의 길이는 ntokens로 누적됨
+  - [RunMStep](https://github.com/google/sentencepiece/blob/master/src/unigram_model_trainer.cc#L240)
+    - E step에서 계산된 expected 값의 전체 sum을 계산.
+    - token w에 대한 score update
+      - w.second = Digamma(w.second) - Digamma(sum)
+  - [PruneSentencePieces](https://github.com/google/sentencepiece/blob/master/src/unigram_model_trainer.cc#L272)
+    - token w의 loss 순으로 정렬해서 top n%만 남기고 버리는 방식
+    - token w의 loss는 w가 piece에서 제거되는 경우, likelihood L 값의 변화량으로 정의되는데, 크면 클수록 중요한 token이라고 생각할 수 있음
+  - 위 과정을 반복하면서, 원하는 사전 사이즈로 줄어들었다면 중지
