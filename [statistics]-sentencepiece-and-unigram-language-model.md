@@ -68,4 +68,20 @@
   - git: [bpemb](https://github.com/bheinzerling/bpemb)
   - tokenization: [sentencepiece](https://github.com/google/sentencepiece)에 구현된 BPE를 사용
   - embedding training: [Glove](https://github.com/stanfordnlp/GloVe) 사용
+
+- huggingface's tokenizers
+  - git: [tokenizers](https://github.com/huggingface/tokenizers)
+  - tokenizer type: ByteLevelBPETokenizer, BPETokenizer, SentencePieceBPETokenizer, BertWordPieceTokenizer
+  - train
+```
+>>> from tokenizers import BertWordPieceTokenizer
+>>> tokenizer = BertWordPieceTokenizer()
+>>> tokenizer.train(["input.txt"], vocab_size=20000)
+[00:06:50] input.txt                                █████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 1.01GB   /   1.01GB
+[00:00:06] Tokenize words                           █████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 391777   /   391777
+[00:00:06] Count pairs                              █████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 391777   /   391777
+[00:00:18] Compute merges                           █████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 19647    /    19647
+>>> tokenizer.save('./', 'bert-cased-20000')
+['./bert-cased-20000-vocab.txt']
+```
     
