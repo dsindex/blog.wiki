@@ -72,7 +72,8 @@
 - huggingface's tokenizers
   - git: [tokenizers](https://github.com/huggingface/tokenizers)
   - tokenizer type: ByteLevelBPETokenizer, BPETokenizer, SentencePieceBPETokenizer, BertWordPieceTokenizer
-  - train
+  - [train script(BertWordPieceTokenizer)](https://github.com/huggingface/tokenizers/blob/master/bindings/python/examples/train_bert_wordpiece.py)
+  - train test
 ```
 >>> from tokenizers import BertWordPieceTokenizer
 >>> tokenizer = BertWordPieceTokenizer()
