@@ -1,4 +1,5 @@
 - [overview of word embeddings, history, word2vec, cbow, glove](http://blog.aylien.com/overview-word-embeddings-history-word2vec-cbow-glove/)
 - [geometries of word embeddings](https://nlp.berkeley.edu/files/2017/05/ISL_Viswanath_2017.pdf)
 - [Neural Language Model and Word2Vec](https://github.com/dsindex/blog/wiki/%5BWord2Vec%5D-Neural-Language-Model-and-Word2Vec)
+- [Glove Explained video](https://youtu.be/Fn_U2OG1uqI)
 - [geometry of BERT](https://arxiv.org/pdf/1906.02715.pdf)
