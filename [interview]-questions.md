@@ -1,4 +1,7 @@
 
+- recent questions
+  - [NLP interviews](https://medium.com/modern-nlp/nlp-interview-questions-f062040f32f7)
+
 - nlp
   - morphological analyzer
   - POS tagging
