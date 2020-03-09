@@ -85,5 +85,5 @@
 >>> tokenizer.save('./', 'bert-cased-20000')
 ['./bert-cased-20000-vocab.txt']
 ```
-  - [tutorial of hugging face’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
+ - [tutorial of hugging face’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
     
