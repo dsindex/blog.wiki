@@ -74,7 +74,7 @@
   - tokenizer type: ByteLevelBPETokenizer, BPETokenizer, SentencePieceBPETokenizer, BertWordPieceTokenizer
   - [train script(BertWordPieceTokenizer)](https://github.com/huggingface/tokenizers/blob/master/bindings/python/examples/train_bert_wordpiece.py)
   - train test
-  ```
+```
 >>> from tokenizers import BertWordPieceTokenizer
 >>> tokenizer = BertWordPieceTokenizer()
 >>> tokenizer.train(["input.txt"], vocab_size=20000)
@@ -84,6 +84,8 @@
 [00:00:18] Compute merges                           █████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 19647    /    19647
 >>> tokenizer.save('./', 'bert-cased-20000')
 ['./bert-cased-20000-vocab.txt']
-  ```
-  - [tutorial of hugging face’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
+```
+
+- Tutorials
+  - [hugging face’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
     
