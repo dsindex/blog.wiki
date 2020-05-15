@@ -22,8 +22,8 @@ sequence labeling에서 개별 label의 score를 얻어내는 decoding 기법.
 -p | --post
 Use posterior decoding instead of the classical  Viterbi  decoding. This generally produce better results at the cost of slower decoding.  This  also  allow  to  output normalized  score  for sequences and labels.
 ```
-1) alpha, beta variable 계산하고 time=t에서 state=j일 확률을 alpha, beta를 이용해서 계산
+- 1) alpha, beta variable 계산하고 time=t에서 state=j일 확률을 alpha, beta를 이용해서 계산
   - [tag_postsc()](https://github.com/Jekub/Wapiti/blob/master/src/decoder.c#L154)
-2) tag_viterbi()에서 viterbi decoding한 결과로 most likely state sequence
+- 2) tag_viterbi()에서 viterbi decoding한 결과로 most likely state sequence
   - [tag_viterbi()](https://github.com/Jekub/Wapiti/blob/master/src/decoder.c#L228)
-3) 개별 time=t에서 prediction한 결과 state=j에 대한 확률은 1)에서 계산해둔 결과를 참조
+- 3) 개별 time=t에서 prediction한 결과 state=j에 대한 확률은 1)에서 계산해둔 결과를 참조
