@@ -1,3 +1,5 @@
+### forward(alpha), backward(beta) variable
+
 [`Hidden Markov Model`](http://blog.daum.net/hazzling/15669927)에서 관측열의 확률 P(O)를 계산할때 사용하는  `forward variable`, `backward variable`에 대해서 수식 전개를 하면 아래와 같다. (더 자세한 사항은 [Linguist's Guide to Statistics](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.48.3847) 참고)
 
 ![alpha_beta](https://raw.githubusercontent.com/dsindex/blog/master/images/alpha_beta.png)
@@ -12,7 +14,7 @@ epsilon 값은 alpha, beta 값을 포함하기 때문에 `forward-backward varia
 구체적인 예시를 들어 설명한 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-ForwardBackward-algorithm)과 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-HMM-Forward-algorithm-and-Viterbi-algorithm?category=624326)을 읽어보면 많은 도움이 될 것 같다.
 
 
-### posterior decoding에 대해서
+### posterior decoding
 
 sequence labeling에서 개별 label의 score를 얻어내는 decoding 기법.
 [wapiti crf tool](https://wapiti.limsi.fr/manual.html) 참고.
