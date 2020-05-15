@@ -8,3 +8,5 @@ P(O)를 계산할때는 굳이 beta값은 필요가 없을것이다. 그렇다�
 ![forward_backward_var](https://raw.githubusercontent.com/dsindex/blog/master/images/forward_backward_var.png)
 
 epsilon 값은 alpha, beta 값을 포함하기 때문에 `forward-backward variable`이라고 부르며 beta 값이 없으면 이것을 계산할수가 없을 것이다.
+
+구체적인 예시를 들어 설명한 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-ForwardBackward-algorithm)을 읽어보면 많은 도움이 될 것이다.
