@@ -9,4 +9,19 @@ P(O)를 계산할때는 굳이 beta값은 필요가 없을것이다. 그렇다�
 
 epsilon 값은 alpha, beta 값을 포함하기 때문에 `forward-backward variable`이라고 부르며 beta 값이 없으면 이것을 계산할수가 없을 것이다.
 
-구체적인 예시를 들어 설명한 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-ForwardBackward-algorithm)과 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-HMM-Forward-algorithm-and-Viterbi-algorithm?category=624326)을 읽어보면 많은 도움이 될 것이다.
+구체적인 예시를 들어 설명한 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-ForwardBackward-algorithm)과 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-HMM-Forward-algorithm-and-Viterbi-algorithm?category=624326)을 읽어보면 많은 도움이 될 것 같다.
+
+
+# posterior decoding에 대해서
+
+sequence labeling에서 개별 label의 score를 얻어내는 decoding 기법.
+[wapiti crf tool](https://wapiti.limsi.fr/manual.html) 참고.
+```
+-p | --post
+Use posterior decoding instead of the classical  Viterbi  decoding. This generally produce better results at the cost of slower decoding.  This  also  allow  to  output normalized  score  for sequences and labels.
+```
+[tag_postsc()](https://github.com/Jekub/Wapiti/blob/master/src/decoder.c#L154)
+  : 1) alpha, beta variable 계산하고 time=t에서 state=j일 확률을 alpha, beta를 이용해서 계산
+[tag_viterbi()](https://github.com/Jekub/Wapiti/blob/master/src/decoder.c#L228)
+  : 2) tag_viterbi()에서 viterbi decoding한 결과로 most likely state sequence
+  : 3) 개별 time=t에서 prediction한 결과 state=j에 대한 확률은 1)에서 계산해둔 결과를 참조
