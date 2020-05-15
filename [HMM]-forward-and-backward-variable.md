@@ -12,7 +12,7 @@ epsilon 값은 alpha, beta 값을 포함하기 때문에 `forward-backward varia
 구체적인 예시를 들어 설명한 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-ForwardBackward-algorithm)과 [이 글](https://operatingsystems.tistory.com/m/entry/Data-Mining-HMM-Forward-algorithm-and-Viterbi-algorithm?category=624326)을 읽어보면 많은 도움이 될 것 같다.
 
 
-# posterior decoding에 대해서
+* posterior decoding에 대해서
 
 sequence labeling에서 개별 label의 score를 얻어내는 decoding 기법.
 [wapiti crf tool](https://wapiti.limsi.fr/manual.html) 참고.
