@@ -87,5 +87,6 @@
 ```
 
 - Tutorials
-  - [hugging face’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
+  - [huggingface’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
+  - [huggingface tokenizer summary](https://huffon.github.io/2020/07/05/tokenizers/)
     
