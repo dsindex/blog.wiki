@@ -89,4 +89,8 @@
 - Tutorials
   - [huggingface’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
   - [huggingface tokenizer summary](https://huffon.github.io/2020/07/05/tokenizers/)
+
+- Etc
+  - [Byte Pair Encoding is Suboptimal for Language Model Pretraining](https://arxiv.org/pdf/2004.03720.pdf)
+    - unigram lm이 bpe보다 좋다는 논문
     
