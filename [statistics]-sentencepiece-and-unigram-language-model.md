@@ -62,6 +62,8 @@
     - BPE와 비슷하지만 vocab 형태의 결과물만 있으면 segmentation 가능
   - BPE 학습 과정은 forward 방식, 즉, vocab가 늘어나는 방향. SentencePiece는 큰 vocab에서 원하는 size까지 줄이는 backward 방식.
   - BPE는 word를 character 단위로 나눈 다음, merge rule/vocab 참조해서 병합. SentencePiece는 lattice를 만들고 viterbi decoding을 하는 방식.
+  - [Byte Pair Encoding is Suboptimal for Language Model Pretraining](https://arxiv.org/pdf/2004.03720.pdf)
+    - unigram lm(sentencepiece에서 사용)이 bpe보다 더 좋다는 논문.
 
 - BPEmb: Embedding based on BPE
   - paper: [BPEmb: Tokenization-free Pre-trained Subword Embeddings in 275 Languages](http://www.lrec-conf.org/proceedings/lrec2018/pdf/1049.pdf)
@@ -90,7 +92,4 @@
   - [huggingface’s tokenizer(kaggle)](https://www.kaggle.com/funtowiczmo/hugging-face-tutorials-training-tokenizer)
   - [huggingface tokenizer summary](https://huffon.github.io/2020/07/05/tokenizers/)
 
-- Etc
-  - [Byte Pair Encoding is Suboptimal for Language Model Pretraining](https://arxiv.org/pdf/2004.03720.pdf)
-    - unigram lm이 bpe보다 좋다는 논문
     
