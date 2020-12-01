@@ -181,5 +181,9 @@ perplexity는 cross-entropy가 지수로 오게되는 measurement라서
 - mutual information
 : entropy - conditional entropy
 
-
 ```
+
+* cross entropy loss는 log softmax와 negative likelihood loss의 조합으로 계산될 수 있음
+  - [log softmax](https://pytorch.org/docs/stable/generated/torch.nn.LogSoftmax.html)
+  - [negative likelihood](https://ljvmiranda921.github.io/notebook/2017/08/13/softmax-and-the-negative-log-likelihood/)
+  - [cross entropy loss and nll loss](http://www.gisdeveloper.co.kr/?p=8668)
