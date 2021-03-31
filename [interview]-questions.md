@@ -2,14 +2,6 @@
 - recent questions
   - [NLP interviews](https://medium.com/modern-nlp/nlp-interview-questions-f062040f32f7)
 
-- nlp
-  - morphological analyzer
-  - POS tagging
-  - chunking
-  - named entity recognition
-  - syntactic parsing
-  - semantic parsing
-
 - algorithm and data structure
   - [coding test samples](https://github.com/dsindex/coding_test)
   - sorting
@@ -126,3 +118,4 @@
   - [ultimate guide to coding interview](https://link.medium.com/tdphFQ4teX)
   - [why you should begin with function declarations](https://www.quora.com/?digest_story=164641876)
   - [5 Beginner Friendly Steps to Learn Machine Learning and Data Science with Python](https://towardsdatascience.com/5-beginner-friendly-steps-to-learn-machine-learning-and-data-science-with-python-bf69e211ade5)
+  - [How to prepare tech interviews](https://www.reddit.com/r/cscareerquestions/comments/1jov24/heres_how_to_prepare_for_tech_interviews/?utm_source=share&utm_medium=ios_app&utm_name=iossmf)
