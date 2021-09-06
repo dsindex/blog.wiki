@@ -48,3 +48,6 @@ in our coin example, find S' is very easy. it can be computed directly from the 
 P(HEAD) = 54/100, P(TAIL) = 46/100
 
 ```
+
+- probability vs likelihood
+  - https://jjangjjong.tistory.com/m/41
