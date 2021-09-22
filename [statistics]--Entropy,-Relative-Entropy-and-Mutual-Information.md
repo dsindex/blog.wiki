@@ -150,7 +150,7 @@ perplexity는 cross-entropy가 지수로 오게되는 measurement라서
 
 * [information, entropy, cross entropy, relative entropy](https://towardsdatascience.com/fundamentals-of-machine-learning-part-3-b305933f00cd)
 ```
-- information
+- information gain
 : the more probable observations yield less information.
 : information gained from observing x.
 : h(x) = -log(p(x))
