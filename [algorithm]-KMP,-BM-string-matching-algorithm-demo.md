@@ -107,3 +107,4 @@ Galil rule : O(n+m) for worst case
   - [reference 1](http://www.enseignement.polytechnique.fr/informatique/profs/Jean-Jacques.Levy/00/pc4/strmatch/e.html)
   - [reference 2](http://jakeboxer.com/blog/2009/12/13/the-knuth-morris-pratt-algorithm-in-my-own-words/)
   - [reference 3](http://snisni.tistory.com/m/post/87)
+  - [reference 4](https://coderb.tistory.com/18)
