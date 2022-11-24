@@ -181,3 +181,7 @@
 
 - paper
   - [Reinforced Mnemonic Reader for Machine Reading Comprehension](https://arxiv.org/abs/1705.02798)
+
+## Etc
+
+- [How Do Attention Mechanisms Actually Work?](https://towardsdatascience.com/rethinking-thinking-how-do-attention-mechanisms-actually-work-a6f67d313f99)
